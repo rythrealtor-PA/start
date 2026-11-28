@@ -10,3 +10,4 @@
 - 2026-11-27: Solo hablar de los Poconos. No comparar con otros lugares (Florida, Nueva York, etc.); el usuario rechazó los guiones 'Florida vs Poconos' y 'neoyorquinos el primer mes'.
 - 2026-11-27: Lugares: preferir los cercanos (Monroe County: Tannersville, Stroudsburg, Delaware Water Gap, Mount Pocono); evitar lugares lejanos como Milford. Tono: amigable, como hablando con su público.
 - 2026-11-28: Para grabar, el usuario quiere solo el texto corrido para hablar (sin etiquetas como 're-hook' ni secciones), en lenguaje simple que entienda un niño de 12 años y sin palabras difíciles de pronunciar.
+- 2026-11-28: En el texto para leer, los números van en dígitos ($1,500, 2 hours), no en letras.
