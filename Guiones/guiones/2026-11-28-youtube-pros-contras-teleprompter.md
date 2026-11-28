@@ -10,7 +10,7 @@ If you're thinking about moving here from New York, New Jersey or Philly, or buy
 
 Let's start with a big one.
 
-Good thing number one: you get more house for your money. Here in Monroe County, the middle price of a home that sold was about [PRICE]. In [PLACE], it's about [PRICE]. Here, that money can get you [BEDROOMS] bedrooms, [BATHROOMS] bathrooms and [LAND] of land.
+Good thing number one: you get more house for your money. Here in Monroe County, the middle price of a home that sold this year was about three hundred twenty-seven thousand dollars. In Stroudsburg, it's around three hundred forty-five thousand. Now look at Bergen County, New Jersey. There, the middle price is about eight hundred eighty thousand dollars. That's more than double. So for the price of a small place over there, here you can get a real house, with your own yard and trees all around you.
 
 But that lower price comes with a catch. And you won't see it on the listing.
 
@@ -71,3 +71,8 @@ And who should skip it? If you want to walk everywhere, if you hate driving, or 
 If you're thinking about moving here, I made a free checklist for buying a home in the Poconos, with everything I talked about today, all on one page. The link is in the description. And if you're coming from New York or New Jersey, watch this video next, where I explain the whole move, step by step.
 
 I'm Ryth William, with Ashwood Real Estate. See you in the next one.
+
+
+---
+Fuentes (verificar el mes de grabación): Monroe County ~$327,000 mediana de venta (Zillow, datos a ago-2026); Stroudsburg ~$345,000 (Redfin vía City-Stats, ene-2026); Bergen County NJ ~$882,000 mediana del año a julio (NJ Realtors, julio 2026).
+Opcional: mostrar en pantalla un listado real de Stroudsburg cerca de $345K (con permiso / reglas del MLS).
