@@ -1,12 +1,12 @@
 {
- "max_width": 1000,
+ "max_width": 760,
  "overlays": [
   {
    "style": "4-hook-text",
    "start": 0.0,
    "end": 3.05,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "they told me their budget was",
@@ -14,7 +14,7 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "count": 350,
@@ -22,7 +22,7 @@
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240,
+     "max_size": 150,
      "count_delay": 1.1,
      "count_time": 0.8
     }
@@ -33,7 +33,7 @@
    "start": 3.1,
    "end": 5.3,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "but the lender approved",
@@ -41,7 +41,7 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "count": 200,
@@ -52,7 +52,7 @@
       "#E36A3F"
      ],
      "fit": true,
-     "max_size": 240,
+     "max_size": 150,
      "count_delay": 1.1,
      "count_time": 0.7,
      "shadow": 0.3
@@ -64,16 +64,18 @@
    "start": 5.36,
    "end": 6.45,
    "front": true,
-   "y": 380,
-   "gap": -70,
+   "y": 420,
+   "gap": -45,
    "lines": [
     {
      "t": "Being",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 190,
+     "size": 120,
+     "fit": true,
+     "max_size": 120,
      "shadow": 0.6,
-     "dx": -150
+     "dx": -90
     },
     {
      "t": "ready",
@@ -82,22 +84,22 @@
       "#6E1E3A",
       "#E36A3F"
      ],
-     "size": 230,
+     "size": 150,
+     "fit": true,
+     "max_size": 150,
      "opacity": 1.0,
      "shadow": 0.3,
-     "dx": 10,
-     "fit": true,
-     "max_size": 230
+     "dx": 0
     },
     {
      "t": "to buy",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 130,
-     "shadow": 0.6,
-     "dx": 150,
+     "size": 82,
      "fit": true,
-     "max_size": 130
+     "max_size": 82,
+     "shadow": 0.6,
+     "dx": 70
     }
    ]
   },
@@ -106,16 +108,18 @@
    "start": 6.5,
    "end": 9.33,
    "front": true,
-   "y": 380,
-   "gap": -70,
+   "y": 420,
+   "gap": -45,
    "lines": [
     {
      "t": "being",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 190,
+     "size": 120,
+     "fit": true,
+     "max_size": 120,
      "shadow": 0.6,
-     "dx": -150
+     "dx": -90
     },
     {
      "t": "able",
@@ -124,22 +128,22 @@
       "#6E1E3A",
       "#E36A3F"
      ],
-     "size": 230,
+     "size": 150,
+     "fit": true,
+     "max_size": 150,
      "opacity": 1.0,
      "shadow": 0.3,
-     "dx": 10,
-     "fit": true,
-     "max_size": 230
+     "dx": 0
     },
     {
      "t": "to buy one.",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 130,
-     "shadow": 0.6,
-     "dx": 90,
+     "size": 82,
      "fit": true,
-     "max_size": 130
+     "max_size": 82,
+     "shadow": 0.6,
+     "dx": 70
     }
    ]
   },
@@ -147,16 +151,17 @@
    "style": "7-atras",
    "start": 9.4,
    "end": 11.75,
-   "overlap": 110,
-   "gap": -150,
+   "overlap": 90,
+   "min_top": 240,
+   "gap": -100,
    "lines": [
     {
      "t": "your",
      "font": "sans_bold",
      "color": "#FFFFFF",
-     "size": 110,
+     "size": 72,
      "shadow": 0.5,
-     "dx": -170
+     "dx": -110
     },
     {
      "t": "budget",
@@ -165,9 +170,9 @@
       "#6E1E3A",
       "#E36A3F"
      ],
-     "size": 250,
-     "opacity": 0.92,
-     "shadow": 0.15
+     "size": 175,
+     "opacity": 0.95,
+     "shadow": 0.2
     }
    ]
   },
@@ -176,24 +181,26 @@
    "start": 9.6,
    "end": 11.75,
    "front": true,
-   "y": 1180,
-   "gap": -95,
+   "y": 1200,
+   "gap": -60,
    "lines": [
     {
      "t": "what you feel",
      "font": "sans_bold",
      "color": "#FFFFFF",
-     "size": 90,
-     "shadow": 0.55,
-     "dx": -60
+     "size": 60,
+     "shadow": 0.6,
+     "dx": -40
     },
     {
      "t": "comfortable paying",
      "font": "didone_italic",
      "color": "#FFFFFF",
-     "size": 120,
-     "shadow": 0.55,
-     "dx": 40
+     "size": 84,
+     "fit": true,
+     "max_size": 84,
+     "shadow": 0.6,
+     "dx": 20
     }
    ]
   },
@@ -202,7 +209,7 @@
    "start": 11.9,
    "end": 13.75,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "your pre-approval is",
@@ -210,14 +217,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "t": "WHAT THE BANK SAYS",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 260
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -226,7 +234,7 @@
    "start": 17.75,
    "end": 20.2,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "before you fall in love,",
@@ -234,14 +242,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "t": "TALK TO A LENDER",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 260
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -250,16 +259,18 @@
    "start": 20.3,
    "end": 23.3,
    "front": true,
-   "y": 380,
-   "gap": -70,
+   "y": 420,
+   "gap": -45,
    "lines": [
     {
      "t": "one",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 190,
+     "size": 120,
+     "fit": true,
+     "max_size": 120,
      "shadow": 0.6,
-     "dx": -150
+     "dx": -90
     },
     {
      "t": "conversation",
@@ -268,22 +279,22 @@
       "#6E1E3A",
       "#E36A3F"
      ],
-     "size": 230,
+     "size": 150,
+     "fit": true,
+     "max_size": 150,
      "opacity": 1.0,
      "shadow": 0.3,
-     "dx": 0,
-     "fit": true,
-     "max_size": 230
+     "dx": 0
     },
     {
      "t": "saves your heart.",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 130,
-     "shadow": 0.6,
-     "dx": 90,
+     "size": 82,
      "fit": true,
-     "max_size": 130
+     "max_size": 82,
+     "shadow": 0.6,
+     "dx": 70
     }
    ]
   },
@@ -292,7 +303,7 @@
    "start": 23.42,
    "end": 25.72,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "never been",
@@ -300,14 +311,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "t": "PRE-APPROVED?",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 260
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -316,7 +328,7 @@
    "start": 25.8,
    "end": 28.45,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "comment the word",
@@ -324,14 +336,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 125
+     "max_size": 78
     },
     {
      "t": "\"READY\"",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 300
+     "max_size": 190,
+     "shadow": 0.28
     }
    ]
   }

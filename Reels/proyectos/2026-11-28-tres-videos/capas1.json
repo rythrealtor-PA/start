@@ -1,12 +1,103 @@
 {
- "max_width": 690,
+ "max_width": 760,
+ "backgrounds": [
+  {
+   "video": "../../broll/nyc-calle-1080.mp4",
+   "start": 0.0,
+   "end": 1.4,
+   "fade_in": 0,
+   "fade_out": 0.12
+  },
+  {
+   "video": "../../broll/jim-thorpe-kenburns.mp4",
+   "start": 1.28,
+   "end": 5.47,
+   "fade_in": 0.12,
+   "fade_out": 0.25
+  }
+ ],
  "overlays": [
+  {
+   "style": "4-hook-text",
+   "start": 0.0,
+   "end": 1.85,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "t": "more",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78
+    },
+    {
+     "t": "NEW YORKERS",
+     "font": "heavy",
+     "color": "#FFFFFF",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.75
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 1.9,
+   "end": 3.4,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "t": "are moving to the",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78
+    },
+    {
+     "t": "POCONOS",
+     "font": "heavy",
+     "color": "#FFFFFF",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.75
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 3.45,
+   "end": 5.45,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "t": "here are the top",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78
+    },
+    {
+     "t": "5 REASONS",
+     "font": "heavy",
+     "color": "#FFFFFF",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.75
+    }
+   ]
+  },
   {
    "style": "2-texto-grande",
    "start": 5.5,
    "end": 7.5,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "number one is",
@@ -14,14 +105,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "SPACE",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -30,7 +122,7 @@
    "start": 10.48,
    "end": 11.25,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "a whole house with a",
@@ -38,14 +130,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "BACKYARD",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -54,7 +147,7 @@
    "start": 11.3,
    "end": 13.75,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "still 2 hours from",
@@ -62,14 +155,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "NEW YORK",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -78,7 +172,7 @@
    "start": 13.8,
    "end": 16.25,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "close to your",
@@ -86,14 +180,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "FAMILY & WORK",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -102,7 +197,7 @@
    "start": 17.4,
    "end": 19.45,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "the third reason",
@@ -110,14 +205,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "REMOTE WORK",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -126,7 +222,7 @@
    "start": 23.6,
    "end": 25.85,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "close to the",
@@ -134,14 +230,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "LAKES & TRAILS",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -150,7 +247,7 @@
    "start": 28.95,
    "end": 30.7,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "a private",
@@ -158,14 +255,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "NEIGHBORHOOD",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -174,7 +272,7 @@
    "start": 30.76,
    "end": 32.6,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "reason number five",
@@ -182,14 +280,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "PRIVACY",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -198,7 +297,7 @@
    "start": 32.64,
    "end": 35.1,
    "overlap": 20,
-   "min_top": 140,
+   "min_top": 240,
    "lines": [
     {
      "t": "you'll sleep",
@@ -206,14 +305,15 @@
      "color": "#FFFFFF",
      "shadow": 0.85,
      "fit": true,
-     "max_size": 110
+     "max_size": 78
     },
     {
      "t": "BETTER",
      "font": "heavy",
      "color": "#161616",
      "fit": true,
-     "max_size": 240
+     "max_size": 165,
+     "shadow": 0.28
     }
    ]
   },
@@ -222,18 +322,18 @@
    "start": 35.16,
    "end": 37.6,
    "front": true,
-   "y": 380,
-   "gap": -70,
+   "y": 420,
+   "gap": -45,
    "lines": [
     {
      "t": "New Yorkers,",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 150,
+     "size": 120,
      "fit": true,
-     "max_size": 150,
+     "max_size": 120,
      "shadow": 0.6,
-     "dx": -110
+     "dx": -90
     },
     {
      "t": "which one",
@@ -242,9 +342,9 @@
       "#6E1E3A",
       "#E36A3F"
      ],
-     "size": 210,
+     "size": 150,
      "fit": true,
-     "max_size": 210,
+     "max_size": 150,
      "opacity": 1.0,
      "shadow": 0.3,
      "dx": 0
@@ -253,11 +353,11 @@
      "t": "will make you move?",
      "font": "didone",
      "color": "#FFFFFF",
-     "size": 110,
+     "size": 82,
      "fit": true,
-     "max_size": 110,
+     "max_size": 82,
      "shadow": 0.6,
-     "dx": 60
+     "dx": 70
     }
    ]
   }

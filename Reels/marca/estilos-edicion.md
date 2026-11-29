@@ -94,3 +94,15 @@ ffmpeg -i proyectos/X/v3_texto.mp4 -vf "ass=proyectos/X/subs_final.ass:fontsdir=
 ```
 - Prueba de cómo salen con la herramienta: `referencias/estilos/6-7-demo-herramienta.jpg`.
 - Opciones nuevas de línea: `"gradient": [color1, color2]`, `"opacity"` (0–1), `"dx"` (desplazamiento horizontal en px). Fuentes nuevas: `didone`, `didone_italic`, `sans_bold`.
+
+---
+
+## ⚠️ Tamaños para Reels / TikTok (regla del usuario, 2026-11-29: "los textos y títulos son muy grandes")
+Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos de arriba son anteriores y quedaron demasiado grandes.
+- Bloque de texto: `"max_width": 760` (deja libre la columna de botones de la derecha) y `"min_top": 240` (no entra al encabezado de la app).
+- Estilos 2/4/5: frase serif `max_size` 78, palabra grande `max_size` 165 (190 solo para 1–2 palabras como "DM" o "READY").
+- Estilo 6: 120 / 150 (palabra del medio) / 82, `gap` -45, `dx` ±90.
+- Estilo 7: atrás 72 (sans) + 175 (itálica con degradado); adelante 60 + 84.
+- Números que cuentan: `max_size` 150.
+- Animaciones en panel (940×330): ponerlas al 82% (≈770 px de ancho). Contador de razones: 150 px, en (24, 240). Iconos laterales: ≈80%.
+- Plantilla completa: `proyectos/2026-11-28-tres-videos/generar_capas.py`.
