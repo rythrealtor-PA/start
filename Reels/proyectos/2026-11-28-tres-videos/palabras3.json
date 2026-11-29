@@ -1,0 +1,544 @@
+{
+ "source": "tomas/2026-11-28/video3.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "en",
+ "duration": 28.533333,
+ "words": [
+  {
+   "w": "They",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "told",
+   "start": 0.18,
+   "end": 0.42
+  },
+  {
+   "w": "me",
+   "start": 0.42,
+   "end": 0.52
+  },
+  {
+   "w": "their",
+   "start": 0.52,
+   "end": 0.7
+  },
+  {
+   "w": "budget",
+   "start": 0.7,
+   "end": 0.96
+  },
+  {
+   "w": "was",
+   "start": 0.96,
+   "end": 1.22
+  },
+  {
+   "w": "$350",
+   "start": 1.22,
+   "end": 1.82
+  },
+  {
+   "w": ",000,",
+   "start": 1.82,
+   "end": 3.1
+  },
+  {
+   "w": "but",
+   "start": 3.1,
+   "end": 3.28
+  },
+  {
+   "w": "the",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "w": "lender",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "w": "approved",
+   "start": 3.6,
+   "end": 3.94
+  },
+  {
+   "w": "them",
+   "start": 3.94,
+   "end": 4.16
+  },
+  {
+   "w": "for",
+   "start": 4.16,
+   "end": 4.34
+  },
+  {
+   "w": "$200",
+   "start": 4.34,
+   "end": 4.72
+  },
+  {
+   "w": ",000.",
+   "start": 4.72,
+   "end": 5.22
+  },
+  {
+   "w": "Being",
+   "start": 5.28,
+   "end": 5.38
+  },
+  {
+   "w": "ready",
+   "start": 5.38,
+   "end": 5.64
+  },
+  {
+   "w": "to",
+   "start": 5.64,
+   "end": 5.78
+  },
+  {
+   "w": "buy",
+   "start": 5.78,
+   "end": 5.92
+  },
+  {
+   "w": "a",
+   "start": 5.92,
+   "end": 6.02
+  },
+  {
+   "w": "house",
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "w": "and",
+   "start": 6.26,
+   "end": 6.5
+  },
+  {
+   "w": "being",
+   "start": 6.5,
+   "end": 6.68
+  },
+  {
+   "w": "able",
+   "start": 6.68,
+   "end": 7.08
+  },
+  {
+   "w": "to",
+   "start": 7.08,
+   "end": 7.28
+  },
+  {
+   "w": "buy",
+   "start": 7.28,
+   "end": 7.56
+  },
+  {
+   "w": "one",
+   "start": 7.56,
+   "end": 7.84
+  },
+  {
+   "w": "are",
+   "start": 7.84,
+   "end": 8.34
+  },
+  {
+   "w": "two",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "w": "different",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "w": "things.",
+   "start": 8.86,
+   "end": 9.18
+  },
+  {
+   "w": "Your",
+   "start": 9.34,
+   "end": 9.48
+  },
+  {
+   "w": "budget",
+   "start": 9.48,
+   "end": 9.82
+  },
+  {
+   "w": "is",
+   "start": 9.82,
+   "end": 10.06
+  },
+  {
+   "w": "what",
+   "start": 10.06,
+   "end": 10.22
+  },
+  {
+   "w": "you",
+   "start": 10.22,
+   "end": 10.34
+  },
+  {
+   "w": "feel",
+   "start": 10.34,
+   "end": 10.52
+  },
+  {
+   "w": "comfortable",
+   "start": 10.52,
+   "end": 11.0
+  },
+  {
+   "w": "paying.",
+   "start": 11.0,
+   "end": 11.44
+  },
+  {
+   "w": "Your",
+   "start": 11.9,
+   "end": 12.02
+  },
+  {
+   "w": "pre",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "w": "-approval",
+   "start": 12.22,
+   "end": 12.56
+  },
+  {
+   "w": "is",
+   "start": 12.56,
+   "end": 12.74
+  },
+  {
+   "w": "what",
+   "start": 12.74,
+   "end": 12.88
+  },
+  {
+   "w": "the",
+   "start": 12.88,
+   "end": 13.02
+  },
+  {
+   "w": "bank",
+   "start": 13.02,
+   "end": 13.2
+  },
+  {
+   "w": "says,",
+   "start": 13.2,
+   "end": 13.56
+  },
+  {
+   "w": "based",
+   "start": 13.78,
+   "end": 14.04
+  },
+  {
+   "w": "on",
+   "start": 14.04,
+   "end": 14.28
+  },
+  {
+   "w": "your",
+   "start": 14.28,
+   "end": 14.42
+  },
+  {
+   "w": "income,",
+   "start": 14.42,
+   "end": 14.86
+  },
+  {
+   "w": "your",
+   "start": 15.2,
+   "end": 15.26
+  },
+  {
+   "w": "debt,",
+   "start": 15.26,
+   "end": 15.52
+  },
+  {
+   "w": "your",
+   "start": 15.78,
+   "end": 15.88
+  },
+  {
+   "w": "credit",
+   "start": 15.88,
+   "end": 16.22
+  },
+  {
+   "w": "and",
+   "start": 16.22,
+   "end": 16.52
+  },
+  {
+   "w": "your",
+   "start": 16.52,
+   "end": 16.68
+  },
+  {
+   "w": "down",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "w": "payment.",
+   "start": 16.9,
+   "end": 17.18
+  },
+  {
+   "w": "So",
+   "start": 17.72,
+   "end": 17.76
+  },
+  {
+   "w": "before",
+   "start": 17.76,
+   "end": 17.96
+  },
+  {
+   "w": "you",
+   "start": 17.96,
+   "end": 18.12
+  },
+  {
+   "w": "fall",
+   "start": 18.12,
+   "end": 18.32
+  },
+  {
+   "w": "in",
+   "start": 18.32,
+   "end": 18.44
+  },
+  {
+   "w": "love",
+   "start": 18.44,
+   "end": 18.58
+  },
+  {
+   "w": "with",
+   "start": 18.58,
+   "end": 18.74
+  },
+  {
+   "w": "a",
+   "start": 18.74,
+   "end": 18.86
+  },
+  {
+   "w": "house,",
+   "start": 18.86,
+   "end": 19.12
+  },
+  {
+   "w": "talk",
+   "start": 19.56,
+   "end": 19.66
+  },
+  {
+   "w": "to",
+   "start": 19.66,
+   "end": 19.84
+  },
+  {
+   "w": "a",
+   "start": 19.84,
+   "end": 19.94
+  },
+  {
+   "w": "lender.",
+   "start": 19.94,
+   "end": 20.14
+  },
+  {
+   "w": "It",
+   "start": 20.26,
+   "end": 20.36
+  },
+  {
+   "w": "takes",
+   "start": 20.36,
+   "end": 20.6
+  },
+  {
+   "w": "one",
+   "start": 20.6,
+   "end": 20.88
+  },
+  {
+   "w": "conversation",
+   "start": 20.88,
+   "end": 21.44
+  },
+  {
+   "w": "and",
+   "start": 21.44,
+   "end": 21.8
+  },
+  {
+   "w": "it",
+   "start": 21.8,
+   "end": 21.96
+  },
+  {
+   "w": "saves",
+   "start": 21.96,
+   "end": 22.18
+  },
+  {
+   "w": "you",
+   "start": 22.18,
+   "end": 22.36
+  },
+  {
+   "w": "a",
+   "start": 22.36,
+   "end": 22.5
+  },
+  {
+   "w": "broken",
+   "start": 22.5,
+   "end": 22.7
+  },
+  {
+   "w": "heart.",
+   "start": 22.7,
+   "end": 23.04
+  },
+  {
+   "w": "If",
+   "start": 23.42,
+   "end": 23.6
+  },
+  {
+   "w": "you've",
+   "start": 23.6,
+   "end": 23.78
+  },
+  {
+   "w": "never",
+   "start": 23.78,
+   "end": 24.06
+  },
+  {
+   "w": "been",
+   "start": 24.06,
+   "end": 24.26
+  },
+  {
+   "w": "pre",
+   "start": 24.26,
+   "end": 24.48
+  },
+  {
+   "w": "-approved,",
+   "start": 24.48,
+   "end": 24.8
+  },
+  {
+   "w": "comment",
+   "start": 24.94,
+   "end": 25.08
+  },
+  {
+   "w": "the",
+   "start": 25.08,
+   "end": 25.22
+  },
+  {
+   "w": "word",
+   "start": 25.22,
+   "end": 25.34
+  },
+  {
+   "w": "ready",
+   "start": 25.34,
+   "end": 25.64
+  },
+  {
+   "w": "and",
+   "start": 25.64,
+   "end": 25.82
+  },
+  {
+   "w": "I",
+   "start": 25.82,
+   "end": 25.94
+  },
+  {
+   "w": "will",
+   "start": 25.94,
+   "end": 26.06
+  },
+  {
+   "w": "send",
+   "start": 26.06,
+   "end": 26.28
+  },
+  {
+   "w": "you",
+   "start": 26.28,
+   "end": 26.38
+  },
+  {
+   "w": "what",
+   "start": 26.38,
+   "end": 26.54
+  },
+  {
+   "w": "to",
+   "start": 26.54,
+   "end": 26.68
+  },
+  {
+   "w": "bring",
+   "start": 26.68,
+   "end": 26.92
+  },
+  {
+   "w": "at",
+   "start": 26.92,
+   "end": 27.22
+  },
+  {
+   "w": "your",
+   "start": 27.22,
+   "end": 27.38
+  },
+  {
+   "w": "first",
+   "start": 27.38,
+   "end": 27.74
+  },
+  {
+   "w": "lender",
+   "start": 27.74,
+   "end": 28.08
+  },
+  {
+   "w": "meeting.",
+   "start": 28.08,
+   "end": 28.32
+  }
+ ]
+}

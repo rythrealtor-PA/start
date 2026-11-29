@@ -1,0 +1,339 @@
+{
+ "max_width": 1000,
+ "overlays": [
+  {
+   "style": "4-hook-text",
+   "start": 0.0,
+   "end": 3.05,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "they told me their budget was",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "count": 350,
+     "fmt": "${}K BUDGET",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 240,
+     "count_delay": 1.1,
+     "count_time": 0.8
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 3.1,
+   "end": 5.3,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "but the lender approved",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "count": 200,
+     "fmt": "${}K REAL BUDGET",
+     "font": "heavy",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "fit": true,
+     "max_size": 240,
+     "count_delay": 1.1,
+     "count_time": 0.7,
+     "shadow": 0.3
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 5.36,
+   "end": 6.45,
+   "front": true,
+   "y": 1270,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "Being",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "ready",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 0.9,
+     "shadow": 0.15,
+     "dx": 10,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "to buy",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 150,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 6.5,
+   "end": 9.33,
+   "front": true,
+   "y": 1270,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "being",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "able",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 0.9,
+     "shadow": 0.15,
+     "dx": 10,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "to buy one.",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 90,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  },
+  {
+   "style": "7-atras",
+   "start": 9.4,
+   "end": 11.75,
+   "overlap": 110,
+   "gap": -150,
+   "lines": [
+    {
+     "t": "your",
+     "font": "sans_bold",
+     "color": "#FFFFFF",
+     "size": 110,
+     "shadow": 0.5,
+     "dx": -170
+    },
+    {
+     "t": "budget",
+     "font": "didone_italic",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 250,
+     "opacity": 0.92,
+     "shadow": 0.15
+    }
+   ]
+  },
+  {
+   "style": "7-adelante",
+   "start": 9.6,
+   "end": 11.75,
+   "front": true,
+   "y": 1180,
+   "gap": -95,
+   "lines": [
+    {
+     "t": "what you feel",
+     "font": "sans_bold",
+     "color": "#FFFFFF",
+     "size": 90,
+     "shadow": 0.55,
+     "dx": -60
+    },
+    {
+     "t": "comfortable paying",
+     "font": "didone_italic",
+     "color": "#FFFFFF",
+     "size": 120,
+     "shadow": 0.55,
+     "dx": 40
+    }
+   ]
+  },
+  {
+   "style": "2-texto-grande",
+   "start": 11.9,
+   "end": 13.75,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "your pre-approval is",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "t": "WHAT THE BANK SAYS",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 260
+    }
+   ]
+  },
+  {
+   "style": "2-texto-grande",
+   "start": 17.75,
+   "end": 20.2,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "before you fall in love,",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "t": "TALK TO A LENDER",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 260
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 20.3,
+   "end": 23.3,
+   "front": true,
+   "y": 1270,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "one",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "conversation",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 0.9,
+     "shadow": 0.15,
+     "dx": 0,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "saves your heart.",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 90,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  },
+  {
+   "style": "2-texto-grande",
+   "start": 23.42,
+   "end": 25.72,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "never been",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "t": "PRE-APPROVED?",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 260
+    }
+   ]
+  },
+  {
+   "style": "2-texto-grande",
+   "start": 25.8,
+   "end": 28.45,
+   "overlap": 20,
+   "min_top": 140,
+   "lines": [
+    {
+     "t": "comment the word",
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 125
+    },
+    {
+     "t": "\"READY\"",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 300
+    }
+   ]
+  }
+ ]
+}

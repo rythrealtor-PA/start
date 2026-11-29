@@ -246,7 +246,30 @@ def scene_disagree(t, T):
     return base
 
 
-SCENES = {"roof": scene_roof, "disagree": scene_disagree}
+# ---------- escena 3: lista numerada animada (p. ej. lo que pide el banco) ----------
+LIST_CFG = {"title": "What the bank checks", "items": ["Income", "Credit", "Debt", "Down payment"], "times": [0.4, 1.3, 1.9, 2.7]}
+
+
+def scene_list(t, T):
+    a_in, a_out = ease(prog(t, 0, 0.3)), 1 - ease(prog(t, T - 0.3, T))
+    A = a_in * a_out
+    base = panel(A)
+    d0 = ImageDraw.Draw(base)
+    text(d0, (PW / 2, 42), LIST_CFG["title"], font(FONT_B, 30), GOLD + (int(255 * A),))
+    fI, fN = font(FONT_B, 38), font(FONT_B, 30)
+    pos = [(70, 125), (500, 125), (70, 235), (500, 235)]
+    for i, (name, st) in enumerate(zip(LIST_CFG["items"], LIST_CFG["times"])):
+        p_ = prog(t, st, st + 0.35)
+        if p_ <= 0: continue
+        L = layer(); d = ImageDraw.Draw(L); x, y = pos[i]
+        d.ellipse((P(x), P(y - 30), P(x + 60), P(y + 30)), fill=GOLD + (255,))
+        text(d, (x + 30, y + 1), str(i + 1), fN, (20, 24, 32, 255))
+        text(d, (x + 80, y + 2), name, fI, CREAM + (255,), anchor="lm")
+        put(base, pop_scale(L, 0.6 + 0.4 * back(p_), x + 30, y), A * ease(p_))
+    return base
+
+
+SCENES = {"roof": scene_roof, "disagree": scene_disagree, "list": scene_list}
 
 
 def main():
@@ -254,7 +277,11 @@ def main():
     ap.add_argument("--scene", required=True, choices=SCENES)
     ap.add_argument("--seconds", type=float, required=True)
     ap.add_argument("--out", required=True); ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--title"); ap.add_argument("--items", help="separados por coma"); ap.add_argument("--times", help="segundos, separados por coma")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    if a.title: LIST_CFG["title"] = a.title
+    if a.items: LIST_CFG["items"] = [x.strip() for x in a.items.split(",")]
+    if a.times: LIST_CFG["times"] = [float(x) for x in a.times.split(",")]
     n = int(round(a.seconds * a.fps))
     for i in range(n):
         im = SCENES[a.scene](i / a.fps, a.seconds).resize((PW, PH), Image.LANCZOS)
