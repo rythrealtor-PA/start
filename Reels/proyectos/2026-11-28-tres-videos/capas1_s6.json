@@ -1,0 +1,49 @@
+{
+ "max_width": 1000,
+ "overlays": [
+  {
+   "style": "6-palabra-del-medio",
+   "start": 35.16,
+   "end": 37.6,
+   "front": true,
+   "y": 380,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "New Yorkers,",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 150,
+     "fit": true,
+     "max_size": 150,
+     "shadow": 0.6,
+     "dx": -110
+    },
+    {
+     "t": "which one",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 210,
+     "fit": true,
+     "max_size": 210,
+     "opacity": 1.0,
+     "shadow": 0.3,
+     "dx": 0
+    },
+    {
+     "t": "will make you move?",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 110,
+     "fit": true,
+     "max_size": 110,
+     "shadow": 0.6,
+     "dx": 60
+    }
+   ]
+  }
+ ]
+}

@@ -222,7 +222,7 @@
    "start": 35.16,
    "end": 37.6,
    "front": true,
-   "y": 1270,
+   "y": 380,
    "gap": -70,
    "lines": [
     {
@@ -245,8 +245,8 @@
      "size": 210,
      "fit": true,
      "max_size": 210,
-     "opacity": 0.9,
-     "shadow": 0.15,
+     "opacity": 1.0,
+     "shadow": 0.3,
      "dx": 0
     },
     {

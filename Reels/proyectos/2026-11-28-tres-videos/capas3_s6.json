@@ -1,0 +1,131 @@
+{
+ "max_width": 1000,
+ "overlays": [
+  {
+   "style": "6-palabra-del-medio",
+   "start": 5.36,
+   "end": 6.45,
+   "front": true,
+   "y": 380,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "Being",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "ready",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 1.0,
+     "shadow": 0.3,
+     "dx": 10,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "to buy",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 150,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 6.5,
+   "end": 9.33,
+   "front": true,
+   "y": 380,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "being",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "able",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 1.0,
+     "shadow": 0.3,
+     "dx": 10,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "to buy one.",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 90,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 20.3,
+   "end": 23.3,
+   "front": true,
+   "y": 380,
+   "gap": -70,
+   "lines": [
+    {
+     "t": "one",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 190,
+     "shadow": 0.6,
+     "dx": -150
+    },
+    {
+     "t": "conversation",
+     "font": "didone",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 230,
+     "opacity": 1.0,
+     "shadow": 0.3,
+     "dx": 0,
+     "fit": true,
+     "max_size": 230
+    },
+    {
+     "t": "saves your heart.",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 130,
+     "shadow": 0.6,
+     "dx": 90,
+     "fit": true,
+     "max_size": 130
+    }
+   ]
+  }
+ ]
+}

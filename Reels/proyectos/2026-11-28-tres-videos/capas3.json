@@ -64,7 +64,7 @@
    "start": 5.36,
    "end": 6.45,
    "front": true,
-   "y": 1270,
+   "y": 380,
    "gap": -70,
    "lines": [
     {
@@ -83,8 +83,8 @@
       "#E36A3F"
      ],
      "size": 230,
-     "opacity": 0.9,
-     "shadow": 0.15,
+     "opacity": 1.0,
+     "shadow": 0.3,
      "dx": 10,
      "fit": true,
      "max_size": 230
@@ -106,7 +106,7 @@
    "start": 6.5,
    "end": 9.33,
    "front": true,
-   "y": 1270,
+   "y": 380,
    "gap": -70,
    "lines": [
     {
@@ -125,8 +125,8 @@
       "#E36A3F"
      ],
      "size": 230,
-     "opacity": 0.9,
-     "shadow": 0.15,
+     "opacity": 1.0,
+     "shadow": 0.3,
      "dx": 10,
      "fit": true,
      "max_size": 230
@@ -250,7 +250,7 @@
    "start": 20.3,
    "end": 23.3,
    "front": true,
-   "y": 1270,
+   "y": 380,
    "gap": -70,
    "lines": [
     {
@@ -269,8 +269,8 @@
       "#E36A3F"
      ],
      "size": 230,
-     "opacity": 0.9,
-     "shadow": 0.15,
+     "opacity": 1.0,
+     "shadow": 0.3,
      "dx": 0,
      "fit": true,
      "max_size": 230
