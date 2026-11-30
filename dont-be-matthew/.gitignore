@@ -1,0 +1,10 @@
+.venv/
+src/
+out/
+work/
+stills/
+*.mp4
+*.mov
+*.wav
+*.npy
+__pycache__/

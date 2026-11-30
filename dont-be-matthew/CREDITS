@@ -1,0 +1,19 @@
+Don't Be Matthew — credits for third-party material
+
+Presenter video and voice: the creator's own recording (used as provided).
+
+Fonts (SIL Open Font License 1.1, files and licences in fonts/):
+  Oleo Script — Soytutype / Google Fonts — fonts/OFL-oleoscript.txt
+  Alfa Slab One — JM Solé / Google Fonts — fonts/OFL-alfaslabone.txt
+  Jost — indestructible type* / Google Fonts — fonts/OFL-jost.txt
+
+Music: original score written for this film (tools/score.py), played with sampled instruments:
+  Samples (CC0): Karoryfer Samples / sfzinstruments (jazz double bass "Sneakybass"),
+  VS Chamber Orchestra: Community Edition (Versilian Studios) (muted trumpet),
+  Versilian Community Sample Library (Versilian Studios) (vibraphone, glockenspiel).
+Brushes, finger snaps, foley and room tone: synthesised in code (no samples).
+
+Drawings: made in code for this film (Matthew, the house, props), in the Mid-century Cartoon style.
+
+Tools (not part of the picture or sound): MediaPipe selfie segmentation and face landmarker models
+(Google, Apache License 2.0) for the person matte and face tracking; faster-whisper (MIT) for word timings.
