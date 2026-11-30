@@ -125,3 +125,11 @@ The voice sits about 10 dB above the music. The music ducks about 8 dB under the
 3. The overlay page (`index.html`, canvas 2D, the style's off-register engine) renders two transparent layers: **back** (behind the presenter: the closing title) and **front** (card, captions, headers, pop-ups). These are captured as PNG with alpha.
 4. Compositing (Python): plate → back layer → presenter matte → front layer → light grain.
 5. Score and foley from the same timeline (`timeline.json`); mix voice + music (ducked) + foley; mux; loudness −14 LUFS.
+
+## 11. What changed in production (after measuring the plate)
+
+- **The face sits lower than expected** (chin y 1063–1164, forehead 570–722), so the card became a wide strip (880×330 at y 1290–1620). The captions sit under the chin (y ≈ 1222). The chapter headers were dropped to keep the reading load low: the pop-ups on the wall (calendar, "?" bubbles, −$50K) carry those beats instead.
+- **Reading times** (readcheck: all OK). The price lands on "price" (7.14 s). The bubbles come in on "people start asking" (18.8 s). "Could have sold for $410,000" comes in at 25.6 s, and −$50K on "less than he could have" (27.0 s). The CTA comes in 0.2 s before "talk" (33.98 s).
+- **The ending:** the presenter's last frame (35.8 s) is held for 1.6 s with a slow 3 % push, so the CTA stays on screen ≥ 3 s. The film is 37.4 s long.
+- **"Don't be Matthew" lands in silence.** The music stays out from 29.5 s; the MATTHEW stamp and the bright G chord land right after the word (30.64 s). Whisper check of the final mix: 97.7 % of words match. The only miss is "Matthew" in that line, which Whisper also mishears in the dry voice; the caption and the title spell it out.
+- **Not the demo again:** the structure (cautionary tale vs. set-up guide), the opening (script kicker plus iris on the character vs. a box opening), the signature shot (the title behind the presenter vs. a pull-back over a floor plan), the camera (a card over live video), the score shape (three silences, half-time slump, payoff up a step) and the ending (CTA plus title, no iris-out end card) all differ.
