@@ -1,0 +1,17 @@
+Script 5 · You Accepted an Offer — credits for third-party material
+
+Script and on-screen beats: the creator's own (SCRIPT 5 · You accepted an offer).
+Logo: the Ashwood Real Estate Firm emblem, provided by the creator (used as provided).
+Voice: Kokoro-82M text-to-speech (hexgrad, Apache License 2.0) via kokoro-onnx (MIT), voice "am_michael". AI-generated.
+
+Fonts (SIL Open Font License 1.1, licences in fonts/):
+  Oleo Script — Soytutype / Google Fonts · Alfa Slab One — JM Solé / Google Fonts · Jost — indestructible type* / Google Fonts
+
+Music: original score written for this film (tools/score.py), played with sampled instruments:
+  Samples (CC0): Karoryfer Samples / sfzinstruments (jazz double bass "Sneakybass"),
+  Versilian Community Sample Library (Versilian Studios) (vibraphone),
+  VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner) (muted trumpet).
+Finger snaps, ticks, all foley (party horn, fireworks, record scratch, creak, clatter, stamps, key jingle, shine, pops) and room tone: synthesised in code.
+
+Drawings and animation: made in code for this film in the Mid-century Cartoon style.
+Speech check: faster-whisper (MIT).

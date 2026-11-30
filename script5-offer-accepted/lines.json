@@ -1,0 +1,11 @@
+[
+ {"id": "h1", "text": "You accepted an offer on your house?", "voice": "am_michael", "speed": 1.0},
+ {"id": "h2", "text": "Don't celebrate yet.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l2", "text": "Here's what happens next.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l3", "text": "First, the buyer does the home inspection. They might ask for some repairs.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l4", "text": "Then, if they're getting a loan, the bank sends an appraiser to make sure the house is worth the price.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l5", "text": "After that, the loan gets final approval.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l6", "text": "And then, closing day. From offer to closing, it usually takes about thirty to forty-five days.", "voice": "am_michael", "speed": 0.92, "asr": "And then, closing day. From offer to closing, it usually takes about 30 to 45 days."},
+ {"id": "l7", "text": "My advice: keep the house clean and ready the whole time.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l8", "text": "Thinking about selling? Comment sell, and I'll walk you through it.", "voice": "am_michael", "speed": 0.92}
+]
