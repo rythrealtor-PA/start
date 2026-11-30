@@ -581,7 +581,8 @@ function composite(c) {
   const [a, b, cc, d] = bbox(cs);
   const x0 = Math.max(0, Math.floor(PX(a)) - 2), y0 = Math.max(0, Math.floor(PY(b)) - 2), x1 = Math.min(BW, Math.ceil(PX(cc)) + 2), y1 = Math.min(BH, Math.ceil(PY(d)) + 2);
   const w = x1 - x0, h = y1 - y0, key = w + 'x' + h;
-  const img = IMGS[key] || (IMGS[key] = new ImageData(w, h)), o = img.data;
+  if (!IMGS.cur || IMGS.key !== key) { IMGS.cur = new ImageData(w, h); IMGS.key = key; }   // one buffer: the framing changes size every frame
+  const img = IMGS.cur, o = img.data;
   const fd = TG.fx.getImageData(x0, y0, w, h).data, pp = hex(C.paper), Ls = ORDER.map(n => [TG.L[n], LAYERS[n].col, LAYERS[n].alpha]);
   for (let y = 0; y < h; y++) {
     const row = (y + y0) * BW + x0;
