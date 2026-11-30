@@ -1,0 +1,668 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Before You Tour</title>
+<style>
+@font-face{font-family:CB;src:url(fonts/Caveat-Bold.ttf);font-display:block}
+@font-face{font-family:CM;src:url(fonts/Caveat-Medium.ttf);font-display:block}
+@font-face{font-family:CS;src:url(fonts/Caveat-SemiBold.ttf);font-display:block}
+html,body{margin:0;background:#f3eadb;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Before You Tour: the buyer agreement in plain English (Tablet Sketch Explainer, vertical 1080x1920, 24 fps, 48.5 s).
+// Engine from the style (pencil brush with a paper-grain threshold, offset colour blocks revealed along a colouring path,
+// stroke-by-stroke lettering, a canvas-gesture camera, a stylus). The page is one 1080x1660 sheet drawn into buffers at 2x.
+// ?from=&to= renders a stretch (window.DUR = to - from); ?clean=1 hides the stylus and subtitles (stills).
+const W = 1080, H = 1920, FPS = 24, FULL = 48.5;
+const QS = new URLSearchParams(location.search);
+const FROM = +(QS.get('from') ?? 0), TO = +(QS.get('to') ?? FULL), CLEAN = QS.get('clean') === '1';
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+
+// ---------- canvas domain (world units) and buffer resolution ----------
+const X0 = -150, Y0 = -160, DW = 1380, DH = 2440, S = 2.0;
+const BW = Math.round(DW * S), BH = Math.round(DH * S);
+const PX = x => (x - X0) * S, PY = y => (y - Y0) * S;
+
+// ---------- palette ----------
+const C = {
+  paper: '#f3eadb', graphite: '#43362e', light: '#a8998a', coral: '#dc6a4c', mustard: '#f1c04f',
+  sand: '#e8cba0', sandDk: '#c9a57a', slate: '#8fa5b8', brick: '#c8775e', teal: '#6aa89e', glass: '#bdd8e4',
+  shadow: '#d9c9ad', page: '#fbf6ea', paperHi: '#fdf9ef', sky: '#a9c8dc', sage: '#a9c79a', rose: '#efb09c', lav: '#bcaed6'
+};
+const hex = c => [parseInt(c.slice(1, 3), 16) / 255, parseInt(c.slice(3, 5), 16) / 255, parseInt(c.slice(5, 7), 16) / 255];
+
+// ---------- seeded randomness and noise ----------
+function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+let R = mulberry(20261130);
+const rnd = (a = 0, b = 1) => a + (b - a) * R();
+function h2(x, y) { let n = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263); n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; }
+function vn(x, y) { const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = h2(xi, yi), b = h2(xi + 1, yi), c = h2(xi, yi + 1), d = h2(xi + 1, yi + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
+const n1 = (s, seed) => vn(s, seed * 13.7);
+const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const lerp = (a, b, t) => a + (b - a) * t;
+const eio = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const eo = t => 1 - Math.pow(1 - clamp(t), 3);
+const TAU = Math.PI * 2;
+
+// ---------- paper grain (buffer resolution, fixed to the canvas) ----------
+let GRAIN, GRAIN2;
+function buildGrain() {
+  const N = BW * BH, wn = new Float32Array(N), tmp = new Float32Array(N);
+  GRAIN = new Float32Array(N); GRAIN2 = new Float32Array(N);
+  const GK = 1.5 / S;   // grain is sized in canvas units (the same paper as the 10 s version at 1.5×)
+  for (let i = 0; i < N; i++) wn[i] = h2(Math.floor(i % BW * GK) * 3 + 11, Math.floor((i / BW | 0) * GK) * 7 + 5);
+  for (let y = 0; y < BH; y++) { const o = y * BW; for (let x = 0; x < BW; x++) tmp[o + x] = (wn[o + Math.max(0, x - 1)] + wn[o + x] + wn[o + Math.min(BW - 1, x + 1)]) / 3; }
+  for (let y = 0; y < BH; y++) { const a = Math.max(0, y - 1) * BW, b = y * BW, c = Math.min(BH - 1, y + 1) * BW;
+    for (let x = 0; x < BW; x++) {
+      const fine = (tmp[a + x] + tmp[b + x] + tmp[c + x]) / 3;
+      const gx = x * GK, gy = y * GK, g = 0.45 * fine * 1.6 - 0.22 + 0.35 * vn(gx / 2.3 + gy * 0.35 / 2.3, gy / 1.6) + 0.2 * vn(gx / 7, gy / 7);
+      GRAIN[b + x] = g; GRAIN2[b + x] = vn(gx / 90, gy / 90) * 0.6 + vn(gx / 23, gy / 23) * 0.4;
+    } }
+  let m = 0, v = 0, n = 0; for (let i = 0; i < N; i += 7) { m += GRAIN[i]; n++; } m /= n; for (let i = 0; i < N; i += 7) v += (GRAIN[i] - m) ** 2; v = Math.sqrt(v / n);
+  for (let i = 0; i < N; i++) GRAIN[i] = clamp(0.5 + (GRAIN[i] - m) / v * 0.2);
+}
+
+// ---------- drawing targets: pencil layers (coverage buffers) + colour canvas; a cache copy of each ----------
+const LAYERS = { light: { col: hex(C.light), alpha: 0.55 }, graph: { col: hex(C.graphite), alpha: 0.95 }, coral: { col: hex(C.coral), alpha: 0.95 } };
+const ORDER = ['light', 'graph', 'coral'];
+function mkCanvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
+function mkTarget() { const fc = mkCanvas(BW, BH); return { L: { light: new Float32Array(BW * BH), graph: new Float32Array(BW * BH), coral: new Float32Array(BW * BH) }, fc, fx: fc.getContext('2d', { willReadFrequently: true }) }; }
+let CACHE, WORK, TG, cacheK = 0;
+const WC = mkCanvas(BW, BH), wx = WC.getContext('2d');                       // composited canvas
+const TMP = mkCanvas(900, 900), tx = TMP.getContext('2d', { willReadFrequently: true });
+const TMP2 = mkCanvas(900, 900), tx2 = TMP2.getContext('2d');
+function tmpSize(c, w, h) { if (c.width < w || c.height < h) { c.width = Math.max(c.width, w); c.height = Math.max(c.height, h); } }
+
+// ---------- geometry ----------
+function spline(P, step = 2) {
+  if (P.length < 2) return P.slice();
+  const out = [];
+  for (let i = 0; i < P.length - 1; i++) {
+    const p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(P.length - 1, i + 2)];
+    const n = Math.max(1, Math.ceil(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / step));
+    for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t;
+      out.push([0.5 * ((2 * p1[0]) + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3),
+        0.5 * ((2 * p1[1]) + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)]); }
+  }
+  out.push(P[P.length - 1]); return out;
+}
+function resample(P, step) {
+  const out = [P[0].slice()]; let acc = 0;
+  for (let i = 1; i < P.length; i++) { let [x0, y0] = P[i - 1]; const [x1, y1] = P[i]; let d = Math.hypot(x1 - x0, y1 - y0);
+    while (acc + d >= step) { const t = (step - acc) / d; x0 += (x1 - x0) * t; y0 += (y1 - y0) * t; out.push([x0, y0]); d = Math.hypot(x1 - x0, y1 - y0); acc = 0; }
+    acc += d; }
+  return out;
+}
+function ell(cx, cy, rx, ry, rot = 0, a0 = 0, a1 = TAU, n = 64, wob = 0) { const P = [], c = Math.cos(rot), s = Math.sin(rot);
+  for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n, k = 1 + wob * Math.sin(2 * a), x = rx * Math.cos(a) * k, y = ry * Math.sin(a) * k; P.push([cx + x * c - y * s, cy + x * s + y * c]); } return P; }
+function bez(p0, p1, p2, p3, n = 24) { const P = []; for (let i = 0; i <= n; i++) { const t = i / n, u = 1 - t; P.push([u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0], u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1]]); } return P; }
+function rotP(P, cx, cy, a) { const c = Math.cos(a), s = Math.sin(a); return P.map(([x, y]) => [cx + (x - cx) * c - (y - cy) * s, cy + (x - cx) * s + (y - cy) * c]); }
+function bbox(P) { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const [x, y] of P) { if (x < a) a = x; if (y < b) b = y; if (x > c) c = x; if (y > d) d = y; } return [a, b, c, d]; }
+function centroid(P) { let x = 0, y = 0; for (const p of P) { x += p[0]; y += p[1]; } return [x / P.length, y / P.length]; }
+function roughen(P, amp = 1.6) {   // closed polygon, displaced along its normal by noise: a slightly ragged edge
+  const seed = rnd(0, 999), D = resample(P.concat([P[0]]), 3), N = D.length, out = [];
+  for (let i = 0; i < N; i++) { const a = D[(i - 1 + N) % N], b = D[(i + 1) % N]; let tx_ = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx_, ty) || 1; tx_ /= l; ty /= l;
+    const s = i * 3, off = amp * ((n1(s / 30, seed) - 0.5) * 1.6 + (n1(s / 4, seed + 5) - 0.5) * 0.9 + (h2(i, seed | 0) - 0.5) * 0.5);
+    out.push([D[i][0] - ty * off, D[i][1] + tx_ * off]); }
+  return out;
+}
+function plen(P) { let s = 0; for (let i = 1; i < P.length; i++) s += Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); return s; }
+function along(P, d) {   // point at arc length d on polyline P
+  for (let i = 1; i < P.length; i++) { const l = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); if (d <= l) { const u = l ? d / l : 0; return [lerp(P[i - 1][0], P[i][0], u), lerp(P[i - 1][1], P[i][1], u)]; } d -= l; }
+  return P[P.length - 1].slice();
+}
+function polyPath(c, P, k = 1, ox = 0, oy = 0) { c.moveTo(P[0][0] * k + ox, P[0][1] * k + oy); for (let i = 1; i < P.length; i++) c.lineTo(P[i][0] * k + ox, P[i][1] * k + oy); c.closePath(); }
+
+// ---------- the timeline of marks ----------
+// Each element: t0, d, kind (sound), apply(prog) into the current target TG, nib(prog) → world point the stylus is on.
+const EL = [];
+function addEl(e) { e.d = Math.max(e.d, 1 / FPS); if (e.ghost) { e.kind = 'none'; delete e.nib; } EL.push(e); return e.t0 + e.d; }
+
+// pencil stroke: stamps precomputed once (geometry never depends on progress → no flicker)
+function PEN(pts, o, t0, d) {
+  const lay = o.layer || 'graph';
+  const w = (o.w ?? 2.4) * 1.18, wob = o.wob ?? 0.8, press = o.p ?? 1, ta = o.ta ?? 0.18, tb = o.tb ?? 0.22, seed = rnd(0, 999);
+  let P = o.smooth === false ? pts : spline(pts, 2); P = resample(P, 0.55); if (P.length < 2) return t0;
+  const N = P.length, tot = (N - 1) * 0.55, st = new Float32Array(N * 4), nib = [];
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (let i = 0; i < N; i++) {
+    const a = P[Math.max(0, i - 2)], b = P[Math.min(N - 1, i + 2)]; let tx_ = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx_, ty) || 1; tx_ /= l; ty /= l;
+    const s = i * 0.55, off = wob * ((n1(s / 38, seed) - 0.5) * 2 + (n1(s / 9, seed + 3) - 0.5) * 0.5);
+    const qx = P[i][0] - ty * off, qy = P[i][1] + tx_ * off;
+    let p = Math.pow(clamp(s / (tot * ta + 1e-3)), 0.55) * Math.pow(clamp((tot - s) / (tot * tb + 1e-3)), 0.55);
+    p = press * (0.12 + 0.88 * p) * (0.82 + 0.18 * n1(s / 22, seed + 7));
+    const r = w * 0.5 * (0.5 + 0.5 * p) * S, cx = PX(qx), cy = PY(qy);
+    st[i * 4] = cx; st[i * 4 + 1] = cy; st[i * 4 + 2] = r; st[i * 4 + 3] = 0.3 + 0.7 * p;
+    x0 = Math.min(x0, cx - r); y0 = Math.min(y0, cy - r); x1 = Math.max(x1, cx + r); y1 = Math.max(y1, cy + r);
+    if (i % 8 === 0 || i === N - 1) nib.push([qx, qy]);
+  }
+  const bx0 = Math.max(0, Math.floor(x0 - 2)), by0 = Math.max(0, Math.floor(y0 - 2)), bx1 = Math.min(BW - 1, Math.ceil(x1 + 2)), by1 = Math.min(BH - 1, Math.ceil(y1 + 2));
+  const bw = bx1 - bx0 + 1, bh = by1 - by0 + 1;
+  return addEl({ t0, d, ghost: o.ghost, kind: lay === 'light' ? 'light' : (o.kind || 'pencil'), wx: centroid(nib),
+    nib: p => nib[Math.min(nib.length - 1, Math.floor(clamp(p) * (nib.length - 1)))],
+    apply(prog) {
+      const n = prog >= 1 ? N : Math.floor(prog * N); if (n < 2) return;
+      const B = new Float32Array(bw * bh);
+      for (let i = 0; i < n; i++) {
+        const cx = st[i * 4] - bx0, cy = st[i * 4 + 1] - by0, r = st[i * 4 + 2], val = st[i * 4 + 3];
+        const ix0 = Math.max(0, Math.floor(cx - r - 1)), ix1 = Math.min(bw - 1, Math.ceil(cx + r + 1)), iy0 = Math.max(0, Math.floor(cy - r - 1)), iy1 = Math.min(bh - 1, Math.ceil(cy + r + 1));
+        for (let y = iy0; y <= iy1; y++) { const dy = y + 0.5 - cy, row = y * bw; for (let x = ix0; x <= ix1; x++) { const dx = x + 0.5 - cx, cov = r - Math.sqrt(dx * dx + dy * dy) + 0.5; if (cov <= 0) continue; const v = (cov > 1 ? 1 : cov) * val; if (v > B[row + x]) B[row + x] = v; } }
+      }
+      const buf = TG.L[lay];
+      for (let y = 0; y < bh; y++) { const row = y * bw, o = (y + by0) * BW + bx0; for (let x = 0; x < bw; x++) { const v = B[row + x]; if (v) { const k = o + x; buf[k] = buf[k] + v - buf[k] * v; } } }
+    } });
+}
+// occlusion: an object in front clears the lines (and colour) already drawn inside its outline
+function OCC(poly, t0, names = ['light', 'graph', 'coral'], fills = true) {
+  const P = poly.map(([x, y]) => [PX(x), PY(y)]), [a, b, c, d] = bbox(P);
+  const x0 = Math.max(0, Math.floor(a) - 1), y0 = Math.max(0, Math.floor(b) - 1), x1 = Math.min(BW, Math.ceil(c) + 1), y1 = Math.min(BH, Math.ceil(d) + 1), w = x1 - x0, h = y1 - y0;
+  tmpSize(TMP, w, h); tx.clearRect(0, 0, w, h); tx.fillStyle = '#fff'; tx.beginPath(); polyPath(tx, P, 1, -x0, -y0); tx.fill();
+  const id = tx.getImageData(0, 0, w, h).data, M = new Float32Array(w * h); for (let i = 0; i < w * h; i++) M[i] = id[i * 4 + 3] / 255;
+  return addEl({ t0, d: 0, kind: 'occ', apply() {
+    for (const nm of names) { const buf = TG.L[nm]; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const m = M[y * w + x]; if (m) buf[(y + y0) * BW + x + x0] *= 1 - m; } }
+    if (fills) { TG.fx.save(); TG.fx.globalCompositeOperation = 'destination-out'; TG.fx.beginPath(); polyPath(TG.fx, P); TG.fx.fill(); TG.fx.restore(); }
+  } });
+}
+// colour block: shifted off the line (dx, dy), ragged edge, multiply; holes are erased (highlights, the paper showing through),
+// cuts are the outlines of objects in front. Revealed by a back-and-forth colouring path; `stop` < 1 leaves it half done.
+function BLOB(poly, col, o, t0, d) {
+  const dx = o.dx ?? 7, dy = o.dy ?? 5, Q = roughen(poly.map(([x, y]) => [x + dx, y + dy]), o.amp ?? 1.5);
+  const holes = (o.holes || []).map(h => h.map(([x, y]) => [x + dx, y + dy])), cuts = o.cuts || [];
+  const [a, b, c, e] = bbox(Q);
+  // colouring path: rows across the shape at angle ang, boustrophedon
+  const ang = o.ang ?? -0.5, sp = o.sp ?? 9, ca = Math.cos(ang), sa = Math.sin(ang);
+  const RQ = Q.map(([x, y]) => [x * ca + y * sa, -x * sa + y * ca]), [, rb, , re] = bbox(RQ);
+  const path = []; let dir = 1, rows = 0;
+  for (let v = rb + sp * 0.5; v < re; v += sp) {
+    let lo = 1e9, hi = -1e9;
+    for (let i = 0; i < RQ.length; i++) { const p = RQ[i], q = RQ[(i + 1) % RQ.length]; if ((p[1] - v) * (q[1] - v) <= 0 && p[1] !== q[1]) { const u = (v - p[1]) / (q[1] - p[1]), x = p[0] + (q[0] - p[0]) * u; lo = Math.min(lo, x); hi = Math.max(hi, x); } }
+    if (lo > hi) continue;
+    const ends = dir > 0 ? [lo - 2 + rnd(-3, 2), hi + 2 + rnd(-2, 3)] : [hi + 2 + rnd(-2, 3), lo - 2 + rnd(-3, 2)];
+    for (const u of ends) path.push([u * ca - v * sa, u * sa + v * ca]);
+    dir = -dir; rows++;
+  }
+  const L = plen(path), stop = o.stop ?? 1, alpha = o.a ?? 0.92;
+  const x0 = Math.max(0, Math.floor(PX(a) - 4)), y0 = Math.max(0, Math.floor(PY(b) - 4)), x1 = Math.min(BW, Math.ceil(PX(c) + 4)), y1 = Math.min(BH, Math.ceil(PY(e) + 4)), w = x1 - x0, h = y1 - y0;
+  const toT = P => P.map(([x, y]) => [PX(x) - x0, PY(y) - y0]);
+  const QT = toT(Q), HT = holes.map(toT), CT = cuts.map(toT), PT = toT(path);
+  return addEl({ t0, d, ghost: o.ghost, kind: 'color', rate: rows / Math.max(d, 0.05), wx: [(a + c) / 2, (b + e) / 2], stop,
+    nib: p => path.length ? along(path, clamp(p) * stop * L) : [(a + c) / 2, (b + e) / 2],
+    apply(prog) {
+      const pr = clamp(prog) * stop; if (pr <= 0) return;
+      tmpSize(TMP, w, h); tx.clearRect(0, 0, w, h);
+      tx.save(); tx.globalCompositeOperation = 'source-over'; tx.fillStyle = col; tx.beginPath(); polyPath(tx, QT); tx.fill();
+      tx.globalCompositeOperation = 'destination-out'; tx.fillStyle = '#000';
+      for (const P of HT.concat(CT)) { tx.beginPath(); polyPath(tx, P); tx.fill(); }
+      if (pr < 1 && PT.length) {   // only what the colouring stroke has covered so far
+        tx.globalCompositeOperation = 'destination-in'; tx.lineCap = 'round'; tx.lineJoin = 'round'; tx.lineWidth = sp * 1.9 * S; tx.strokeStyle = '#000';
+        tx.beginPath(); let left = pr * L; tx.moveTo(PT[0][0], PT[0][1]);
+        for (let i = 1; i < PT.length && left > 0; i++) { const l = Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1]); const u = Math.min(1, left / l); tx.lineTo(lerp(PT[i - 1][0], PT[i][0], u), lerp(PT[i - 1][1], PT[i][1], u)); left -= l; }
+        tx.stroke();
+      }
+      tx.restore();
+      if (o.replace) {   // re-register: what this block covers loses its old colour first (a little wider, so no old fringe peeks out)
+        tmpSize(TMP2, w, h); tx2.setTransform(1, 0, 0, 1, 0, 0); tx2.clearRect(0, 0, w, h); tx2.save();
+        tx2.fillStyle = '#000'; tx2.strokeStyle = '#000'; tx2.lineWidth = 7 * S; tx2.lineJoin = 'round'; tx2.beginPath(); polyPath(tx2, QT); tx2.fill(); tx2.stroke();
+        tx2.globalCompositeOperation = 'destination-out'; for (const P of CT) { tx2.beginPath(); polyPath(tx2, P); tx2.fill(); }
+        if (pr < 1 && PT.length) { tx2.globalCompositeOperation = 'destination-in'; tx2.lineCap = 'round'; tx2.lineJoin = 'round'; tx2.lineWidth = sp * 1.9 * S;
+          tx2.beginPath(); let left = pr * L; tx2.moveTo(PT[0][0], PT[0][1]);
+          for (let i = 1; i < PT.length && left > 0; i++) { const l = Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1]); const u = Math.min(1, left / l); tx2.lineTo(lerp(PT[i - 1][0], PT[i][0], u), lerp(PT[i - 1][1], PT[i][1], u)); left -= l; }
+          tx2.stroke(); }
+        tx2.restore();
+        const f0 = TG.fx; f0.save(); f0.globalCompositeOperation = 'destination-out'; f0.drawImage(TMP2, 0, 0, w, h, x0, y0, w, h); f0.restore();
+      }
+      const f = TG.fx; f.save(); f.globalCompositeOperation = 'multiply'; f.globalAlpha = alpha; f.drawImage(TMP, 0, 0, w, h, x0, y0, w, h); f.restore();
+    } });
+}
+
+// ---------- pencil lettering, written stroke by stroke along glyph skeletons ----------
+let GLY = null;
+const mctx = mkCanvas(10, 10).getContext('2d');
+function textLayout(s, x, y, size, o = {}) {
+  const f = o.f || 'CM', jit = o.jit ?? 0.6, rot = o.rot || 0, sp = o.sp ?? 1;
+  mctx.font = `${size}px ${f}`;
+  const ch = [...s], G = GLY[f], chars = []; let cx = 0, L = 0;
+  const c0 = Math.cos(rot), s0 = Math.sin(rot);
+  ch.forEach(c => {
+    const adv = mctx.measureText(c).width * sp, dy = rnd(-1, 1) * jit * size * 0.025, r = rnd(-1, 1) * jit * 0.035;
+    const cr = Math.cos(r), sr = Math.sin(r);
+    const toW = (u, v) => { const lx = cx + u * cr - v * sr, ly = dy + u * sr + v * cr; return [x + lx * c0 - ly * s0, y + lx * s0 + ly * c0]; };
+    const sk = (G.g[c] || []).map(a => { const P = []; for (let j = 0; j < a.length; j += 2) P.push([a[j] * size, a[j + 1] * size]); return P; });
+    const lens = sk.map(plen), len = lens.reduce((p, q) => p + q, 0) + sk.length * size * 0.12;
+    const wsk = sk.map(P => P.map(([u, v]) => toW(u, v)));
+    chars.push({ c, ox: cx, dy, r, sk, wsk, len: c === ' ' ? 0 : len, L0: L, adv }); L += c === ' ' ? size * 0.25 : len; cx += adv;
+  });
+  return { s, x, y, size, f, rot, chars, L, hw: G.hw * size, tot: cx };
+}
+function textNib(T, prog) {
+  let target = clamp(prog) * T.L, last = [T.x, T.y];
+  for (const C of T.chars) {
+    if (!C.wsk.length) { target -= (C.c === ' ' ? T.size * 0.25 : 0); continue; }
+    if (target <= C.len) {
+      let left = target;
+      for (let k = 0; k < C.wsk.length; k++) { const P = C.wsk[k], l = plen(P); if (left <= l) return along(P, left); left -= l; if (left <= T.size * 0.12) { const n = C.wsk[k + 1]; return n ? along([P[P.length - 1], n[0]], left / (T.size * 0.12) * Math.hypot(n[0][0] - P[P.length - 1][0], n[0][1] - P[P.length - 1][1])) : P[P.length - 1]; } left -= T.size * 0.12; }
+      return last;
+    }
+    target -= C.len; const P = C.wsk[C.wsk.length - 1]; last = P[P.length - 1];
+  }
+  return last;
+}
+function TXT(s, x, y, size, o, t0, d) {
+  const T = textLayout(s, x, y, size, o), lay = o.layer || 'graph', k = o.k ?? 0.74;
+  const x0 = Math.max(0, Math.floor(PX(x - size * 0.4))), y0 = Math.max(0, Math.floor(PY(y - size * 1.25 - Math.abs(T.rot) * T.tot))),
+    x1 = Math.min(BW, Math.ceil(PX(x + T.tot + size * 0.5))), y1 = Math.min(BH, Math.ceil(PY(y + size * 0.6 + Math.abs(T.rot) * T.tot))), w = x1 - x0, h = y1 - y0;
+  T.box = [x - size * 0.1, y - size * 0.85, x + T.tot, y + size * 0.3];
+  const e = { t0, d: d ?? T.L / (o.cps || 900), kind: 'write', T, pass: lay === 'light', wx: [x + T.tot / 2, y], nib: p => textNib(T, p),
+    apply(prog) {
+      const target = clamp(prog) * T.L; if (target <= 0) return;
+      tmpSize(TMP, w, h); tx.setTransform(1, 0, 0, 1, 0, 0); tx.clearRect(0, 0, w, h);
+      const base = () => { tx.setTransform(S, 0, 0, S, -X0 * S - x0, -Y0 * S - y0); tx.translate(T.x, T.y); tx.rotate(T.rot); };
+      tx.font = `${T.size}px ${T.f}`; tx.fillStyle = '#000'; tx.textBaseline = 'alphabetic';
+      for (const Cc of T.chars) {
+        if (Cc.L0 >= target) break;
+        const part = target - Cc.L0;
+        base(); tx.translate(Cc.ox, Cc.dy); tx.rotate(Cc.r);
+        if (part >= Cc.len || !Cc.sk.length) { tx.fillText(Cc.c, 0, 0); continue; }
+        // partial glyph: draw it on the side canvas, keep only what the pencil has covered
+        tmpSize(TMP2, w, h); tx2.setTransform(1, 0, 0, 1, 0, 0); tx2.clearRect(0, 0, w, h); tx2.setTransform(tx.getTransform());
+        tx2.font = tx.font; tx2.fillStyle = '#000'; tx2.textBaseline = 'alphabetic'; tx2.fillText(Cc.c, 0, 0);
+        tx2.globalCompositeOperation = 'destination-in'; tx2.lineCap = 'round'; tx2.lineJoin = 'round'; tx2.lineWidth = T.hw * 2.9 + 1.2; tx2.strokeStyle = '#000';
+        let left = part; tx2.beginPath();
+        for (let q = 0; q < Cc.sk.length && left > 0; q++) {
+          const P = Cc.sk[q]; tx2.moveTo(P[0][0], P[0][1]); if (P.length === 1) tx2.lineTo(P[0][0] + 0.1, P[0][1]);
+          for (let j = 1; j < P.length && left > 0; j++) { const dd = Math.hypot(P[j][0] - P[j - 1][0], P[j][1] - P[j - 1][1]);
+            if (dd <= left) { tx2.lineTo(P[j][0], P[j][1]); left -= dd; } else { const u = left / dd; tx2.lineTo(lerp(P[j - 1][0], P[j][0], u), lerp(P[j - 1][1], P[j][1], u)); left = 0; } }
+          left -= T.size * 0.12;
+        }
+        tx2.stroke(); tx2.globalCompositeOperation = 'source-over';
+        tx.setTransform(1, 0, 0, 1, 0, 0); tx.drawImage(TMP2, 0, 0, w, h, 0, 0, w, h);
+      }
+      tx.setTransform(1, 0, 0, 1, 0, 0);
+      const id = tx.getImageData(0, 0, w, h).data, buf = TG.L[lay];
+      for (let yy = 0; yy < h; yy++) for (let xx = 0; xx < w; xx++) { const a = id[(yy * w + xx) * 4 + 3]; if (a) { const v = a / 255 * k, q = (yy + y0) * BW + xx + x0; buf[q] = buf[q] + v - buf[q] * v; } }
+    } };
+  addEl(e); return e;
+}
+
+// ---------- parts ----------
+function circleStroke(cx, cy, r, o, t0, d) {   // sketched circle: start anywhere, overlap a little
+  const a0 = o.a0 ?? rnd(0, TAU), turn = o.turn ?? 1.07, ry = o.ry ?? r;
+  return PEN(ell(cx, cy, r, ry, o.rot || 0, a0, a0 + TAU * turn, Math.max(16, r * 0.7 | 0)), { w: o.w ?? 2.2, layer: o.layer, ta: 0.1, tb: 0.12, wob: o.wob ?? 0.5, p: o.p, kind: o.kind }, t0, d);
+}
+function arrow(P, o, t0, d) {
+  const lay = o.layer || 'coral', w = o.w ?? 4.6;
+  const Sp = spline(P, 2); let t = PEN(P, { w, layer: lay, ta: 0.08, tb: 0.06, wob: 0.7 }, t0, d * 0.78);
+  const e = Sp[Sp.length - 1], f = Sp[Math.max(0, Sp.length - 9)], a = Math.atan2(e[1] - f[1], e[0] - f[0]), L = o.head ?? 22;
+  const sides = [1, -1].map(sg => { const b = a + Math.PI + sg * 0.5; return [[e[0] + Math.cos(b) * L, e[1] + Math.sin(b) * L], [e[0] + Math.cos(b) * L * 0.5 + rnd(-1, 1), e[1] + Math.sin(b) * L * 0.5], [e[0], e[1]]]; });
+  t = PEN(sides[0], { w: w * 0.9, layer: lay, ta: 0.4, tb: 0.05, wob: 0.3 }, t, d * 0.11);
+  return PEN(sides[1], { w: w * 0.9, layer: lay, ta: 0.4, tb: 0.05, wob: 0.3 }, t, d * 0.11);
+}
+const box = (x0, y0, x1, y1) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+// a hand-drawn rectangle as one stroke (starts at the top left, overlaps a little at the end)
+function rectStroke(x0, y0, x1, y1, o, t0, d) {
+  const P = [[x0, y0 + 2], [x0 + 3, y0], [x1, y0 + 1], [x1 + 1, y1], [x0, y1 + 1], [x0 - 1, y0 + 10]];
+  return PEN(P, { w: o.w ?? 2.4, smooth: false, ta: 0.04, tb: 0.06, wob: o.wob ?? 0.7, layer: o.layer, p: o.p }, t0, d);
+}
+// underline block under characters i0..i1 of a written text (a mustard highlight, like a marker pass)
+function under(T, i0, i1, col, o, t0, d) {
+  const c = T.T.chars, x0 = T.T.x + c[i0].ox - 6, x1 = T.T.x + c[i1].ox + c[i1].adv + 6, y = T.T.y, s = T.T.size;
+  return BLOB([[x0, y - s * 0.62], [x1, y - s * 0.66], [x1 + 4, y + s * 0.06], [x0 - 4, y + s * 0.1]], col, { dx: 10, dy: 8, a: o.a ?? 0.86, amp: 2.2, ang: -0.12, sp: 12 }, t0, d);
+}
+
+// ---------- the page: the buyer agreement, explained ----------
+const CUE = {}; let VOC = null, CAM = [], DYN = [], SFX = [];
+function buildPage() {
+  R = mulberry(20261130);
+  // ================= l1 "Before you tour a house with an agent now, you'll sign an agreement." (0.6–5.1) =================
+  // the house (right, under the calendar)
+  PEN([[740, 622], [1030, 622]], { layer: 'light', w: 1.3, p: 0.5 }, 0.30, 0.10);
+  PEN([[880, 300], [880, 640]], { layer: 'light', w: 1.2, p: 0.45 }, 0.42, 0.08);
+  PEN([[742, 458], [880, 322], [1018, 458]], { w: 2.8, ta: 0.04, tb: 0.08 }, 0.62, 0.34);               // roof
+  PEN([[962, 392], [962, 342], [988, 342], [988, 418]], { w: 2.3, smooth: false, ta: 0.05, tb: 0.1 }, 0.98, 0.10);   // chimney
+  PEN([[770, 448], [770, 622]], { w: 2.6, ta: 0.05, tb: 0.1 }, 1.10, 0.10);                               // walls
+  PEN([[990, 448], [990, 622]], { w: 2.6, ta: 0.05, tb: 0.1 }, 1.22, 0.10);
+  PEN([[752, 622], [1008, 622]], { w: 2.4, ta: 0.05, tb: 0.1 }, 1.34, 0.08);
+  rectStroke(855, 540, 905, 622, { w: 2.3 }, 1.44, 0.12);                                                  // door
+  PEN(ell(895, 584, 3, 3, 0, 0, TAU, 10), { w: 1.6, wob: 0.2 }, 1.58, 0.03);
+  rectStroke(796, 478, 842, 524, { w: 2.1 }, 1.64, 0.10);                                                  // window
+  PEN([[819, 480], [819, 522]], { w: 1.5, p: 0.8 }, 1.75, 0.03); PEN([[798, 501], [840, 501]], { w: 1.5, p: 0.8 }, 1.79, 0.03);
+  rectStroke(930, 478, 972, 524, { w: 2.1 }, 1.84, 0.09);
+  PEN([[951, 480], [951, 522]], { w: 1.5, p: 0.8 }, 1.94, 0.03); PEN([[932, 501], [970, 501]], { w: 1.5, p: 0.8 }, 1.98, 0.03);
+  PEN([[860, 624], [846, 660]], { w: 1.8, p: 0.85 }, 2.04, 0.05); PEN([[900, 624], [916, 660]], { w: 1.8, p: 0.85 }, 2.10, 0.05);   // path
+  const walls = box(770, 452, 990, 622), roof = [[742, 458], [880, 322], [1018, 458]], door = box(855, 540, 905, 622);
+  const win1 = box(796, 478, 842, 524), win2 = box(930, 478, 972, 524), chim = box(962, 342, 988, 410);
+  BLOB(walls, C.sand, { dx: 8, dy: 6, a: 0.9, holes: [door, win1, win2], ang: -0.6, sp: 10 }, 2.18, 0.16);
+  BLOB(box(880, 452, 990, 622), C.sandDk, { dx: 8, dy: 6, a: 0.38, holes: [door, win2], ang: -0.6, sp: 12 }, 2.35, 0.05);
+  BLOB(roof, C.slate, { dx: 7, dy: 6, a: 0.9, ang: 0.4, sp: 10 }, 2.42, 0.12);
+  BLOB(chim, C.brick, { dx: 5, dy: 4, a: 0.88, cuts: [roof], ang: 0.4, sp: 7 }, 2.55, 0.04);
+  BLOB(door, C.teal, { dx: 5, dy: 4, a: 0.92, ang: 0.3, sp: 7 }, 2.60, 0.05);
+  BLOB(win1, C.glass, { dx: 4, dy: 4, a: 0.85, ang: 0.3, sp: 7 }, 2.66, 0.03);
+  BLOB(win2, C.glass, { dx: 4, dy: 4, a: 0.85, ang: 0.3, sp: 7, stop: 0.55 }, 2.70, 0.03);                // still drawing: half coloured
+  CUE.house = [880, 470];
+  // the agreement (left), drawn on "you'll sign an agreement"
+  const SX0 = 60, SY0 = 300, SX1 = 690, SY1 = 1130;
+  const sheet = [[SX0, SY0], [SX1 - 52, SY0], [SX1, SY0 + 52], [SX1, SY1], [SX0, SY1]];
+  PEN([[SX0, SY0 + 4], [SX0 + 4, SY0], [SX1 - 54, SY0 + 1], [SX1, SY0 + 52], [SX1 + 1, SY1], [SX0 + 2, SY1 + 1], [SX0 - 1, SY0 + 16]], { w: 2.7, smooth: false, ta: 0.03, tb: 0.06, wob: 0.8 }, 3.62, 0.50);
+  PEN([[SX1 - 54, SY0 + 1], [SX1 - 50, SY0 + 50], [SX1, SY0 + 52]], { w: 2.0, smooth: false, ta: 0.1, tb: 0.1 }, 4.14, 0.08);     // dog-ear
+  // the sheet stays paper-white; only a shadow block along its right and bottom edges lifts it off the page
+  BLOB([[SX1 + 2, SY0 + 66], [SX1 + 16, SY0 + 70], [SX1 + 16, SY1 + 16], [SX0 + 14, SY1 + 16], [SX0 + 10, SY1 + 2], [SX1 + 2, SY1 + 2]], C.shadow, { dx: 2, dy: 2, a: 0.75, amp: 1.4, ang: 1.2, sp: 10 }, 4.24, 0.14);
+  const xs = TXT('X', 98, 1078, 50, { f: 'CB', k: 0.86 }, 4.52, 0.10);                                        // the signature line
+  PEN([[134, 1080], [300, 1076], [478, 1079]], { w: 2.2, ta: 0.04, tb: 0.1, wob: 0.5 }, 4.64, 0.14);
+  TXT('sign here', 140, 1112, 30, { f: 'CM', k: 0.62, layer: 'light' }, 4.80, 0.16);
+  CUE.sheet = [375, 715];
+
+  // ================= l2 "Here's what's in it, in plain English." (6.1–8.4) =================
+  TXT('The agreement,', 68, 128, 88, { f: 'CB', k: 0.82, jit: 0.5 }, 6.20, 0.62);
+  const t2 = TXT('in plain English', 68, 228, 88, { f: 'CB', k: 0.82, jit: 0.5 }, 6.92, 0.70);
+  under(t2, 3, 15, C.mustard, {}, 7.70, 0.24);
+  PEN([[72, 252], [300, 246], [520, 253], [668, 245]], { layer: 'coral', w: 5.4, ta: 0.06, tb: 0.25, wob: 1.1 }, 8.00, 0.16);
+
+  // ================= l3 "Since 2024, most agents need a written agreement with you before they show you a home." (9.3–15.8) =================
+  // the calendar tag (top right)
+  rectStroke(800, 74, 1000, 252, { w: 2.5 }, 8.98, 0.24);
+  PEN([[804, 120], [996, 118]], { w: 2.0, ta: 0.05, tb: 0.08 }, 9.23, 0.06);
+  circleStroke(848, 74, 9, { w: 2.0, ry: 14 }, 9.30, 0.04); circleStroke(952, 74, 9, { w: 2.0, ry: 14 }, 9.35, 0.04);
+  BLOB(box(800, 74, 1000, 120), C.sky, { dx: 6, dy: 5, a: 0.88, ang: 0.2, sp: 9 }, 9.41, 0.06);
+  TXT('2024', 836, 214, 72, { f: 'CB', k: 0.86 }, 9.48, 0.44);
+  circleStroke(900, 190, 92, { layer: 'coral', w: 4.2, ry: 46, a0: 3.6, turn: 1.12 }, 10.02, 0.26);
+  // "a written agreement": light rows go down on the sheet (the terms, not yet readable)
+  [480, 615, 750, 885].forEach((y, i) => PEN([[170, y + 6], [360, y + 3], [520, y + 7]], { layer: 'light', w: 1.3, p: 0.5, wob: 0.6 }, 12.42 + i * 0.09, 0.08));
+  TXT('BUYER AGREEMENT', 104, 388, 50, { f: 'CB', k: 0.84 }, 12.80, 0.52);
+  PEN([[100, 412], [380, 409], [650, 413]], { w: 1.8, p: 0.85, ta: 0.05, tb: 0.2 }, 13.34, 0.10);
+  // "before they show you a home": sign first, then the tour
+  arrow([[700, 430], [752, 452], [800, 520], [846, 578]], { w: 4.6, head: 20 }, 13.50, 0.42);
+  TXT('sign first,', 756, 702, 40, { f: 'CM', k: 0.8 }, 13.95, 0.25);
+  TXT('then tour', 756, 746, 40, { f: 'CM', k: 0.8 }, 14.24, 0.24);
+
+  // ================= l4 the four clauses (16.8–24.7) =================
+  const rows = [480, 615, 750, 885];
+  const num = (i, t0) => { circleStroke(124, rows[i] - 4, 27, { w: 2.3, a0: -2.2 }, t0, 0.12); TXT(String(i + 1), 114, rows[i] + 12, 40, { f: 'CB', k: 0.86 }, t0 + 0.13, 0.08); };
+  // ① what your agent will do for you
+  num(0, 17.12);
+  TXT('what your agent does', 172, rows[0] + 12, 44, { f: 'CM', k: 0.8 }, 17.36, 0.66);
+  const k0 = rows[0];                                                                                      // a key
+  circleStroke(582, k0 - 4, 15, { w: 2.2, a0: 0.4 }, 18.08, 0.08);
+  PEN([[597, k0 - 4], [646, k0 - 4]], { w: 2.3 }, 18.17, 0.06); PEN([[632, k0 - 4], [632, k0 + 9]], { w: 2.0 }, 18.24, 0.03); PEN([[643, k0 - 4], [643, k0 + 7]], { w: 2.0 }, 18.28, 0.03);
+  BLOB(ell(582, k0 - 4, 15, 15, 0, 0, TAU, 24), C.sage, { dx: 5, dy: 4, a: 0.9, holes: [ell(582, k0 - 4, 5, 5, 0, 0, TAU, 12)], sp: 6 }, 18.34, 0.05);
+  BLOB(box(172, k0 - 30, 560, k0 + 22), C.sage, { dx: 6, dy: 6, a: 0.36, amp: 2, ang: -0.1, sp: 14 }, 18.42, 0.14);
+  // ② how long you'll work together
+  num(1, 19.42);
+  TXT('how long', 172, rows[1] + 12, 44, { f: 'CM', k: 0.8 }, 19.66, 0.32);
+  const k1 = rows[1];                                                                                      // an hourglass
+  PEN([[578, k1 - 30], [626, k1 - 30], [604, k1 - 2], [626, k1 + 26], [578, k1 + 26], [600, k1 - 2], [578, k1 - 30]], { w: 2.3, smooth: false, ta: 0.05, tb: 0.05 }, 20.04, 0.16);
+  BLOB([[584, k1 - 26], [620, k1 - 26], [602, k1 - 6]], C.sky, { dx: 4, dy: 3, a: 0.9, sp: 5 }, 20.22, 0.03);
+  BLOB([[594, k1 + 14], [610, k1 + 14], [620, k1 + 23], [584, k1 + 23]], C.sky, { dx: 4, dy: 3, a: 0.9, sp: 5 }, 20.26, 0.03);
+  TXT('...together', 330, rows[1] + 12, 34, { f: 'CM', k: 0.6, layer: 'light' }, 20.40, 0.30);
+  BLOB(box(172, k1 - 30, 310, k1 + 22), C.sky, { dx: 6, dy: 6, a: 0.36, amp: 2, ang: -0.1, sp: 14 }, 20.74, 0.10);
+  // ③ how much your agent gets paid (the block that will be re-registered)
+  num(2, 21.66);
+  TXT("your agent's pay", 172, rows[2] + 12, 44, { f: 'CM', k: 0.8 }, 21.90, 0.56);
+  const k2 = rows[2];                                                                                      // a coin
+  circleStroke(602, k2 - 4, 25, { w: 2.4, a0: 2.6 }, 22.50, 0.10);
+  TXT('$', 592, k2 + 9, 36, { f: 'CB', k: 0.86 }, 22.62, 0.07);
+  BLOB(ell(602, k2 - 4, 25, 25, 0, 0, TAU, 30), C.mustard, { dx: 5, dy: 4, a: 0.85, sp: 7 }, 22.72, 0.04);
+  const band = [[100, k2 - 38], [660, k2 - 41], [664, k2 + 30], [98, k2 + 33]];
+  BLOB(band, C.rose, { dx: 6, dy: 5, a: 0.62, amp: 2.4, ang: -0.08, sp: 15, cuts: [ell(602, k2 - 4, 27, 27, 0, 0, TAU, 30)] }, 22.92, 0.26);
+  // ④ and who pays it
+  num(3, 23.74);
+  TXT('who pays it', 172, rows[3] + 12, 44, { f: 'CM', k: 0.8 }, 23.98, 0.40);
+  const k3 = rows[3];                                                                                      // a coin, an arrow, a question: who pays?
+  circleStroke(574, k3 - 4, 19, { w: 2.2, a0: 1.2 }, 24.36, 0.06);
+  TXT('$', 566, k3 + 7, 28, { f: 'CB', k: 0.86 }, 24.43, 0.05);
+  PEN([[596, k3 - 4], [618, k3 - 4]], { w: 2.1, ta: 0.1, tb: 0.05 }, 24.49, 0.03); PEN([[610, k3 - 11], [619, k3 - 4], [610, k3 + 3]], { w: 2.0, smooth: false }, 24.52, 0.02);
+  TXT('?', 626, k3 + 10, 40, { f: 'CB', k: 0.86 }, 24.55, 0.06);
+  BLOB(ell(574, k3 - 4, 19, 19, 0, 0, TAU, 24), C.mustard, { dx: 4, dy: 3, a: 0.85, sp: 5 }, 24.62, 0.03);
+  BLOB(box(172, k3 - 30, 400, k3 + 22), C.lav, { dx: 6, dy: 6, a: 0.36, amp: 2, ang: -0.1, sp: 14 }, 24.66, 0.08);
+  CUE.row3 = [380, k2];
+
+  // ================= l5 "...most people don't know: that pay is negotiable." (25.9–30.4) =================
+  TXT('?', 668, k2 - 46, 52, { f: 'CB', k: 0.86, layer: 'coral' }, 27.50, 0.16);
+  // the turn: the pay clause is re-registered (the line stays, its colour changes)
+  BLOB(band, C.mustard, { dx: 6, dy: 5, a: 0.8, amp: 2.4, ang: -0.08, sp: 15, cuts: [ell(602, k2 - 4, 27, 27, 0, 0, TAU, 30)], replace: true }, 28.84, 0.40);
+  CUE.reg = 28.84;
+  const ng = TXT('negotiable!', 712, 820, 58, { f: 'CB', k: 0.88, layer: 'coral' }, 29.42, 0.56);
+  arrow([[868, 858], [996, 860]], { w: 4.0, head: 16 }, 30.02, 0.16);
+  arrow([[866, 858], [728, 862]], { w: 4.0, head: 16 }, 30.20, 0.16);
+  PEN([[706, 790], [684, 770], [664, 758]], { layer: 'coral', w: 3.0, ta: 0.1, tb: 0.1 }, 30.38, 0.06);
+
+  // ================= l6 "You can talk about it before you sign." (31.2–33.6) =================
+  const b1 = ell(836, 948, 112, 46, 0, 0, TAU, 50), b2 = ell(928, 1040, 102, 42, 0, 0, TAU, 50);
+  PEN(ell(836, 948, 112, 46, 0, 2.2, 2.2 + TAU * 1.0, 50).concat([[770, 994], [756, 1014], [796, 990]]), { w: 2.4, ta: 0.05, tb: 0.08 }, 31.40, 0.30);
+  TXT("let's talk", 770, 962, 42, { f: 'CM', k: 0.82 }, 31.72, 0.34);
+  BLOB(b1, C.sage, { dx: 7, dy: 6, a: 0.7, sp: 12, ang: -0.2 }, 32.06, 0.10);
+  PEN(ell(928, 1040, 102, 42, 0, 5.2, 5.2 + TAU * 1.0, 50).concat([[1004, 1074], [1022, 1094], [988, 1080]]), { w: 2.4, ta: 0.05, tb: 0.08 }, 32.18, 0.26);
+  TXT('about pay?', 856, 1052, 38, { f: 'CM', k: 0.82 }, 32.46, 0.30);
+  BLOB(b2, C.sky, { dx: 7, dy: 6, a: 0.7, sp: 12, ang: -0.2, cuts: [b1] }, 32.78, 0.10);
+  arrow([[742, 1124], [640, 1104], [520, 1084]], { w: 4.2, head: 18 }, 32.92, 0.30);
+  TXT('before you sign', 742, 1154, 38, { f: 'CM', k: 0.8 }, 33.26, 0.36);
+
+  // ================= l7 "Always read it, ask questions, and never sign something you don't understand." (34.4–39.9) =================
+  const ey = 1236;
+  PEN([[86, ey], [130, ey - 30], [180, ey - 30], [222, ey], [180, ey + 28], [130, ey + 28], [86, ey]], { w: 2.4, ta: 0.05, tb: 0.05 }, 34.56, 0.22);   // an eye
+  circleStroke(154, ey - 1, 15, { w: 2.2, a0: 1 }, 34.80, 0.06);
+  BLOB(ell(154, ey - 1, 15, 15, 0, 0, TAU, 20), C.sky, { dx: 4, dy: 3, a: 0.9, holes: [ell(149, ey - 6, 4, 4, 0, 0, TAU, 10)], sp: 5 }, 34.88, 0.04);
+  TXT('read it', 98, 1316, 42, { f: 'CM', k: 0.82 }, 35.00, 0.32);
+  circleStroke(540, ey - 2, 32, { w: 2.4, a0: -1.6 }, 35.62, 0.12);                                          // a question
+  TXT('?', 528, ey + 15, 48, { f: 'CB', k: 0.86 }, 35.76, 0.10);
+  BLOB(ell(540, ey - 2, 32, 32, 0, 0, TAU, 30), C.sage, { dx: 5, dy: 4, a: 0.88, sp: 7 }, 35.88, 0.05);
+  TXT('ask questions', 430, 1316, 42, { f: 'CM', k: 0.82 }, 35.96, 0.48);
+  const pen = [[836, ey + 30], [842, ey + 12], [916, ey - 60], [930, ey - 46], [856, ey + 26]];             // a pen
+  PEN(pen.concat([pen[0]]), { w: 2.3, smooth: false, ta: 0.05, tb: 0.05 }, 37.34, 0.16);
+  BLOB(pen, C.lav, { dx: 5, dy: 4, a: 0.88, sp: 6, ang: 0.8 }, 37.50, 0.04);
+  circleStroke(880, ey - 14, 52, { layer: 'coral', w: 4.6, a0: -2.4 }, 37.58, 0.16);                         // "never sign" without understanding
+  PEN([[844, ey - 50], [916, ey + 22]], { layer: 'coral', w: 4.6, ta: 0.05, tb: 0.05 }, 37.76, 0.07);
+  TXT('understand first', 744, 1316, 40, { f: 'CM', k: 0.82 }, 38.86, 0.52);
+
+  // ================= l8 "Got questions? Drop them below, and I'll answer every one." (40.8–44.9) =================
+  const cb = [[272, 1384], [808, 1378], [812, 1488], [360, 1492], [316, 1532], [318, 1492], [270, 1490]];
+  PEN(cb.concat([cb[0], cb[1]]), { w: 2.6, smooth: false, ta: 0.03, tb: 0.04, wob: 0.8 }, 40.40, 0.36);
+  const gq = TXT('Got questions?', 316, 1460, 66, { f: 'CB', k: 0.86 }, 40.82, 0.60);
+  BLOB(cb, C.paperHi, { dx: 6, dy: 6, a: 0.7, amp: 2, ang: -0.1, sp: 16 }, 41.46, 0.10);
+  under(gq, 4, 13, C.mustard, {}, 41.60, 0.20);
+  arrow([[540, 1534], [546, 1590], [540, 1652]], { w: 5.4, head: 26 }, 42.52, 0.30);
+  TXT('drop them below', 576, 1622, 40, { f: 'CM', k: 0.8 }, 42.86, 0.40);
+  CUE.done = 43.9;
+
+  // ================= camera =================
+  // k: d drift · g gesture (quick start, settles) · p punch
+  CAM = [
+    { t: 0.00, x: 885, y: 470, z: 1.85, r: -3.0, k: 'd' },
+    { t: 2.80, x: 884, y: 474, z: 1.80, r: -2.6, k: 'd' },
+    { t: 3.55, x: 380, y: 715, z: 1.15, r: 0.0, k: 'g' },        // to the sheet
+    { t: 5.72, x: 384, y: 712, z: 1.17, r: 0.4, k: 'd' },
+    { t: 6.34, x: 400, y: 350, z: 1.32, r: -1.0, k: 'g' },       // the title
+    { t: 8.55, x: 404, y: 352, z: 1.34, r: -1.1, k: 'd' },
+    { t: 9.20, x: 552, y: 225, z: 1.07, r: 0.0, k: 'g' },        // since 2024: the title and the calendar together
+    { t: 10.80, x: 553, y: 228, z: 1.08, r: 0.0, k: 'd' },
+    { t: 11.70, x: 560, y: 560, z: 1.02, r: 0.0, k: 'g' },       // the sheet and the house together
+    { t: 16.55, x: 562, y: 562, z: 1.03, r: 0.2, k: 'd' },
+    { t: 17.25, x: 385, y: 560, z: 1.45, r: -1.0, k: 'g' },      // into the clauses
+    { t: 19.20, x: 387, y: 568, z: 1.45, r: -1.0, k: 'd' },
+    { t: 19.85, x: 385, y: 690, z: 1.45, r: -0.5, k: 'g' },
+    { t: 21.45, x: 386, y: 693, z: 1.45, r: -0.5, k: 'd' },
+    { t: 22.05, x: 385, y: 792, z: 1.45, r: 0.0, k: 'g' },
+    { t: 24.80, x: 387, y: 793, z: 1.46, r: 0.0, k: 'd' },
+    { t: 25.50, x: 405, y: 760, z: 1.62, r: 0.6, k: 'g' },       // near-silence: settle on the pay clause
+    { t: 28.30, x: 407, y: 762, z: 1.64, r: 0.6, k: 'd' },
+    { t: 29.05, x: 545, y: 795, z: 1.17, r: 0.0, k: 'g' },       // room for "negotiable!" and the whole pay row
+    { t: 29.40, x: 545, y: 796, z: 1.18, r: 0.0, k: 'd' },
+    { t: 29.56, x: 545, y: 800, z: 1.22, r: 0.0, k: 'p' },       // punch-in on "negotiable"
+    { t: 30.40, x: 545, y: 798, z: 1.18, r: 0.0, k: 'g' },
+    { t: 30.80, x: 546, y: 799, z: 1.18, r: 0.0, k: 'd' },
+    { t: 31.45, x: 860, y: 1000, z: 1.48, r: 1.5, k: 'g' },      // talk before you sign
+    { t: 32.80, x: 858, y: 1004, z: 1.48, r: 1.4, k: 'd' },
+    { t: 33.35, x: 740, y: 1070, z: 1.28, r: 0.6, k: 'g' },
+    { t: 33.95, x: 741, y: 1071, z: 1.28, r: 0.6, k: 'd' },
+    { t: 34.65, x: 540, y: 1258, z: 1.12, r: 0.0, k: 'g' },      // read · ask · understand
+    { t: 40.00, x: 541, y: 1262, z: 1.13, r: 0.0, k: 'd' },
+    { t: 40.75, x: 540, y: 1470, z: 1.20, r: -1.0, k: 'g' },     // got questions?
+    { t: 44.95, x: 541, y: 1474, z: 1.21, r: -1.0, k: 'd' },
+    { t: 46.15, x: 540, y: 1052, z: 0.80, r: 0.0, k: 'g' },      // the whole page
+    { t: FULL, x: 540, y: 1052, z: 0.80, r: 0.0, k: 'd' }];
+  CAM.forEach((b, i) => { if (i && (b.k === 'g' || b.k === 'p') && b.t > CAM[i - 1].t) SFX.push({ t: CAM[i - 1].t, type: b.k === 'p' ? 'punch' : 'gesture', d: b.t - CAM[i - 1].t, pan: 0 }); });
+  SFX.push({ t: CUE.reg, type: 'reg', d: 0.4, pan: -0.1 });
+}
+
+// ---------- camera ----------
+const gease = u => 0.45 * eio(u) + 0.55 * eo(u);
+const sstep = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+function cam(t) {
+  let i = 0; while (i < CAM.length - 2 && t >= CAM[i + 1].t) i++;
+  const a = CAM[i], b = CAM[i + 1], span = b.t - a.t, u0 = span > 1e-6 ? clamp((t - a.t) / span) : 1;
+  const u = b.k === 'g' ? gease(u0) : b.k === 'i' ? Math.pow(u0, 2.4) : b.k === 'p' ? eo(u0) : eio(u0);
+  let x = lerp(a.x, b.x, u), y = lerp(a.y, b.y, u);
+  if (b.k === 'f') { const p = b.fn(t), w = sstep(u0 / 0.25) * (1 - sstep((u0 - 0.8) / 0.2)); x = lerp(x, p[0], w); y = lerp(y, p[1], w); }
+  return { x, y, z: Math.exp(lerp(Math.log(a.z), Math.log(b.z), u)), r: lerp(a.r, b.r, u) * Math.PI / 180 };
+}
+function toScreen(c, x, y) { const dx = (x - c.x) * c.z, dy = (y - c.y) * c.z, cs = Math.cos(c.r), sn = Math.sin(c.r); return [W / 2 + dx * cs - dy * sn, H / 2 + dx * sn + dy * cs]; }
+function toWorld(c, X, Y) { const dx = X - W / 2, dy = Y - H / 2, cs = Math.cos(-c.r), sn = Math.sin(-c.r); return [c.x + (dx * cs - dy * sn) / c.z, c.y + (dx * sn + dy * cs) / c.z]; }
+
+// ---------- stylus: on the mark being made; lifts between marks; leaves the frame in long pauses ----------
+let NIBS = [];
+const OFF = [W + 160, H + 260];
+function stylusAt(t) {
+  const c = cam(t); let act = null;
+  for (const e of NIBS) if (t >= e.t0 && t < e.t0 + e.d) act = e;
+  if (act) { const p = act.nib((t - act.t0) / act.d); return { P: toScreen(c, p[0], p[1]), lift: 0 }; }
+  let prev = null, next = null;
+  for (const e of NIBS) { if (e.t0 + e.d <= t && (!prev || e.t0 + e.d >= prev.t0 + prev.d)) prev = e; if (e.t0 > t && (!next || e.t0 < next.t0)) next = e; }
+  const ta = prev ? prev.t0 + prev.d : -9, tb = next ? next.t0 : 1e9, gap = tb - ta;
+  const pa = prev ? toScreen(c, ...prev.nib(1)) : OFF, pb = next ? toScreen(c, ...next.nib(0)) : OFF;
+  if (gap > 1.1 || !prev || !next) {   // away from the glass
+    if (prev && t - ta < 0.45) { const u = eio((t - ta) / 0.45); return { P: [lerp(pa[0], OFF[0], u), lerp(pa[1], OFF[1], u)], lift: Math.min(1, u * 2) }; }
+    if (next && tb - t < 0.45) { const u = eio(1 - (tb - t) / 0.45); return { P: [lerp(OFF[0], pb[0], u), lerp(OFF[1], pb[1], u)], lift: Math.min(1, (1 - u) * 2) }; }
+    return null;
+  }
+  const u = (t - ta) / gap;
+  return { P: [lerp(pa[0], pb[0], eio(u)), lerp(pa[1], pb[1], eio(u))], lift: Math.sin(Math.PI * u) * clamp(gap / 0.3, 0.25, 1) };
+}
+function drawStylus(t) {
+  const n = stylusAt(t); if (!n) return;
+  const [X, Y] = n.P, n2 = stylusAt(t + 1 / 48), lean = n2 ? clamp((n2.P[0] - X) * 0.004, -0.06, 0.06) : 0;
+  const ang = 0.98 + lean, d = [Math.cos(ang), Math.sin(ang)], nn = [-d[1], d[0]], h0 = 4 + n.lift * 26;
+  const P = (s, o) => [X + d[0] * s + nn[0] * o, Y + d[1] * s + nn[1] * o];
+  const body = (k = 0) => { const L = 600, rw = 12.5, sh = s => [k * (h0 + s * 0.05) * 0.9, k * (h0 + s * 0.05) * 0.35];
+    return [[0, 0], [12, -2.6], [46, -rw], [L, -rw], [L + 8, -rw * 0.6], [L + 8, rw * 0.6], [L, rw], [46, rw], [12, 2.6]].map(([s, o]) => { const q = P(s, o), e = sh(s); return [q[0] + e[0], q[1] + e[1]]; }); };
+  ctx.save();
+  ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = 'rgba(120,98,76,0.16)'; ctx.beginPath(); polyPath(ctx, body(1)); ctx.fill();
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.fillStyle = '#fbf8f2'; ctx.beginPath(); polyPath(ctx, body(0)); ctx.fill();
+  ctx.fillStyle = '#ebe5da'; ctx.beginPath(); polyPath(ctx, [P(46, 4), P(600, 4), P(600, 12.5), P(46, 12.5)]); ctx.fill();
+  ctx.fillStyle = '#ddd6cb'; ctx.beginPath(); polyPath(ctx, [P(12, -2.6), P(46, -12.5), P(46, 12.5), P(12, 2.6)]); ctx.fill();
+  ctx.fillStyle = '#4a3f37'; ctx.beginPath(); polyPath(ctx, [P(0, 0), P(12, -2.6), P(12, 2.6)]); ctx.fill();
+  ctx.strokeStyle = '#c9bdab'; ctx.lineWidth = 1.3; ctx.lineJoin = 'round'; ctx.beginPath(); polyPath(ctx, body(0)); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(...P(46, -12.5)); ctx.lineTo(...P(46, 12.5)); ctx.stroke();
+  ctx.restore();
+}
+
+// ---------- subtitles: a paper chip (English, one or two lines), wiped in like a colour block ----------
+function drawSubs(t) {
+  if (!VOC) return;
+  const q = VOC.cues.find(c => t >= c.t0 && t < c.t1); if (!q) return;
+  const fin = clamp((t - q.t0) / 0.2), fout = clamp((q.t1 - t) / 0.18), L = q.en.split('\n');
+  ctx.save();
+  ctx.font = '50px CS'; const tw = Math.max(...L.map(s => ctx.measureText(s).width));
+  const w = tw + 64, h = L.length * 60 + 30, x = 60, y = 1566 - h;
+  ctx.globalAlpha = fout;
+  ctx.beginPath(); ctx.rect(x - 20, y - 20, (w + 40) * eo(fin), h + 40); ctx.clip();
+  ctx.fillStyle = '#e4d6bd'; ctx.globalAlpha = fout * 0.8; ctx.beginPath(); ctx.roundRect(x + 9, y + 8, w, h, 12); ctx.fill();
+  ctx.fillStyle = '#fbf7ee'; ctx.globalAlpha = fout * 0.96; ctx.beginPath(); ctx.roundRect(x, y, w, h, 12); ctx.fill();
+  const ta = fout * clamp((t - q.t0 - 0.08) / 0.18);
+  ctx.globalAlpha = ta; ctx.fillStyle = '#43362e'; ctx.textBaseline = 'alphabetic';
+  L.forEach((s, i) => ctx.fillText(s, x + 32, y + 15 + 46 + i * 60));
+  ctx.restore();
+}
+
+// ---------- composite: paper × colour × pencil layers with the grain threshold ----------
+const IMGS = {};
+function composite(c) {
+  const cs = [[0, 0], [W, 0], [0, H], [W, H]].map(([X, Y]) => toWorld(c, X, Y));
+  const [a, b, cc, d] = bbox(cs);
+  const x0 = Math.max(0, Math.floor(PX(a)) - 2), y0 = Math.max(0, Math.floor(PY(b)) - 2), x1 = Math.min(BW, Math.ceil(PX(cc)) + 2), y1 = Math.min(BH, Math.ceil(PY(d)) + 2);
+  const w = x1 - x0, h = y1 - y0, key = w + 'x' + h;
+  const img = IMGS[key] || (IMGS[key] = new ImageData(w, h)), o = img.data;
+  const fd = TG.fx.getImageData(x0, y0, w, h).data, pp = hex(C.paper), Ls = ORDER.map(n => [TG.L[n], LAYERS[n].col, LAYERS[n].alpha]);
+  for (let y = 0; y < h; y++) {
+    const row = (y + y0) * BW + x0;
+    for (let x = 0; x < w; x++) {
+      const i = row + x, j = (y * w + x) * 4, g = GRAIN[i], g2 = GRAIN2[i];
+      const pk = (0.985 + 0.03 * g2) * (0.99 + 0.02 * g);
+      let r = pp[0] * pk, gg = pp[1] * pk, bb = pp[2] * (0.985 + 0.03 * g2) * (0.985 + 0.025 * g);
+      const fa = fd[j + 3] / 255;
+      if (fa) { const al = fa * (0.86 + 0.14 * (1 - g * 0.8)); r *= 1 - al + al * fd[j] / 255; gg *= 1 - al + al * fd[j + 1] / 255; bb *= 1 - al + al * fd[j + 2] / 255; }
+      for (let q = 0; q < 3; q++) { const v = Ls[q][0][i]; if (!v) continue;
+        const al = clamp((v * 0.9 - g * 0.85 + 0.32) * 2.1) * Ls[q][2]; if (al <= 0) continue; const col = Ls[q][1];
+        r *= 1 - al + al * col[0]; gg *= 1 - al + al * col[1]; bb *= 1 - al + al * col[2]; }
+      o[j] = r * 255; o[j + 1] = gg * 255; o[j + 2] = bb * 255; o[j + 3] = 255;
+    }
+  }
+  wx.putImageData(img, x0, y0);
+  return [x0, y0, w, h];
+}
+
+// ---------- cache of finished marks ----------
+function clearTarget(T) { for (const n of ORDER) T.L[n].fill(0); T.fx.clearRect(0, 0, BW, BH); }
+function renderMarks(t) {
+  let k = 0; while (k < EL.length && t >= EL[k].t0 + EL[k].d) k++;
+  if (cacheK > k) { clearTarget(CACHE); cacheK = 0; }
+  if (cacheK < k) { TG = CACHE; for (let i = cacheK; i < k; i++) EL[i].apply(1); cacheK = k; }
+  let partial = false; for (let i = k; i < EL.length; i++) if (t >= EL[i].t0) { partial = true; break; }
+  if (!partial) { TG = CACHE; return; }
+  for (const n of ORDER) WORK.L[n].set(CACHE.L[n]);
+  WORK.fx.clearRect(0, 0, BW, BH); WORK.fx.drawImage(CACHE.fc, 0, 0);
+  TG = WORK;
+  for (let i = k; i < EL.length; i++) { const e = EL[i]; if (t >= e.t0) e.apply(clamp((t - e.t0) / e.d)); }
+}
+
+// ---------- render ----------
+window.DUR = TO - FROM;
+function renderFull(t) {
+  const c = cam(t);
+  renderMarks(t);
+  const [x0, y0, w, h] = composite(c);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = C.paper; ctx.fillRect(0, 0, W, H);
+  ctx.setTransform(1, 0, 0, 1, W / 2, H / 2); ctx.rotate(c.r); ctx.scale(c.z / S, c.z / S); ctx.translate(-(c.x - X0) * S, -(c.y - Y0) * S);
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(WC, x0, y0, w, h, x0, y0, w, h);
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  for (const d of DYN) if (t >= d.t0 && t < d.t1) d.draw(t, c);
+  const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.15);
+  g.addColorStop(0, 'rgba(120,100,80,0)'); g.addColorStop(1, 'rgba(120,100,80,0.10)');
+  ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
+  if (CLEAN) return;
+  drawStylus(t);
+  drawSubs(t);
+}
+window.render = t => renderFull(FROM + t);
+window.CAMAT = cam;
+
+// every on-canvas text with its screen box, for readcheck (subtitles are checked from the .srt)
+window.TEXTS = t => {
+  t += FROM; const c = cam(t), out = [];
+  EL.forEach((e, i) => { if (e.kind !== 'write' || t < e.t0) return; const [a, b, cc, d] = e.T.box;
+    const cs = [[a, b], [cc, b], [a, d], [cc, d]].map(([x, y]) => toScreen(c, x, y)), bb = bbox(cs);
+    out.push({ id: 'txt' + i, text: e.T.s, x0: bb[0], y0: bb[1], x1: bb[2], y1: bb[3], ...(e.pass ? { pass: true } : {}) }); });
+  return out;
+};
+
+async function boot() {
+  GLY = await (await fetch('glyphs.json')).json();
+  VOC = await (await fetch('voices/cues.json')).json();
+  await Promise.all([['CB', 'Ag'], ['CM', 'Ag'], ['CS', 'Ag']].map(([f, s]) => document.fonts.load(`40px ${f}`, s)));
+  buildGrain();
+  CACHE = mkTarget(); WORK = mkTarget(); TG = CACHE;
+  buildPage();
+  NIBS = EL.filter(e => e.nib);
+  const ev = [];
+  for (const e of EL) { if (e.kind === 'occ' || e.kind === 'none') continue; const tm = e.t0 + e.d / 2, c = cam(tm), p = e.nib ? e.nib(0.5) : e.wx;
+    ev.push({ t: e.t0, type: e.kind, d: e.d, pan: clamp(toScreen(c, p[0], p[1])[0] / W * 2 - 1, -1, 1) }); }
+  NIBS.forEach((e, i) => { const prev = NIBS.slice(0, i).reduce((m, q) => Math.max(m, q.t0 + q.d), -1); if (e.t0 - prev > 0.1) { const c = cam(e.t0), p = e.nib(0); ev.push({ t: e.t0, type: 'tap', d: 0, pan: clamp(toScreen(c, p[0], p[1])[0] / W * 2 - 1, -1, 1) }); } });
+  ev.push(...SFX, { t: CUE.done, type: 'done', d: 0, pan: 0 });
+  window.EV = ev.filter(e => e.t >= FROM && e.t < TO).map(e => ({ ...e, t: +(e.t - FROM).toFixed(4), d: +e.d.toFixed(4), pan: +e.pan.toFixed(3) }));
+  window.CUE = CUE;
+  window.READY = true;
+}
+boot();
+</script>
+</body></html>

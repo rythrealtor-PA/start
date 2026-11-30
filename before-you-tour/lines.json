@@ -1,0 +1,52 @@
+[
+ {
+  "id": "l1",
+  "text": "Before you tour a house with an agent now, you'll sign an agreement.",
+  "voice": "am_michael",
+  "speed": 0.86
+ },
+ {
+  "id": "l2",
+  "text": "Here's what's in it, in plain English.",
+  "voice": "am_michael",
+  "speed": 0.86
+ },
+ {
+  "id": "l3",
+  "text": "Since twenty twenty-four, most agents need a written agreement with you before they show you a home.",
+  "voice": "am_michael",
+  "speed": 0.86,
+  "asr": "Since 2024, most agents need a written agreement with you before they show you a home."
+ },
+ {
+  "id": "l4",
+  "text": "It says what your agent will do for you, how long you'll work together, how much your agent gets paid, and who pays it.",
+  "voice": "am_michael",
+  "speed": 0.86
+ },
+ {
+  "id": "l5",
+  "text": "And here's the part most people don't know: that pay is negotiable.",
+  "voice": "am_michael",
+  "speed": 0.84
+ },
+ {
+  "id": "l6",
+  "text": "You can talk about it before you sign.",
+  "voice": "am_michael",
+  "speed": 0.86
+ },
+ {
+  "id": "l7",
+  "text": "Always read it, ask questions, and never sign something you don't understand.",
+  "voice": "am_michael",
+  "speed": 0.85
+ },
+ {
+  "id": "l8",
+  "text": "Got questions? Drop them below, and I'll answer every one.",
+  "voice": "am_michael",
+  "speed": 0.86,
+  "asr": "Got questions? Drop them below and I'll answer everyone."
+ }
+]
