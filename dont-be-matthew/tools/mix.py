@@ -106,6 +106,8 @@ gain = 10 ** (-7 * duck / 20)
 def rms(x): return np.sqrt(np.mean(x[np.abs(x) > 1e-5] ** 2)) if np.any(np.abs(x) > 1e-5) else 1.0
 v_rms = rms(voice[act > 0]); m_rms = rms(mus)
 mus = mus * (v_rms / m_rms) * 10 ** (-6 / 20)                        # music bed ~6 dB under the voice before ducking (~13 dB under speech)
+fgain = 10 ** (-4 * duck / 20)                                          # foley a little under speech too (words stay clear)
+fx = fx * fgain[:, None]
 mix = np.stack([voice, voice], 1) * 1.0 + mus * gain[:, None] + fx * (v_rms / .3) * .9 + tone
 mix = limit(mix, .95)
 sf.write(os.path.join(P, 'work/mix.wav'), mix.astype(np.float32), SR, subtype='PCM_24')

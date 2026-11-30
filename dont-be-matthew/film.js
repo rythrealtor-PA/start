@@ -34,7 +34,7 @@ export const K = {
   bub1: 18.80, bub2: 19.30, bub3: 19.70,
   toCut: 21.22, cut1: 21.55, cut2: 23.70, tumble0: 22.50, tumble1: 23.45,
   toSold: 24.98, sold: 25.30, could: 25.62, minus: 27.00,
-  toSad: 28.90, irisOut0: 29.56, irisOut1: 30.0, title: 30.0, titleM: 30.30,
+  toSad: 28.90, irisOut0: 29.56, irisOut1: 30.0, title: 30.0, titleM: 30.64,
   reopen0: 31.86, reopen1: 32.20, up: 32.56, coins: 33.22, toCta: 33.98,
 };
 
@@ -323,13 +323,13 @@ function drawCard(g, t) {
   if (s.id === 'sad' && t >= K.irisOut0) {                       // iris-out onto Matthew's face
     const k = eio(seg(t, K.irisOut0, K.irisOut1)), f = [CARD.x + 452, CARD.y + 160], R = lerp(560, 0, k);
     g.save(); g.beginPath(); g.arc(f[0], f[1], R, 0, TAU); g.clip(); cardFrame(g); drawScene(g, s, t); cardInk(g); g.restore();
-    if (R > 2) ink(g, ellipse(f[0], f[1], R, R, 90), 6, { closed: true, seed: 1603 });
+    if (R > 2) { g.save(); g.beginPath(); path(g, rrect(CARD.x - 8, CARD.y - 8, CARD.w + 16, CARD.h + 16, CARD.r + 6)); g.clip(); ink(g, ellipse(f[0], f[1], R, R, 90), 6, { closed: true, seed: 1603 }); g.restore(); }
     return;
   }
   if (s.tr === 'irisIn' && u < 1) {                              // the card opens as a circle from its centre
     const R = lerp(0, 560, eio(u));
     g.save(); g.beginPath(); g.arc(C[0], C[1], R, 0, TAU); g.clip(); cardFrame(g); drawScene(g, s, t); cardInk(g); g.restore();
-    ink(g, ellipse(C[0], C[1], R, R, 90), 6, { closed: true, seed: 1604 });
+    g.save(); g.beginPath(); path(g, rrect(CARD.x - 8, CARD.y - 8, CARD.w + 16, CARD.h + 16, CARD.r + 6)); g.clip(); ink(g, ellipse(C[0], C[1], R, R, 90), 6, { closed: true, seed: 1604 }); g.restore();
     return;
   }
   cardFrame(g);
@@ -407,8 +407,9 @@ function wall(g, t) {
 // ---------------------------------------------------------------- captions (everything he says, the spoken word on a mustard plate)
 function captions(g, t) {
   if (!TL) return;
-  const c = TL.caps.find(c => t >= c.t0 && t < c.t1); if (!c) return;
-  const a = Math.min(ss(seg(t, c.t0, c.t0 + 0.08)), 1 - ss(seg(t, c.t1 - 0.06, c.t1)));
+  const i = TL.caps.findIndex(c => t >= c.t0 && t < c.t1); if (i < 0) return; const c = TL.caps[i];
+  const joinIn = i > 0 && c.t0 - TL.caps[i - 1].t1 < 0.15, joinOut = i + 1 < TL.caps.length && TL.caps[i + 1].t0 - c.t1 < 0.15;
+  const a = Math.min(joinIn ? 1 : ss(seg(t, c.t0, c.t0 + 0.08)), joinOut ? 1 : 1 - ss(seg(t, c.t1 - 0.08, c.t1)));
   const px = 56, font = `600 ${px}px Jost`, sp = measure(g, ' ', font);
   const ws = c.words.map(w => ({ ...w, str: w.w + (w.p === '?' ? '?' : ''), wd: measure(g, w.w + (w.p === '?' ? '?' : ''), font) }));
   const tw = ws.reduce((s, w) => s + w.wd, 0) + sp * (ws.length - 1), w = tw + 120, h = 88, x = 540 - w / 2, y = CAP_Y - h / 2;
@@ -481,7 +482,7 @@ export function texts(t) {
 export function events() {
   const E = [], ev = (t, type, o = {}) => E.push({ t: +t.toFixed(3), type, ...o });
   ev(K.open, 'iris'); ev(0.10, 'snap'); ev(0.3, 'swish', { g: 0.4 });
-  ev(K.sign, 'knock'); [2.72, 2.80, 2.88, 2.95].forEach(x => ev(x, 'pop', { g: 0.35 })); ev(K.hills, 'whoosh', { g: 0.5 });
+  ev(K.sign, 'knock'); [2.72, 2.80, 2.88, 2.95].forEach(x => ev(x, 'pop', { g: 0.12 })); ev(K.hills, 'whoosh', { g: 0.25 });
   ev(K.toLaptop, 'wipe'); ev(K.photo, 'click'); ev(K.count0, 'count', { d: K.count1 - K.count0 }); ev(K.count1, 'ding'); ev(K.point, 'pop', { g: 0.5 });
   ev(K.press, 'click', { g: 1.0 }); ev(K.press + 0.06, 'stamp'); ev(K.medal, 'stamp', { g: 0.8 }); ev(K.toList, 'iris');
   ev(K.x1, 'xstamp'); ev(K.x2, 'xstamp'); ev(K.guess, 'pop', { g: 0.9 });
@@ -492,7 +493,7 @@ export function events() {
   ev(K.cut2, 'scratch'); ev(K.cut2 + 0.08, 'slidewhistle', { from: 0.8, to: 0.45 }); ev(K.cut2 + 0.28, 'pop', { g: 0.5 });
   ev(K.toSold, 'wipe'); ev(K.sold, 'stamp', { g: 1.2, big: true }); ev(K.could, 'pop', { g: 0.6 }); ev(K.minus, 'wahwah');
   ev(K.toSad, 'wipe'); ev(K.irisOut0, 'iris', { out: true });
-  ev(K.title, 'swish', { g: 0.6 }); ev(K.titleM, 'stamp', { g: 1.3, big: true });
+  ev(K.titleM, 'stamp', { g: 1.2, big: true });
   ev(K.reopen0, 'iris'); ev(K.up, 'riser', { d: 0.45 }); [0, 1, 2].forEach(i => ev(K.coins + i * 0.12, 'coin', { i }));
   ev(K.toCta, 'wipe'); ev(K.toCta + 0.05, 'ding', { g: 0.7 });
   return E.sort((a, b) => a.t - b.t);

@@ -43,7 +43,7 @@ def walk(t0, notes, vel=.62):
     for k, p in enumerate(notes): bass(t0 + k * BEAT, p, vel + (.06 if k % 4 == 0 else 0))
 
 K = {'x1': 10.50, 'x2': 11.40, 'guess': 13.26, 'toAd': 14.04, 'toCut': 21.28, 'dropA': 22.62, 'dropB': 23.42, 'toSold': 24.98, 'sold': 25.30,
-     'minus': 27.00, 'toSad': 28.90, 'nearSil': 29.50, 'title': 30.0, 'up': 32.56, 'cta': 33.98, 'end': 35.52}
+     'minus': 27.00, 'toSad': 28.90, 'nearSil': 29.50, 'title': 30.64, 'up': 32.56, 'cta': 33.98, 'end': 35.52}
 
 # ---- A: "This is Matthew" (0 – 9.58) F major, light swing
 FM9, DM9, GM9, C13 = ['A3', 'C4', 'E4', 'G4'], ['F3', 'A3', 'C4', 'E4'], ['A#3', 'D4', 'F4', 'A4'], ['A#3', 'D4', 'E4', 'A4']
@@ -90,7 +90,7 @@ groove(K['toSold'], K['minus'] - .1, half=True, g=.6)
 G69, EM9, AM9, D13, GM9F = ['B3', 'E4', 'A4', 'D5'], ['G3', 'B3', 'D4', 'F#4'], ['C4', 'E4', 'G4', 'B4'], ['C4', 'E4', 'F#4', 'B4'], ['B3', 'D4', 'F#4', 'A4']
 t0 = K['title']
 chord(t0, G69, .44, 1.6)
-walk(t0, ['G2', 'A2', 'B2', 'D3', 'E2', 'F#2', 'G2', 'G#2', 'A2', 'C3', 'E3', 'C3'])
+walk(t0, ['G2', 'A2', 'B2', 'D3', 'E2', 'F#2'])
 chord(t0 + BAR, EM9, .28, .5); chord(t0 + BAR + BEAT * (1 + SW), EM9, .22, .45)
 for k, p in enumerate(['G4', 'B4', 'D5', 'F#5', 'A5', 'B5']): ev.append(dict(t=K['up'] + k * .1, inst='vibraphone', pitch=p, dur=.6, vel=.26 + .02 * k, pan=.3))
 chord(K['cta'] + .04, AM9, .34, .9); bass(K['cta'] + .04, 'A2', .66); bass(K['cta'] + .04 + BEAT, 'C3', .6); bass(K['cta'] + .04 + 2 * BEAT, 'D3', .6)
