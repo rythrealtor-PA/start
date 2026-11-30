@@ -17,6 +17,7 @@ def chord(t, notes, vel=.3, dur=1.2, pan=.1, inst='vibraphone'):
     for k, p in enumerate(notes): ev.append(dict(t=t + k * .006, inst=inst, pitch=p, dur=dur, vel=vel, pan=pan + .08 * (k - 1.5)))
 def bass(t, p, vel=.62, dur=None): ev.append(dict(t=t, inst='jazz_bass', pitch=p, dur=dur or BEAT * .95, vel=vel, pan=-.12))
 def brush_sweep(t, d, g=1.0, pan=0.0):
+    return                                                         # brushes removed at the creator's request (they masked the voice)
     x = bp(noise(d), 1800, 9000) * np.sin(np.pi * np.clip(t_(d) / d, 0, 1)) ** 1.5
     add(drums, (x / (np.abs(x).max() + 1e-9) * .16 * g).astype(np.float32), t, 1.0, pan)
 def brush_tap(t, g=1.0, pan=.15):

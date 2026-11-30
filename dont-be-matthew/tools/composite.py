@@ -46,10 +46,15 @@ def ease(u): u = min(max(u, 0), 1); return u * u * (3 - 2 * u)
 
 def frames(lo, hi):
     """yield (i, composited bgr uint8) for output frames lo..hi-1"""
-    last = None; last_m = None
-    it = iter(plate.frames(lo, min(hi, plate.N) - lo) if lo < plate.N else plate.frames(HOLD0, 1))
+    last = None; last_m = None; j = -1
+    zl, zh = lo, min(hi, plate.ZOOM_END)                       # closer framing for the first 30 s
+    itz = iter(plate.frames(zl, zh - zl, zoom=True)) if zh > zl else None
+    nl = max(lo, plate.ZOOM_END)
+    it = iter(plate.frames(nl, min(hi, plate.N) - nl) if nl < plate.N else plate.frames(HOLD0, 1)) if hi > plate.ZOOM_END else None
     for i in range(lo, hi):
-        if i < plate.N or last is None:
+        if i < plate.ZOOM_END:
+            j, f = next(itz); last = f.astype(np.float32); last_m = None
+        elif i < plate.N or last is None or j < plate.ZOOM_END:
             j, f = next(it); last = f.astype(np.float32); last_m = None
         base = last
         k = 1 + 0.03 * ease((i - HOLD0) / (N - 1 - HOLD0)) if i > HOLD0 else 1.0

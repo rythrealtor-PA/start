@@ -133,3 +133,9 @@ The voice sits about 10 dB above the music. The music ducks about 8 dB under the
 - **The ending:** the presenter's last frame (35.8 s) is held for 1.6 s with a slow 3 % push, so the CTA stays on screen ≥ 3 s. The film is 37.4 s long.
 - **"Don't be Matthew" lands in silence.** The music stays out from 29.5 s; the MATTHEW stamp and the bright G chord land right after the word (30.64 s). Whisper check of the final mix: 97.7 % of words match. The only miss is "Matthew" in that line, which Whisper also mishears in the dry voice; the caption and the title spell it out.
 - **Not the demo again:** the structure (cautionary tale vs. set-up guide), the opening (script kicker plus iris on the character vs. a box opening), the signature shot (the title behind the presenter vs. a pull-back over a floor plan), the camera (a card over live video), the score shape (three silences, half-time slump, payoff up a step) and the ending (CTA plus title, no iris-out end card) all differ.
+
+## 12. Revision 1 (creator's notes)
+
+- **Brushes removed from the score.** Their constant "shhh" sat in the 2–9 kHz band and masked the voice. Every short effect stays. Whisper check of the new mix: 99.6 % of words match; "Poconos" and "Don't be Matthew" are now heard correctly.
+- **Closer framing for the first 30 s.** The presenter is ~11 % closer: a 1297×2306 crop of the 1440×2560 source, scaled to 1080×1920, so no detail is lost. The animations keep their size. A cut back to the normal framing lands on "Don't be Matthew" (30.0 s), so the title behind the head still fits.
+- With the bigger head, "What's wrong with it?" moved to the top-left wall, and **−$50K** moved to the back layer: it sits on the wall behind the presenter, like the closing title.

@@ -395,13 +395,17 @@ function wall(g, t) {
     star(g, 0, -60, 120, { n: 14, inner: 0.74, fill: PAL.mustardL, rot: 0.2 }); text(g, '?', 0, 10, { font: '210px Slab', fill: PAL.coral, plate: PAL.ink, off: [6, 5], align: 'center' }); g.restore(); } }
   calendar(g, t);
   // people start asking what's wrong with the house
-  bubble(g, t, K.bub1, 34, 560, 236, 118, [230, 712], ["What's wrong", 'with it?'], { px: 30, seed: 1730, t1: K.toCut + 0.6 });
+  bubble(g, t, K.bub1, 40, 176, 270, 118, [64, 340], ["What's wrong", 'with it?'], { px: 32, seed: 1730, t1: K.toCut + 0.6 });
   bubble(g, t, K.bub2, 790, 520, 132, 112, [800, 660], ['?'], { px: 76, font: '76px Slab', fill: PAL.coral, seed: 1740, t1: K.toCut + 0.6 });
   bubble(g, t, K.bub3, 852, 690, 112, 96, [870, 810], ['?!'], { px: 58, font: '58px Slab', fill: PAL.coral, seed: 1750, t1: K.toCut + 0.6 });
-  // −$50K
-  { const k = pop(t, K.minus, 0.3), out = 1 - ss(seg(t, K.irisOut0 - 0.1, K.irisOut0 + 0.15)); if (k > 0 && out > 0) { g.save(); g.globalAlpha *= out; g.translate(540, 282); g.scale(k, k); g.rotate(-0.04);
-    shape(g, starPts(0, 0, 268, 20, 0.84, 0.1, 0.5), { fill: PAL.white, line: 0, seed: 1760, grain: 0.15 });
-    text(g, '−$50K', 0, 52, { font: '150px Slab', fill: RED, plate: PAL.ink, off: [6, 5], align: 'center' }); g.restore(); } }
+
+}
+
+// −$50K, on the wall behind the presenter (back layer: his head passes in front of it)
+function minus(g, t) {
+  { const k = pop(t, K.minus, 0.3), out = 1 - ss(seg(t, K.irisOut0 - 0.1, K.irisOut0 + 0.15)); if (k > 0 && out > 0) { g.save(); g.globalAlpha *= out; g.translate(540, 192); g.scale(k, k); g.rotate(-0.03);
+    shape(g, starPts(0, 0, 236, 20, 0.84, 0.1, 0.34), { fill: PAL.white, line: 0, seed: 1760, grain: 0.15 });
+    text(g, '−$50K', 0, 38, { font: '108px Slab', fill: RED, plate: PAL.ink, off: [5, 4], align: 'center' }); g.restore(); } }
 }
 
 // ---------------------------------------------------------------- captions (everything he says, the spoken word on a mustard plate)
@@ -446,7 +450,7 @@ function title(g, t) {
 export function render(g, t, layer) {
   setClock(t);
   g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H);
-  if (layer === 'back') { title(g, t); return; }
+  if (layer === 'back') { minus(g, t); title(g, t); return; }
   wall(g, t);
   drawCard(g, t);
   captions(g, t);
@@ -458,9 +462,9 @@ export function texts(t) {
   const add = (id, text, b, pass) => T.push({ id, text, x0: b[0], y0: b[1], x1: b[2], y1: b[3], ...(pass ? { pass: true } : {}) });
   if (t > 0.72 && t < 3.22) add('kicker', 'This is Matthew.', [140, 250, 940, 380]);
   if (t >= K.title + 0.3) add('title', "DON'T BE MATTHEW", [40, 160, 1040, 440]);
-  if (t > K.minus + 0.3 && t < K.irisOut0 - 0.1) add('minus', '−$50K', [300, 200, 780, 380]);
+  if (t > K.minus + 0.3 && t < K.irisOut0 - 0.1) add('minus', '−$50K', [340, 130, 740, 250]);
   if (t > K.cal30 + 0.25 && t < K.toCut - 0.05) add('cal', 'ON THE MARKET ' + (t < K.cal60 ? 30 : t < K.cal90 ? 60 : 90) + ' DAYS', [740, 160, 970, 430], t < K.cal90 + 0.15);
-  if (t > K.bub1 + 0.26 && t < K.toCut + 0.6) add('bub', "What's wrong with it?", [34, 560, 270, 678]);
+  if (t > K.bub1 + 0.26 && t < K.toCut + 0.6) add('bub', "What's wrong with it?", [40, 176, 310, 294]);
   const inCard = (id, str, b, pass) => { if (t > s.t0 + 0.4 && (!SCENES[i + 1] || t < SCENES[i + 1].t0)) add(id, str, C(...b), pass); };
   if (!s || (t >= K.irisOut1 && t < K.reopen0)) return T;
   if (s.id === 'laptop') {
