@@ -1,0 +1,10 @@
+[
+ {"id": "h1", "text": "Most agents can't show you a house anymore...", "voice": "am_michael", "speed": 0.98},
+ {"id": "h2", "text": "unless you sign this first.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l2", "text": "Since twenty twenty-four, most agents need a written agreement with you before they show you a home.", "voice": "am_michael", "speed": 0.92, "asr": "Since 2024, most agents need a written agreement with you before they show you a home."},
+ {"id": "l3", "text": "It says three things: what your agent will do for you, how long you'll work together, and how much your agent gets paid, and who pays it.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l4a", "text": "And here's the part most people don't know: that pay is negotiable.", "voice": "am_michael", "speed": 0.9},
+ {"id": "l4b", "text": "You can talk about it before you sign.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l5a", "text": "Always read it, ask questions, and never sign something you don't understand.", "voice": "am_michael", "speed": 0.92},
+ {"id": "l5b", "text": "Got questions? Drop them below.", "voice": "am_michael", "speed": 0.92}
+]
