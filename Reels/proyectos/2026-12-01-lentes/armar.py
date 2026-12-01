@@ -15,11 +15,15 @@ T_KLING = 3.0                       # video de Kling
 T_ZOOM = 0.8                        # acercamiento a los lentes
 T_TXT0, T_TXT = 3.6, 3.0            # texto: empieza y dura
 T_BLUR0, T_SWITCH, T_DRONE_SHARP = 6.9, 7.25, 7.75
-T_COLOR0, T_COLOR1 = 7.8, 9.8
-CASA_START, CASA_END = 1.5, 30.0
+T_COLOR0, T_COLOR1 = 7.7, 8.7          # el color entra más rápido
+# casa_editada.mp4 = casa.mp4 desde 1.5 s hasta 30 s, con la primera toma (2.1 s) en cámara lenta (x0.65 -> 3.23 s)
+CASA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "casa_editada.mp4")
+SLOW = 2.1 / 0.65
+CASA_START, CASA_END = 0.0, SLOW + (30.0 - 3.6)
+AUDIO = f"{R}/tomas/2026-12-01/casa.mp4"
 T_END = T_SWITCH + (CASA_END - CASA_START)
-CUTS = [3.6, 4.57, 9.04, 14.38, 17.12, 19.75, 21.02, 22.82, 24.99, 27.59]   # cortes del video de la casa
-FIT_RANGE = (4.57, 9.04)            # tramo con la dirección: video completo + fondo desenfocado
+CUTS = [SLOW + (c - 3.6) for c in [3.6, 9.04, 14.38, 17.12, 19.75, 21.02, 22.82, 24.99, 27.59]]   # cortes (tiempo de casa_editada)
+FIT_RANGE = (0, 999)                # todo el video de la casa en horizontal + fondo desenfocado
 
 def ease(x): x = min(1, max(0, x)); return 1 - (1 - x) ** 3
 def smooth(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
@@ -41,7 +45,7 @@ Lp = [(429, 713), (541, 713), (540, 750), (531, 781), (516, 795), (470, 798), (4
 Rp = [(580, 713), (700, 713), (699, 745), (692, 776), (678, 795), (625, 798), (600, 792), (589, 776), (582, 745)]
 mask, (lx0, ly0, lx1, ly1) = L.poly_mask(foto, [Lp, Rp], 3)
 lens_h = ly1 - ly0
-strip = L.text_strip("JUST SOLD", lens_h * 0.55, True)
+strip = L.text_strip("JUST SOLD", lens_h * 0.55, False, "#FFFFFF")   # letras blancas
 gcx, gcy = (lx0 + lx1) / 2, (ly0 + ly1) / 2           # centro de los lentes
 mask_np = np.asarray(mask)
 
@@ -99,7 +103,7 @@ def gray(im):
 
 # ---------- salida ----------
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                        "-ss", "0", "-t", f"{T_END:.3f}", "-i", CASA, "-map", "0:v", "-map", "1:a",
+                        "-ss", "0", "-t", f"{T_END:.3f}", "-i", AUDIO, "-map", "0:v", "-map", "1:a",
                         "-af", f"afade=t=in:d=0.6,afade=t=out:st={T_END - 1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11",
                         "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
