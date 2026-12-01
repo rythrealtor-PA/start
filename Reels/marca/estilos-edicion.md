@@ -106,3 +106,12 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - Números que cuentan: `max_size` 150.
 - Animaciones en panel (940×330): ponerlas al 82% (≈770 px de ancho). Contador de razones: 150 px, en (24, 240). Iconos laterales: ≈80%.
 - Plantilla completa: `proyectos/2026-11-28-tres-videos/generar_capas.py`.
+
+---
+
+## 8 · Texto en los lentes (guardado el 2026-12-01)
+- **Ref:** `referencias/estilos/8-lentes-ref-a.jpg`, `-b.jpg`, `-c.png` ("COMING SOON" en los lentes)
+- Una palabra corre de **derecha a izquierda** en **~3 segundos**, **solo dentro de las lunas** de unos lentes oscuros: no se ve sobre el marco ni en el puente de la nariz (se "esconde" entre un lente y otro).
+- Letra: sans bold (Inter ExtraBold), en mayúsculas, alto de letra ≈ **55% del alto de la luna**, un poco abajo del centro. Blanca en la referencia; también **arcoíris** (cada letra de un color).
+- Se hace desde una **foto fija**: `herramientas/lentes.py --image foto.jpg --box x0,y0,x1,y1 --text "JUST SOLD" --rainbow --seconds 3 --out salida.mp4`
+  (`--box` = rectángulo que contiene los dos lentes; `--frame` grosor del marco en px; `--clean` borra lo que haya dentro de las lunas; `--zoom` acercamiento lento).
