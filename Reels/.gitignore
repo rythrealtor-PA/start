@@ -7,3 +7,9 @@ proyectos/*/frames/
 *.log
 proyectos/*/anim_*/
 proyectos/*/ic_*/
+# fotos de personas reales y material crudo: no se suben al repositorio
+tomas/**/*.jpg
+tomas/**/*.jpeg
+tomas/**/*.png
+referencias/cara-*.jpg
+__pycache__/
