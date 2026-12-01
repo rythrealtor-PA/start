@@ -14,8 +14,15 @@ FPS, W, H = 30, 1080, 1920
 T_KLING = 3.0                       # video de Kling
 T_ZOOM = 0.8                        # acercamiento a los lentes
 T_TXT0, T_TXT = 3.6, 3.0            # texto: empieza y dura
-T_BLUR0, T_SWITCH, T_DRONE_SHARP = 6.9, 7.25, 7.75
-T_COLOR0, T_COLOR1 = 7.7, 8.7          # el color entra más rápido
+# transición sin desenfoque: la cámara sube por encima de la cabeza hacia la casa de fondo,
+# disolvencia a la misma casa en el drone (mismo tamaño y posición) y la cámara se aleja suave
+T_UP0, T_UP1 = 6.6, 8.05            # subida de cámara en la foto
+T_SWITCH, T_DIS1 = 7.9, 8.35        # disolvencia foto -> drone (el drone empieza en T_SWITCH)
+T_BACK0, T_BACK1 = 8.15, 9.9        # el drone se aleja hasta verse completo
+T_COLOR0, T_COLOR1 = 9.2, 10.2      # B/N -> color (rápido)
+UP_Z, UP_C = 1.8, (558, 560)        # encuadre final: la cámara subió por encima de la cabeza (casa de fondo)
+HOUSE_FOTO, HOUSE_LAYOUT = (650, 675), (585, 820)   # centro de la casa: en la foto / en el video horizontal
+K0 = 2.28                           # escala inicial del drone para que su casa mida lo mismo que la de la foto
 # casa_editada.mp4 = casa.mp4 desde 1.5 s hasta 30 s, con la primera toma (2.1 s) en cámara lenta (x0.65 -> 3.23 s)
 CASA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "casa_editada.mp4")
 SLOW = 2.1 / 0.65
@@ -68,6 +75,21 @@ def foto_zoom(t):
     cy = foto.size[1] / 2 + (gcy - foto.size[1] / 2) * k
     return z, cx, cy
 
+def foto_cam(t):
+    """Cámara sobre la foto: zoom a los lentes y luego sube por encima de la cabeza hacia la casa."""
+    z, cx, cy = foto_zoom(min(t, T_UP0))
+    u = smooth((t - T_UP0) / (T_UP1 - T_UP0))
+    return z + (UP_Z - z) * u, cx + (UP_C[0] - cx) * u, cy + (UP_C[1] - cy) * u
+
+def foto_frame(t):
+    z, cx, cy = foto_cam(t)
+    return cover(foto_con_texto(t), z, cx, cy)
+
+def foto_to_out(x, y):
+    """Dónde cae un punto de la foto en pantalla con el encuadre final de la subida."""
+    s = max(W / foto.size[0], H / foto.size[1]) * UP_Z
+    return W / 2 + (x - UP_C[0]) * s, H / 2 + (y - UP_C[1]) * s
+
 # ---------- casa ----------
 dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(CASA_START), "-i", CASA, "-t", str(CASA_END - CASA_START + 0.5),
                         "-vf", "fps=30", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
@@ -107,21 +129,26 @@ enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_f
                         "-af", f"afade=t=in:d=0.6,afade=t=out:st={T_END - 1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11",
                         "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
-n = int(T_END * FPS); casa_cache = None; drone_i = 0
+n = int(min(T_END, float(os.environ.get("HASTA", T_END))) * FPS); casa_cache = None; drone_i = 0
 for i in range(n):
     t = i / FPS
     if t < T_KLING:
         fr = cover(Image.fromarray(kling[min(int(t * 24), len(kling) - 1)]))
     elif t < T_SWITCH:
-        z, cx, cy = foto_zoom(t)
-        fr = cover(foto_con_texto(t), z, cx, cy)
-        if t >= T_BLUR0: fr = fr.filter(ImageFilter.GaussianBlur(30 * smooth((t - T_BLUR0) / (T_SWITCH - T_BLUR0))))
+        fr = foto_frame(t)
     else:
         im = casa_frame()
         if im is None: im = casa_cache
         casa_cache = im
         tc = CASA_START + (t - T_SWITCH)
         fr = vertical(im, tc)
+        # el drone empieza acercado, con la casa donde estaba en la foto, y se aleja suave
+        u = smooth((t - T_BACK0) / (T_BACK1 - T_BACK0))
+        if u < 1:
+            k = K0 ** (1 - u)
+            sx, sy = foto_to_out(*HOUSE_FOTO)
+            ox, oy = sx + (HOUSE_LAYOUT[0] - sx) * u, sy + (HOUSE_LAYOUT[1] - sy) * u
+            fr = cover(fr, k, HOUSE_LAYOUT[0] - (ox - W / 2) / k, HOUSE_LAYOUT[1] - (oy - H / 2) / k)
         # transiciones en los cortes
         for c in CUTS:
             d = tc - c
@@ -133,8 +160,8 @@ for i in range(n):
             g = np.asarray(gray(fr)).astype(float); c_ = np.asarray(fr).astype(float)
             m = np.clip((p * 1.35 - field) / 0.18, 0, 1)[..., None] if p > 0 else np.zeros((H, W, 1))
             fr = Image.fromarray((g * (1 - m) + c_ * m).astype(np.uint8))
-        if t < T_DRONE_SHARP:   # enfocar
-            fr = fr.filter(ImageFilter.GaussianBlur(30 * (1 - smooth((t - T_SWITCH) / (T_DRONE_SHARP - T_SWITCH)))))
+        if t < T_DIS1:          # disolvencia desde la foto
+            fr = Image.blend(foto_frame(t), fr, smooth((t - T_SWITCH) / (T_DIS1 - T_SWITCH)))
         if t > T_END - 0.5:     # fundido a negro al final
             fr = Image.blend(fr, Image.new("RGB", fr.size, (0, 0, 0)), smooth((t - (T_END - 0.5)) / 0.5))
     enc.stdin.write(fr.tobytes())
