@@ -1,0 +1,19 @@
+{
+ "source": "proyectos/2026-12-01-lentes/casa31.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "en",
+ "duration": 31.1311,
+ "words": [
+  {
+   "w": "I",
+   "start": 0.0,
+   "end": 1.08
+  },
+  {
+   "w": "you",
+   "start": 30.0,
+   "end": 30.08
+  }
+ ]
+}

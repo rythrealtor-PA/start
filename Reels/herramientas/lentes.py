@@ -40,6 +40,16 @@ def lens_mask(img, box, dark=70, frame=9):
     return full, (xs.min(), ys.min(), xs.max(), ys.max())
 
 
+def poly_mask(img, polys, inset=3):
+    """Máscara a partir de los contornos de cada luna (cuando el marco es del mismo tono que la luna)."""
+    m = Image.new("L", img.size, 0); d = ImageDraw.Draw(m)
+    for poly in polys: d.polygon(poly, fill=255)
+    if inset > 0: m = m.filter(ImageFilter.MinFilter(inset * 2 + 1))
+    m = m.filter(ImageFilter.GaussianBlur(1.0))
+    arr = np.asarray(m); ys, xs = np.where(arr > 128)
+    return m, (xs.min(), ys.min(), xs.max(), ys.max())
+
+
 def text_strip(text, height, rainbow, color="#FFFFFF"):
     f = ImageFont.truetype(FONT, int(height / 0.72))   # alto de mayúscula ≈ 0.72 del tamaño
     x, letters = 0, []
