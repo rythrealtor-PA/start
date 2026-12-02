@@ -1,12 +1,13 @@
 # Teaching with me · Radon: guion y guía visual
 
-**Duración estimada:** ~1:55 con la voz de IA (337 palabras).
+**Duración final:** 2:10 con la voz de IA (337 palabras).
+**Cambios al grabar:** "isn't empty" pasó a "is not empty" y "This is radon." a "This is radon gas." para que la voz de IA se entienda bien.
 **Estilo recomendado:** Isometric Infographic. Una maqueta flotante con el suelo cortado deja ver el gas invisible bajo la casa, y el "4 de cada 10" se dibuja solo con íconos de casitas.
 
 ## Guion (inglés)
 
 1. If you pour a concrete floor and build walls on top, you have a house.
-2. But the ground under it isn't empty. Almost all soil holds a little uranium, and it slowly breaks down into a gas you can't see or smell. This is **radon**.
+2. But the ground under it is not empty. Almost all soil holds a little uranium, and it slowly breaks down into a gas you can't see or smell. This is **radon** gas.
 3. Outside, it just blows away. But your warm house works like a giant vacuum: warm air leaks out the top and pulls air up from the ground through every crack, every pipe gap, and your sump pit. This is the **stack effect**.
 4. Then you breathe it, and it leaves tiny radioactive specks in your lungs. It's the number one cause of lung cancer in people who never smoked.
 5. In 1984, a Pennsylvania nuclear plant worker set off the radiation alarm. The plant wasn't the problem. His house was.

@@ -1,0 +1,17 @@
+Teaching with me · Radon — credits for third-party material
+
+Script and facts: the creator's approved script (GUION.md); sources for every number are listed there
+(PA DEP, US EPA, ORNL, Health Canada, TIME, JLC).
+Logo: the Ashwood Real Estate Firm emblem, provided by the creator (used as provided).
+Voice: Kokoro-82M text-to-speech (hexgrad, Apache License 2.0) via kokoro-onnx (MIT), voice "am_michael". AI-generated.
+
+Font (SIL Open Font License 1.1, licence in fonts/): Jost — indestructible type* / Google Fonts
+
+Music: original score written for this film (tools/score.py), played with sampled instruments:
+  Samples (CC0): Versilian Community Sample Library (Versilian Studios) (marimba, glockenspiel, bowed vibraphone, shaker, woodblock, cajón),
+  VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner) (pizzicato double bass),
+  FreePats project (kalimba).
+All foley (slab, walls, roof, Geiger ticks, gas bubbles, wind, alarm, meter beeps, caulk, drill, pipe, fan, pops) and ambience: synthesised in code.
+
+Drawings and animation: made in code for this film in the Isometric Infographic style.
+Speech check: faster-whisper (MIT).

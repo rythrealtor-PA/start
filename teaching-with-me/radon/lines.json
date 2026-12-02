@@ -1,0 +1,187 @@
+[
+ {
+  "id": "r01",
+  "text": "If you pour a concrete floor and build walls on top, you have a house.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r02a",
+  "text": "But the ground under it is not empty.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r02b",
+  "text": "Almost all soil holds a little uranium, and it slowly breaks down into a gas you can't see or smell.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r02c",
+  "text": "This is radon gas.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r03a",
+  "text": "Outside, it just blows away.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r03b",
+  "text": "But your warm house works like a giant vacuum: warm air leaks out the top and pulls air up from the ground through every crack, every pipe gap, and your sump pit.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r03c",
+  "text": "This is the stack effect.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r04a",
+  "text": "Then you breathe it, and it leaves tiny radioactive specks in your lungs.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r04b",
+  "text": "It's the number one cause of lung cancer in people who never smoked.",
+  "voice": "am_michael",
+  "speed": 0.97
+ },
+ {
+  "id": "r05a",
+  "text": "In nineteen eighty-four, a Pennsylvania nuclear plant worker set off the radiation alarm.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "In 1984, a Pennsylvania nuclear plant worker set off the radiation alarm."
+ },
+ {
+  "id": "r05b",
+  "text": "The plant wasn't the problem. His house was.",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ {
+  "id": "r06",
+  "text": "Today, about four in ten homes tested in Pennsylvania are over the safe limit.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Today, about 4 in 10 homes tested in Pennsylvania are over the safe limit."
+ },
+ {
+  "id": "r07a",
+  "text": "So, you set a small kit in your lowest room for a few days.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r07b",
+  "text": "This is a radon test.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r07c",
+  "text": "Four or higher? Fix it.",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "asr": "4 or higher? Fix it."
+ },
+ {
+  "id": "r08a",
+  "text": "Your first idea: seal the cracks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r08b",
+  "text": "But radon is a gas. Block one, and it finds the next.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r09a",
+  "text": "So, instead of blocking it, you give it a way out: a pipe pushed through a hole in the floor.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r09b",
+  "text": "This is a suction point.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r10a",
+  "text": "But a pipe alone doesn't pull enough.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r10b",
+  "text": "So, you add a fan that sucks the gas from under the floor and sends it up above your roof, where the wind blows it away.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r10c",
+  "text": "This is a radon fan.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r11a",
+  "text": "But that fan is hidden up in the attic. How do you know it's working?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r11b",
+  "text": "So, you add a little U-tube of colored liquid. Uneven means it's pulling.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "So, you add a little YouTube of colored liquid. Uneven means it's pulling."
+ },
+ {
+  "id": "r11c",
+  "text": "This is a manometer.",
+  "voice": "am_michael",
+  "speed": 0.92
+ },
+ {
+  "id": "r12",
+  "text": "Done right, radon can drop by up to ninety-nine percent.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Done right, radon can drop by up to 99%."
+ },
+ {
+  "id": "r13a",
+  "text": "And that white pipe on the side of so many houses around here?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r13b",
+  "text": "It's not a drain. It's a chimney for the ground.",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ {
+  "id": "r14a",
+  "text": "Put a lid on the sump pit and test again every two years.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "r14b",
+  "text": "Congratulations, you just built a radon mitigation system.",
+  "voice": "am_michael",
+  "speed": 0.95
+ }
+]
