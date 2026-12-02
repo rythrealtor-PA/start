@@ -1,0 +1,303 @@
+1
+00:00:00,420 --> 00:00:01,940
+If you pour a concrete floor
+
+2
+00:00:01,940 --> 00:00:03,840
+and build walls on top
+
+3
+00:00:03,840 --> 00:00:05,320
+you have a house
+
+4
+00:00:05,420 --> 00:00:06,280
+But the ground under
+
+5
+00:00:06,280 --> 00:00:07,920
+it is not empty
+
+6
+00:00:07,920 --> 00:00:09,420
+Almost all soil holds
+
+7
+00:00:09,420 --> 00:00:09,960
+a little uranium
+
+8
+00:00:09,960 --> 00:00:12,540
+and it slowly breaks down into
+
+9
+00:00:12,540 --> 00:00:14,920
+a gas you can't see or smell
+
+10
+00:00:14,920 --> 00:00:16,780
+This is radon gas
+
+11
+00:00:17,320 --> 00:00:19,520
+Outside, it just blows away
+
+12
+00:00:19,520 --> 00:00:20,740
+But your warm house works
+
+13
+00:00:20,740 --> 00:00:22,760
+like a giant vacuum:
+
+14
+00:00:23,080 --> 00:00:24,540
+warm air leaks out the top
+
+15
+00:00:24,540 --> 00:00:25,560
+and pulls air up
+
+16
+00:00:25,560 --> 00:00:26,080
+from the ground
+
+17
+00:00:26,080 --> 00:00:27,700
+through every crack
+
+18
+00:00:27,700 --> 00:00:29,000
+every pipe gap
+
+19
+00:00:29,000 --> 00:00:30,420
+and your sump pit
+
+20
+00:00:30,420 --> 00:00:32,120
+This is the stack effect
+
+21
+00:00:32,720 --> 00:00:33,720
+Then you breathe it
+
+22
+00:00:33,720 --> 00:00:35,200
+and it leaves tiny radioactive
+
+23
+00:00:35,200 --> 00:00:37,300
+specks in your lungs
+
+24
+00:00:37,320 --> 00:00:38,040
+It's the number one
+
+25
+00:00:38,040 --> 00:00:39,500
+cause of lung cancer
+
+26
+00:00:39,500 --> 00:00:41,760
+in people who never smoked
+
+27
+00:00:42,820 --> 00:00:44,460
+In 1984
+
+28
+00:00:44,460 --> 00:00:46,400
+a Pennsylvania nuclear plant
+
+29
+00:00:46,400 --> 00:00:47,420
+worker set off
+
+30
+00:00:47,420 --> 00:00:49,380
+the radiation alarm
+
+31
+00:00:49,520 --> 00:00:51,240
+The plant wasn't the problem
+
+32
+00:00:51,240 --> 00:00:52,740
+His house was
+
+33
+00:00:53,020 --> 00:00:55,460
+Today, about 4 in 10 homes tested
+
+34
+00:00:55,460 --> 00:00:56,340
+in Pennsylvania
+
+35
+00:00:56,340 --> 00:00:58,720
+are over the safe limit
+
+36
+00:00:58,820 --> 00:01:00,240
+So, you set a small kit
+
+37
+00:01:00,240 --> 00:01:01,180
+in your lowest room
+
+38
+00:01:01,180 --> 00:01:02,620
+for a few days
+
+39
+00:01:02,620 --> 00:01:04,600
+This is a radon test
+
+40
+00:01:04,620 --> 00:01:05,360
+4 or higher?
+
+41
+00:01:05,360 --> 00:01:06,720
+Fix it
+
+42
+00:01:06,720 --> 00:01:07,860
+Your first idea:
+
+43
+00:01:07,860 --> 00:01:09,220
+seal the cracks
+
+44
+00:01:09,220 --> 00:01:11,020
+But radon is a gas
+
+45
+00:01:11,240 --> 00:01:11,600
+Block one
+
+46
+00:01:11,600 --> 00:01:13,340
+and it finds the next
+
+47
+00:01:13,520 --> 00:01:14,860
+So, instead of blocking it
+
+48
+00:01:14,860 --> 00:01:16,380
+you give it a way out:
+
+49
+00:01:16,380 --> 00:01:16,960
+a pipe pushed
+
+50
+00:01:16,960 --> 00:01:18,920
+through a hole in the floor
+
+51
+00:01:18,920 --> 00:01:20,860
+This is a suction point
+
+52
+00:01:20,920 --> 00:01:21,700
+But a pipe alone
+
+53
+00:01:21,700 --> 00:01:23,220
+doesn't pull enough
+
+54
+00:01:23,220 --> 00:01:24,300
+So, you add a fan
+
+55
+00:01:24,300 --> 00:01:25,320
+that sucks the gas
+
+56
+00:01:25,320 --> 00:01:26,320
+from under the floor
+
+57
+00:01:26,320 --> 00:01:28,020
+and sends it up above your roof
+
+58
+00:01:28,020 --> 00:01:30,620
+where the wind blows it away
+
+59
+00:01:30,620 --> 00:01:32,580
+This is a radon fan
+
+60
+00:01:32,820 --> 00:01:33,900
+But that fan is hidden
+
+61
+00:01:33,900 --> 00:01:35,300
+up in the attic
+
+62
+00:01:35,340 --> 00:01:36,820
+How do you know it's working?
+
+63
+00:01:36,820 --> 00:01:37,720
+So, you add a little
+
+64
+00:01:37,720 --> 00:01:39,780
+U-tube of colored liquid
+
+65
+00:01:39,780 --> 00:01:41,620
+Uneven means it's pulling
+
+66
+00:01:41,620 --> 00:01:43,440
+This is a manometer
+
+67
+00:01:43,620 --> 00:01:44,500
+Done right
+
+68
+00:01:44,500 --> 00:01:47,800
+radon can drop by up to 99%
+
+69
+00:01:48,220 --> 00:01:50,080
+And that white pipe on the side
+
+70
+00:01:50,080 --> 00:01:52,220
+of so many houses around here?
+
+71
+00:01:52,220 --> 00:01:53,620
+It's not a drain
+
+72
+00:01:53,620 --> 00:01:55,560
+It's a chimney for the ground
+
+73
+00:01:55,920 --> 00:01:57,140
+Put a lid on the sump pit
+
+74
+00:01:57,140 --> 00:01:59,940
+and test again every two years
+
+75
+00:02:00,020 --> 00:02:02,300
+Congratulations, you just built
+
+76
+00:02:02,300 --> 00:02:04,760
+a radon mitigation system

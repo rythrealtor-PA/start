@@ -1,7 +1,7 @@
 # Teaching with me · Radon: treatment
 
 **Style:** Isometric Infographic (`iso-infographic`).
-**Format:** vertical 1080×1920 at 24 fps, 128.8 s.
+**Format:** vertical 1080×1920 at 24 fps, 130.0 s.
 **Voice:** AI male voice (Kokoro `am_michael`, 0.92–1.0). 30 lines from the approved script; every line passes the speech-to-text check.
 **Series rules:** `../FORMAT.md`. Pure ending ("Congratulations…" and the Ashwood logo), Pennsylvania numbers, no presenter. A homeowner couple reacts at the problem moments.
 **Subtitles:** burned in as map-label cards, phrase by phrase. Also exported as `subtitles_en.srt`.
@@ -86,8 +86,8 @@ Two wording changes from `GUION.md`, made so every word is understood:
 | 12 | 92.8–103.4 | Attic, then inset | The man looks up and scratches his head. A leader grows into an inset of the U-tube: the liquid steps uneven on "uneven". Pin "MANOMETER". |
 | 13 | 103.6–107.4 | Wide house | Violet bubbles inside wink out; the meter falls red → teal; "UP TO 99%" counts down. |
 | 14 | 107.4–115.6 | Fast log pull-out (signature shot) | After a held breath, the camera pulls out until our house is one of a street of houses. On "white pipe", a white pipe lights on the side of house after house, each with a note. Title "A CHIMNEY FOR THE GROUND". |
-| 15 | 115.9–124.8 | Push back in: the finished infographic | A lid on the sump pit, a calendar chip "EVERY 2 YEARS". Then every label pins in one by one around the house (RADON, STACK EFFECT, RADON TEST, SUCTION POINT, RADON FAN, MANOMETER). The couple relax on the sofa. |
-| 16 | 125.0–128.8 | Logo card | The Ashwood logo on a pale plate, held. |
+| 15 | 115.9–126.2 | Push back in: the finished infographic (a breath before the logo) | A lid drops on the sump pit (SEALED SUMP); TEST EVERY 2 YEARS pins on the kit; on "Congratulations" the couple raise their arms and the rest of the legend pins in (SUCTION POINT, RADON FAN, MANOMETER, ABOVE THE ROOF), then the title RADON MITIGATION SYSTEM. |
+| 16 | 126.2–130.0 | Logo card | The Ashwood logo on a pale plate, held. |
 
 Camera moves used: push, tilt through strata, follow, pull back, inset (×2), crane, switch boards, fast log pull-out, push back in.
 
@@ -110,8 +110,8 @@ Original acoustic score at 100 BPM (beat 0.6 s, bar 2.4 s): marimba, kalimba, gl
 | 99 % | 103.6–107.4 | A resolving G6/9 chord, glockenspiel sparkle |
 | Breath | 107.4–108.2 | **Silence** |
 | Street | 108.2–115.6 | One kalimba/glockenspiel note per lit pipe, rising |
-| Finale | 115.9–124.8 | The opening build ostinato returns in G (bookend); full chord on "system" |
-| Logo | 125–128.8 | Final chord + glockenspiel arpeggio, ring out |
+| Finale | 115.9–126.2 | The opening build ostinato returns in G (bookend); full chord on "system" |
+| Logo | 126.2–130.0 | Final chord + glockenspiel arpeggio, ring out |
 
 ## 7. Sound design
 
@@ -132,7 +132,7 @@ Original acoustic score at 100 BPM (beat 0.6 s, bar 2.4 s): marimba, kalimba, gl
 **Mix:**
 - music ducked about 8 dB under the voice, ambience about 7 dB;
 - high-band beds kept very low under speech;
-- final loudness −14 LUFS.
+- final loudness −14.2 LUFS, peak −1.4 dBFS.
 
 ## 8. Titles and subtitles
 

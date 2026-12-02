@@ -28,7 +28,7 @@ function keys() {
     [43.7, CAM.plant], [44.4, CAM.plant], [47.6, CAM.gate], [49.7, CAM.gate], [51.3, CAM.whouse], [52.9, CAM.whouse], [53.7, CAM.isop], [58.4, CAM.isop],
     [59.6, CAM.base], [65.9, CAM.base], [66.7, CAM.seal], [73.3, CAM.seal], [74.2, CAM.suct], [80.8, CAM.suct], [81.6, CAM.suct2], [83.2, CAM.suct2],
     [84.2, CAM.tall0], [84.7, CAM.tall0], [88.1, CAM.tall1], [89.6, CAM.tall1], [90.6, CAM.attic], [92.6, CAM.attic], [93.5, CAM.liv], [103.4, CAM.liv],
-    [104.3, CAM.house], [108.2, CAM.house], [111.4, CAM.street], [115.4, CAM.street], [117.4, CAM.final], [200, CAM.final],
+    [104.3, CAM.house], [108.2, CAM.house], [111.4, CAM.street], [115.9, CAM.street], [117.6, CAM.final], [200, CAM.final],
   ];
 }
 let KEYS = null;
@@ -329,7 +329,7 @@ function isoPlate(iso, t) {
 const LOTS = (() => { const L = []; let n = 0; for (let i = -2; i <= 2; i++) for (let j = -2; j <= 2; j++) { if (!i && !j) continue; const h = hash(n * 7.1 + 3); L.push({ ox: i * 17, oy: j * 15, n, pipe: [1, 4, 6, 9, 11, 14, 17, 19, 22].includes(n), w: 6 + hash(n * 2.3) * 2.5, d: 5 + hash(n * 4.1) * 1.8, hgt: 2.6 + hash(n * 5.5) * 1.6, wallC: [COL.wall, '#E9DCC6', '#D9CDB4', '#EFE3C8'][n % 4], roofC: ['#4E6378', '#5A6E82', '#46596C', '#566A7C'][n % 4], ring: Math.max(Math.abs(i), Math.abs(j)) }); n++; } return L; })();
 const PIPE_ORDER = LOTS.filter(l => l.pipe).sort((a, b) => (a.ox - a.oy) - (b.ox - b.oy));
 function streetLot(iso, l, t) {
-  const up = eo(S(t, 108.4 + l.ring * .35 + hash(l.n) * .4, 109.6 + l.ring * .45 + hash(l.n) * .4)), down = eo(S(t, 115.2 + hash(l.n) * .4, 116.6 + hash(l.n) * .4));
+  const up = eo(S(t, 108.4 + l.ring * .35 + hash(l.n) * .4, 109.6 + l.ring * .45 + hash(l.n) * .4)), down = eo(S(t, 115.0 + hash(l.n) * .3, 115.9 + hash(l.n) * .3));
   const dz = -(1 - up) * 45 - down * 45; if (up <= 0 || down >= 1) return;
   W.lotBoard(iso, { ox: l.ox, oy: l.oy, oz: dz, house: false, dep: l.ox + l.oy, plain: true });
   const x = l.ox + 4 - l.w / 2 + 1, y = l.oy + 3 - l.d / 2 + 1;
@@ -549,7 +549,7 @@ export function events() {
   ev(K.aboveRoof - 1.4, 'pipe', { d: 1.3 }); ev(K.aboveRoof, 'puff'); ev(K.wind - .3, 'wind', { d: 1.3 });
   ev(K.uneven - .2, 'slosh');
   for (let i = 0; i < 14; i++) ev(104.0 + i * .17, 'popb', { g: .45 });
-  ev(108.2, 'whoosh', { g: .8, d: 3.0 }); ev(115.4, 'whoosh', { g: .5 });
+  ev(108.2, 'whoosh', { g: .8, d: 3.0 }); ev(115.9, 'whoosh', { g: .5 });
   ev(K.lid - .02, 'clunk'); ev(K.years - .2, 'flip');
   [K.congrats + .2, K.congrats + .7, K.congrats + 1.2, K.congrats + 1.7].forEach(x => ev(x, 'pin', { g: .5 }));
   ev(K.logo - .45, 'swish', { g: .6 });
