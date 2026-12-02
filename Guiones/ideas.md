@@ -45,3 +45,29 @@ Meta: presencia en YouTube y autoridad como experto en bienes raíces de los Poc
 | Y13 | Well, Septic and Radon: The Poconos Home Inspection Guide | Educativo único | 10–12 min |
 | Y14 | I Toured 3 Poconos Homes at $[X], $[Y] and $[Z] | Tour / comparación | 12–15 min |
 | Y15 | Ask a Title Agent: Fraud, Closings and Mistakes (entrevista) | Invitado experto | 15–20 min |
+
+## Videos con el equipo (brokerage nueva, divertidos y para conectar) — 2026-12-02
+### Retos y juegos
+- Whisper Challenge: adivina la palabra con música en los audífonos (palabras: closing, open house, septic tank, Poconos, bidding war)
+- Real Estate Charades: actúa "septic tank", "snow plow", "bidding war" sin hablar
+- Guess the Price: el equipo adivina el precio de una casa (listados propios o con permiso)
+- Who Knows the Poconos Better? Agente vs agente, preguntas rápidas
+- Guess the Poconos Town from Emojis
+- Pronounce These Poconos Names: Wallenpaupack, Tobyhanna, Shohola…
+- Two Truths and a Lie: Realtor Edition
+- Who's Most Likely To… (traer café, perderse en una calle privada, llegar tarde al open house)
+- Describe This House in 10 Seconds
+### Conocer al equipo
+- Meet the Ashwood Team in 30 Seconds (nombre + lugar favorito de los Poconos)
+- Why I Became a Realtor (una frase cada uno)
+- What We Did Before Real Estate
+- Our First Week as a Brokerage (detrás de cámaras)
+- Unboxing Our First For Sale Signs and Business Cards
+- A Day in the Life of a Brand New Brokerage
+### Comunidad local
+- The Ashwood Team Rates Poconos Local Spots (café, pizza, helado) — con negocios locales
+- Our Team's Perfect Poconos Weekend
+- Ashwood Gives Back (voluntariado o evento local)
+### Humor
+- POV: Your First Week at a New Brokerage
+- What Realtors Say vs What They Mean
