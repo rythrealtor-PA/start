@@ -115,3 +115,17 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - Letra: sans bold (Inter ExtraBold), en mayúsculas, alto de letra ≈ **55% del alto de la luna**, un poco abajo del centro. Blanca en la referencia; también **arcoíris** (cada letra de un color).
 - Se hace desde una **foto fija**: `herramientas/lentes.py --image foto.jpg --box x0,y0,x1,y1 --text "JUST SOLD" --rainbow --seconds 3 --out salida.mp4`
   (`--box` = rectángulo que contiene los dos lentes; `--frame` grosor del marco en px; `--clean` borra lo que haya dentro de las lunas; `--zoom` acercamiento lento).
+
+---
+
+## 9 · "Bere edit" (guardado el 2026-12-02)
+- **Ref:** `referencias/estilos/9-bere-a.jpg`, `-b.jpg`, `-c.jpg` (solo en la carpeta local) · ejemplo: `referencias/estilos/9-bere-ejemplo.json`
+- **Bloque de 2–3 líneas, centrado, MUY apretado:** líneas casi tocándose y letras pegadas (espaciado negativo). Va **delante** de la persona: arriba de la cabeza (y≈430–560) o a la altura del pecho (y≈1350).
+- **Dos colores en el mismo bloque, mezclados en la misma línea:**
+  - palabras de enlace en **blanco**, minúsculas ("que está dejando", "el", "Una de las", "DEL") — Poppins Black, más pequeñas (~72%);
+  - palabras clave en **amarillo dorado #EECB4A**, MAYÚSCULAS ("MERCADO INMOBILIARIO", "MAYORES OPORTUNIDADES", "13 DÍAS", "SEMINARIO") — Poppins Black, más grandes.
+- **Sombra oscura suave** detrás de todas las letras.
+- **Cada palabra aparece con un "pop"** (escala 1.25→1 en 0.14 s) en el momento en que se dice (usar los tiempos de `palabras.json`).
+- **Título fijo arriba** opcional: blanco, MAYÚSCULAS, Montserrat ExtraBold ~50 px, 1–2 líneas, todo el video.
+- Opcional: **b-roll de ciudad/casas como fondo** detrás de la persona (usar `"backgrounds"` de text_behind.py antes de aplicar el texto).
+- Herramienta: `python3 herramientas/bere.py --input video_1080x1920.mp4 --spec bere.json --output salida.mp4`
