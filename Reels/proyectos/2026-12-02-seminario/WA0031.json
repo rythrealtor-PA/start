@@ -1,0 +1,114 @@
+{
+ "source": "tomas/2026-12-02/WA0031.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "es",
+ "duration": 9.073333,
+ "words": [
+  {
+   "w": "El",
+   "start": 0.68,
+   "end": 1.24
+  },
+  {
+   "w": "registro",
+   "start": 1.24,
+   "end": 1.76
+  },
+  {
+   "w": "empezará",
+   "start": 1.76,
+   "end": 2.34
+  },
+  {
+   "w": "a",
+   "start": 2.34,
+   "end": 2.6
+  },
+  {
+   "w": "las",
+   "start": 2.6,
+   "end": 2.74
+  },
+  {
+   "w": "8",
+   "start": 2.74,
+   "end": 3.1
+  },
+  {
+   "w": "de",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "w": "la",
+   "start": 3.3,
+   "end": 3.36
+  },
+  {
+   "w": "mañana",
+   "start": 3.36,
+   "end": 3.68
+  },
+  {
+   "w": "y",
+   "start": 3.68,
+   "end": 4.1
+  },
+  {
+   "w": "a",
+   "start": 4.1,
+   "end": 4.22
+  },
+  {
+   "w": "las",
+   "start": 4.22,
+   "end": 4.32
+  },
+  {
+   "w": "8",
+   "start": 4.32,
+   "end": 4.74
+  },
+  {
+   "w": "y",
+   "start": 4.74,
+   "end": 4.92
+  },
+  {
+   "w": "30",
+   "start": 4.92,
+   "end": 5.1
+  },
+  {
+   "w": "en",
+   "start": 5.1,
+   "end": 5.34
+  },
+  {
+   "w": "punto",
+   "start": 5.34,
+   "end": 5.62
+  },
+  {
+   "w": "empezaremos",
+   "start": 5.62,
+   "end": 6.32
+  },
+  {
+   "w": "con",
+   "start": 6.32,
+   "end": 6.64
+  },
+  {
+   "w": "el",
+   "start": 6.64,
+   "end": 6.76
+  },
+  {
+   "w": "programa.",
+   "start": 6.76,
+   "end": 7.04
+  }
+ ]
+}

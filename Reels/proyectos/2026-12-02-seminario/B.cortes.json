@@ -1,0 +1,14 @@
+{
+ "source": "proyectos/2026-12-02-seminario/WA0031_1080.mp4",
+ "fps": 30.0,
+ "original_duration": 9.077,
+ "new_duration": 6.466666666666667,
+ "segments": [
+  {
+   "start": 0.6333333333333333,
+   "end": 7.1,
+   "new_start": 0.0
+  }
+ ],
+ "dropped": []
+}

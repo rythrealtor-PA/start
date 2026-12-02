@@ -1,0 +1,274 @@
+{
+ "source": "tomas/2026-12-02/WA0033.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "es",
+ "duration": 23.116667,
+ "words": [
+  {
+   "w": "las",
+   "start": 0.98,
+   "end": 1.7
+  },
+  {
+   "w": "entradas",
+   "start": 1.7,
+   "end": 2.14
+  },
+  {
+   "w": "acaban",
+   "start": 2.14,
+   "end": 2.88
+  },
+  {
+   "w": "de",
+   "start": 2.88,
+   "end": 3.02
+  },
+  {
+   "w": "agotarse",
+   "start": 3.02,
+   "end": 3.5
+  },
+  {
+   "w": "quiero",
+   "start": 3.5,
+   "end": 4.12
+  },
+  {
+   "w": "agradecer",
+   "start": 4.12,
+   "end": 4.64
+  },
+  {
+   "w": "a",
+   "start": 4.64,
+   "end": 4.86
+  },
+  {
+   "w": "todos",
+   "start": 4.86,
+   "end": 5.14
+  },
+  {
+   "w": "por",
+   "start": 5.14,
+   "end": 5.44
+  },
+  {
+   "w": "su",
+   "start": 5.44,
+   "end": 5.54
+  },
+  {
+   "w": "interés",
+   "start": 5.54,
+   "end": 5.96
+  },
+  {
+   "w": "y",
+   "start": 5.96,
+   "end": 6.22
+  },
+  {
+   "w": "a",
+   "start": 6.22,
+   "end": 6.26
+  },
+  {
+   "w": "los",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "w": "inscritos",
+   "start": 6.36,
+   "end": 6.9
+  },
+  {
+   "w": "recordarle",
+   "start": 6.9,
+   "end": 7.5
+  },
+  {
+   "w": "que",
+   "start": 7.5,
+   "end": 7.7
+  },
+  {
+   "w": "los",
+   "start": 7.7,
+   "end": 7.82
+  },
+  {
+   "w": "espero",
+   "start": 7.82,
+   "end": 8.18
+  },
+  {
+   "w": "el",
+   "start": 8.18,
+   "end": 8.34
+  },
+  {
+   "w": "día",
+   "start": 8.34,
+   "end": 8.46
+  },
+  {
+   "w": "sábado",
+   "start": 8.46,
+   "end": 8.84
+  },
+  {
+   "w": "5",
+   "start": 8.84,
+   "end": 9.2
+  },
+  {
+   "w": "de",
+   "start": 9.2,
+   "end": 9.38
+  },
+  {
+   "w": "diciembre",
+   "start": 9.38,
+   "end": 9.76
+  },
+  {
+   "w": "desde",
+   "start": 9.76,
+   "end": 10.36
+  },
+  {
+   "w": "las",
+   "start": 10.36,
+   "end": 10.58
+  },
+  {
+   "w": "ocho",
+   "start": 10.58,
+   "end": 11.0
+  },
+  {
+   "w": "de",
+   "start": 11.0,
+   "end": 11.1
+  },
+  {
+   "w": "la",
+   "start": 11.1,
+   "end": 11.18
+  },
+  {
+   "w": "mañana",
+   "start": 11.18,
+   "end": 11.48
+  },
+  {
+   "w": "será",
+   "start": 11.48,
+   "end": 12.12
+  },
+  {
+   "w": "una",
+   "start": 12.12,
+   "end": 12.3
+  },
+  {
+   "w": "jornada",
+   "start": 12.3,
+   "end": 12.72
+  },
+  {
+   "w": "muy",
+   "start": 12.72,
+   "end": 13.06
+  },
+  {
+   "w": "interesante",
+   "start": 13.06,
+   "end": 13.56
+  },
+  {
+   "w": "donde",
+   "start": 13.56,
+   "end": 15.2
+  },
+  {
+   "w": "aprenderás",
+   "start": 15.2,
+   "end": 15.82
+  },
+  {
+   "w": "cómo",
+   "start": 15.82,
+   "end": 16.34
+  },
+  {
+   "w": "donde",
+   "start": 16.34,
+   "end": 17.34
+  },
+  {
+   "w": "aprenderás",
+   "start": 17.34,
+   "end": 17.82
+  },
+  {
+   "w": "cómo",
+   "start": 17.82,
+   "end": 18.12
+  },
+  {
+   "w": "formar",
+   "start": 18.12,
+   "end": 18.54
+  },
+  {
+   "w": "tu",
+   "start": 18.54,
+   "end": 18.68
+  },
+  {
+   "w": "empresa",
+   "start": 18.68,
+   "end": 19.0
+  },
+  {
+   "w": "de",
+   "start": 19.0,
+   "end": 19.32
+  },
+  {
+   "w": "administración",
+   "start": 19.32,
+   "end": 20.04
+  },
+  {
+   "w": "de",
+   "start": 20.04,
+   "end": 20.48
+  },
+  {
+   "w": "edificios.",
+   "start": 20.48,
+   "end": 21.04
+  },
+  {
+   "w": "Ahí",
+   "start": 21.46,
+   "end": 21.66
+  },
+  {
+   "w": "nos",
+   "start": 21.66,
+   "end": 21.78
+  },
+  {
+   "w": "vemos.",
+   "start": 21.78,
+   "end": 22.0
+  }
+ ]
+}

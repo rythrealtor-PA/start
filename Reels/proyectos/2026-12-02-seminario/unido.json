@@ -1,0 +1,464 @@
+{
+ "source": "unido.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "es",
+ "duration": 31.8,
+ "words": [
+  {
+   "w": "Las",
+   "start": 0.0,
+   "end": 0.78
+  },
+  {
+   "w": "entradas",
+   "start": 0.78,
+   "end": 1.18
+  },
+  {
+   "w": "acaban",
+   "start": 1.18,
+   "end": 1.96
+  },
+  {
+   "w": "de",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "w": "agotarse.",
+   "start": 2.08,
+   "end": 2.56
+  },
+  {
+   "w": "Quiero",
+   "start": 2.96,
+   "end": 3.18
+  },
+  {
+   "w": "agradecer",
+   "start": 3.18,
+   "end": 3.68
+  },
+  {
+   "w": "a",
+   "start": 3.68,
+   "end": 3.94
+  },
+  {
+   "w": "todos",
+   "start": 3.94,
+   "end": 4.2
+  },
+  {
+   "w": "por",
+   "start": 4.2,
+   "end": 4.48
+  },
+  {
+   "w": "su",
+   "start": 4.48,
+   "end": 4.6
+  },
+  {
+   "w": "interés",
+   "start": 4.6,
+   "end": 5.02
+  },
+  {
+   "w": "y",
+   "start": 5.02,
+   "end": 5.28
+  },
+  {
+   "w": "a",
+   "start": 5.28,
+   "end": 5.32
+  },
+  {
+   "w": "los",
+   "start": 5.32,
+   "end": 5.44
+  },
+  {
+   "w": "inscritos",
+   "start": 5.44,
+   "end": 5.94
+  },
+  {
+   "w": "recordarle",
+   "start": 5.94,
+   "end": 6.56
+  },
+  {
+   "w": "que",
+   "start": 6.56,
+   "end": 6.76
+  },
+  {
+   "w": "los",
+   "start": 6.76,
+   "end": 6.9
+  },
+  {
+   "w": "espero",
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "w": "el",
+   "start": 7.24,
+   "end": 7.4
+  },
+  {
+   "w": "día",
+   "start": 7.4,
+   "end": 7.52
+  },
+  {
+   "w": "sábado",
+   "start": 7.52,
+   "end": 7.9
+  },
+  {
+   "w": "5",
+   "start": 7.9,
+   "end": 8.26
+  },
+  {
+   "w": "de",
+   "start": 8.26,
+   "end": 8.44
+  },
+  {
+   "w": "diciembre",
+   "start": 8.44,
+   "end": 8.82
+  },
+  {
+   "w": "desde",
+   "start": 8.82,
+   "end": 9.42
+  },
+  {
+   "w": "las",
+   "start": 9.42,
+   "end": 9.66
+  },
+  {
+   "w": "8",
+   "start": 9.66,
+   "end": 10.0
+  },
+  {
+   "w": "de",
+   "start": 10.0,
+   "end": 10.16
+  },
+  {
+   "w": "la",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "mañana.",
+   "start": 10.24,
+   "end": 10.5
+  },
+  {
+   "w": "El",
+   "start": 11.04,
+   "end": 11.2
+  },
+  {
+   "w": "registro",
+   "start": 11.2,
+   "end": 11.66
+  },
+  {
+   "w": "empezará",
+   "start": 11.66,
+   "end": 12.26
+  },
+  {
+   "w": "a",
+   "start": 12.26,
+   "end": 12.56
+  },
+  {
+   "w": "las",
+   "start": 12.56,
+   "end": 12.68
+  },
+  {
+   "w": "8",
+   "start": 12.68,
+   "end": 13.06
+  },
+  {
+   "w": "de",
+   "start": 13.06,
+   "end": 13.24
+  },
+  {
+   "w": "la",
+   "start": 13.24,
+   "end": 13.3
+  },
+  {
+   "w": "mañana",
+   "start": 13.3,
+   "end": 13.68
+  },
+  {
+   "w": "y",
+   "start": 13.68,
+   "end": 14.06
+  },
+  {
+   "w": "a",
+   "start": 14.06,
+   "end": 14.16
+  },
+  {
+   "w": "las",
+   "start": 14.16,
+   "end": 14.24
+  },
+  {
+   "w": "8",
+   "start": 14.24,
+   "end": 14.7
+  },
+  {
+   "w": "y",
+   "start": 14.7,
+   "end": 14.86
+  },
+  {
+   "w": "30",
+   "start": 14.86,
+   "end": 15.02
+  },
+  {
+   "w": "en",
+   "start": 15.02,
+   "end": 15.3
+  },
+  {
+   "w": "punto",
+   "start": 15.3,
+   "end": 15.56
+  },
+  {
+   "w": "empezaremos",
+   "start": 15.56,
+   "end": 16.22
+  },
+  {
+   "w": "con",
+   "start": 16.22,
+   "end": 16.58
+  },
+  {
+   "w": "el",
+   "start": 16.58,
+   "end": 16.72
+  },
+  {
+   "w": "programa.",
+   "start": 16.72,
+   "end": 16.94
+  },
+  {
+   "w": "A",
+   "start": 17.3,
+   "end": 17.4
+  },
+  {
+   "w": "los",
+   "start": 17.4,
+   "end": 17.5
+  },
+  {
+   "w": "inscritos",
+   "start": 17.5,
+   "end": 18.14
+  },
+  {
+   "w": "quiero",
+   "start": 18.14,
+   "end": 18.42
+  },
+  {
+   "w": "recordarles",
+   "start": 18.42,
+   "end": 19.08
+  },
+  {
+   "w": "lo",
+   "start": 19.08,
+   "end": 19.2
+  },
+  {
+   "w": "siguiente.",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "w": "La",
+   "start": 19.74,
+   "end": 19.8
+  },
+  {
+   "w": "entrada",
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "w": "debe",
+   "start": 20.08,
+   "end": 20.5
+  },
+  {
+   "w": "haberte",
+   "start": 20.5,
+   "end": 20.86
+  },
+  {
+   "w": "llegado",
+   "start": 20.86,
+   "end": 21.3
+  },
+  {
+   "w": "al",
+   "start": 21.3,
+   "end": 21.62
+  },
+  {
+   "w": "correo.",
+   "start": 21.62,
+   "end": 22.08
+  },
+  {
+   "w": "Es",
+   "start": 22.08,
+   "end": 22.64
+  },
+  {
+   "w": "un",
+   "start": 22.64,
+   "end": 22.76
+  },
+  {
+   "w": "QR",
+   "start": 22.76,
+   "end": 23.04
+  },
+  {
+   "w": "que",
+   "start": 23.04,
+   "end": 23.34
+  },
+  {
+   "w": "es",
+   "start": 23.34,
+   "end": 23.46
+  },
+  {
+   "w": "intransferible.",
+   "start": 23.46,
+   "end": 24.16
+  },
+  {
+   "w": "Será",
+   "start": 24.48,
+   "end": 24.98
+  },
+  {
+   "w": "una",
+   "start": 24.98,
+   "end": 25.14
+  },
+  {
+   "w": "jornada",
+   "start": 25.14,
+   "end": 25.7
+  },
+  {
+   "w": "muy",
+   "start": 25.7,
+   "end": 25.92
+  },
+  {
+   "w": "interesante",
+   "start": 25.92,
+   "end": 26.32
+  },
+  {
+   "w": "donde",
+   "start": 26.32,
+   "end": 27.38
+  },
+  {
+   "w": "aprenderás",
+   "start": 27.38,
+   "end": 27.9
+  },
+  {
+   "w": "cómo",
+   "start": 27.9,
+   "end": 28.16
+  },
+  {
+   "w": "formar",
+   "start": 28.16,
+   "end": 28.6
+  },
+  {
+   "w": "tu",
+   "start": 28.6,
+   "end": 28.72
+  },
+  {
+   "w": "empresa",
+   "start": 28.72,
+   "end": 29.06
+  },
+  {
+   "w": "de",
+   "start": 29.06,
+   "end": 29.36
+  },
+  {
+   "w": "administración",
+   "start": 29.36,
+   "end": 30.24
+  },
+  {
+   "w": "de",
+   "start": 30.24,
+   "end": 30.52
+  },
+  {
+   "w": "edificios.",
+   "start": 30.52,
+   "end": 31.08
+  },
+  {
+   "w": "Ahí",
+   "start": 31.28,
+   "end": 31.4
+  },
+  {
+   "w": "nos",
+   "start": 31.4,
+   "end": 31.54
+  },
+  {
+   "w": "vemos.",
+   "start": 31.54,
+   "end": 31.68
+  }
+ ]
+}
