@@ -1,0 +1,14 @@
+{
+ "source": "tomas/2026-12-02/final_extra.mov",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "es",
+ "duration": 2.101667,
+ "words": [
+  {
+   "w": "¡Suscríbete!",
+   "start": 0.0,
+   "end": 0.38
+  }
+ ]
+}
