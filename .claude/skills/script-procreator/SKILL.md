@@ -40,6 +40,9 @@ Si el usuario ya dio un tema, no lo frenes con un cuestionario. Deduce lo que pu
 - **Plataforma y duración:** Reel/TikTok de 30–60 s (recomendado), Short o YouTube largo de 6–12 min.
 - **Modo:** palabra por palabra (recomendado para videos cortos y temas técnicos o legales) o con viñetas (historias y videos largos conversacionales).
 
+## Videos virales: el loop de dopamina (obligatorio)
+Cuando el usuario pida un script de "video viral" (o que "se haga viral" o "que la gente no pase de largo"), escribe el guion con la estructura **HOOK → STAKES → BIG QUESTION → HEAD FAKE → RE-HOOK → PAYOFF → CTA** que está en `references/loop-dopamina.md`. Léelo antes de escribir. El CTA siempre pide guardar el video y comentar una palabra clave. Esta estructura reemplaza los pasos 2–4 de abajo; los pasos de tiempos y revisión siguen aplicando.
+
 ## Cómo escribir el guion
 1. **Ángulo:** busca la tensión del tema. ¿Qué problema, error, mito o pregunta hay detrás? Un tema sin tensión es una clase, y las clases no retienen.
 2. **Hooks:** escribe 8–10 hooks distintos con las fórmulas de `formatos.md`. Evalúa cada uno con tres preguntas: ¿confirma el clic o la promesa?, ¿abre una pregunta que solo se responde al final?, ¿se entiende en 2 segundos sin sonido? Usa el mejor y guarda otros 3 como alternativas para probar.
