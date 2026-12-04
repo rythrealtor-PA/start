@@ -1,6 +1,6 @@
 # Your 2027 Poconos Bucket List
 
-**Edit in Canva:** https://www.canva.com/d/fumqerYS97ILGXA
+**Edit in Canva:** https://www.canva.com/d/mIYjQb0a7Nabr31
 
 **Post on:** Mon Dec 28 – Thu Dec 31 (people plan their year that week). Pin it on your profile in January.
 
