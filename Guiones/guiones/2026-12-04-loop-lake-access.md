@@ -5,16 +5,16 @@
 
 ## Texto para grabar (teleprompter)
 [HOOK]
-"Lake access" does not mean you live on the lake. And a lot of buyers find out after they close.
+"Lake access" does not mean you live on the lake. Many buyers find out too late.
 
 [STAKES]
-You pay more for that lake. You picture coffee on the dock every morning.
+You pay more for it. You picture coffee on the dock.
 
 [BIG QUESTION]
 So what does "lake access" really mean?
 
 [HEAD FAKE]
-You'd think it means you can walk to the water. Not always. It can mean a community beach that's a 10-minute drive away.
+You'd think it means you can walk to the water. Not always. It can mean a community beach a 10-minute drive away.
 
 [RE-HOOK]
 And there's a third one people mix up too.
