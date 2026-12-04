@@ -71,3 +71,13 @@ Meta: presencia en YouTube y autoridad como experto en bienes raíces de los Poc
 ### Humor
 - POV: Your First Week at a New Brokerage
 - What Realtors Say vs What They Mean
+
+## Ideas loop de dopamina (2026-12-04)
+- "The listing said lake access. The lake was a 10-minute drive away." (lake access vs lakefront)
+- "They bought in January. In April, the backyard was a pond." (drenaje que no se ve con nieve)
+- "The septic was fine… until they added a bedroom." (el sistema séptico se diseña por número de recámaras)
+- "At the final walk-through, the fridge was gone." (qué se queda con la casa → ponerlo en el contrato)
+- "They bought a house they had never seen in person." (comprar a distancia: qué revisar)
+- "The cheapest house on the street sold first." (estrategia de precio)
+- "The buyer's loan was approved… then they changed jobs." (no cambiar nada antes del cierre)
+- "The inspection passed. The chimney didn't." (inspecciones extra en los Poconos: chimenea, estufa de leña)
