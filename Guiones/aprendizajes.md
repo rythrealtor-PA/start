@@ -12,3 +12,4 @@
 - 2026-11-28: Para grabar, el usuario quiere solo el texto corrido para hablar (sin etiquetas como 're-hook' ni secciones), en lenguaje simple que entienda un niño de 12 años y sin palabras difíciles de pronunciar.
 - 2026-11-28: En el texto para leer, los números van en dígitos ($1,500, 2 hours), no en letras.
 - 2026-12-03: Todo script de 'video viral' usa el loop de dopamina: HOOK → STAKES → BIG QUESTION → HEAD FAKE → RE-HOOK → PAYOFF → CTA (guardar + comentar palabra clave). Ver references/loop-dopamina.md de la skill. Historias reales o placeholders.
+- 2026-12-04: Carruseles: máximo 5–6 slides; cada slide es una imagen con un subtítulo corto.
