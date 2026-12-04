@@ -22,7 +22,7 @@ You'd think the seller did something wrong. Nope. The fridge was never written i
 And it wasn't the only thing missing.
 
 [PAYOFF]
-[The washer and dryer were gone too.] We fixed it [with a credit at closing], but here's the lesson: if you want it to stay, put it in writing. Fridge, washer, dryer, even the curtains.
+[The washer and dryer were gone too.] We fixed it, but here's the lesson: if it should stay, put it in writing. Fridge, washer, dryer, even the curtains.
 
 [CTA]
 Buying a home? Save this, and comment STAYS for my list of what to put in your contract.
