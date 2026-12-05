@@ -4,7 +4,7 @@ set -e
 LIB=/root/lemo-opuscar
 HERE=$(cd "$(dirname "$0")" && pwd)
 cd "$LIB"
-[ -f "$HERE/voices/dur.json" ] || .venv/bin/python core/tts/tts.py "$HERE/lines.json" "$HERE/voices"
+[ -f "$HERE/voices/dur.json" ] || { .venv/bin/python core/tts/tts.py "$HERE/lines.json" "$HERE/voices" && .venv/bin/python "$HERE/tools/voice_hoa.py" "$LIB" "$HERE"; }   # "HOA" read as one word
 .venv/bin/python core/tts/asr_check.py "$HERE/lines.json" "$HERE/voices" --lang en --model small
 ( cd "$HERE" && python3 tools/timeline.py > /dev/null )
 node core/render/readcheck.mjs "$HERE" --size 1080x1920 --step 0.04 --q nogl=1

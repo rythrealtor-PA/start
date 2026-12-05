@@ -1,4 +1,4 @@
-# Teaching with me · How HOAs were born: guion y guía visual (v2)
+# Teaching with me · How HOAs were born: guion y guía visual (v3)
 
 **Duración estimada:** ~1:55 con voz animada (unas 305 palabras).
 
@@ -9,7 +9,20 @@
 
 **Alternativa:** Crayon World 3D, un vuelo en primera persona sobre un mundo dibujado con crayón. Es más juguetón y menos "real estate".
 
-## Cambios respecto a la versión 1
+## Cambios de la versión 3 (pedidos sobre el primer video)
+
+- Línea 3: "But who's going to buy the lots that are surrounded by woods?" La cámara queda fija y se marcan en rojo los lotes que no dan al lago.
+- Venta: la SALES OFFICE va centrada; pasan 3 carros que dan billetes, reciben una llave y siguen.
+- Línea 4: "So, you create a beach and a small area to swim. The rest of the lake is for boats." La zona de nado es pequeña, frente a la playa, y sale centrada y sin casas de fondo.
+- Línea 5: "So, you build a clubhouse, a basketball court, maybe a ski hill." El ski hill está junto al clubhouse y la cancha un poco aparte.
+- Un solo clima (verano). Nieva solo desde "ski hill" hasta "the roads are private", donde vuelve el verano y se ven los textos PUBLIC (interestatal) y PRIVATE (entrada).
+- La asamblea es en la casa del SALES OFFICE, con la gente en el césped y no en la calle.
+- Se quitó "But you can't run it forever. So, once most of the lots are sold, you hand the keys to the owners."
+- "HOA" se lee como palabra ("HOH-uh"), sin pausas; por eso el final dice "a HOA".
+- La maqueta queda fija: nada cambia de fondo, y casas y amenidades aparecen cuando se mencionan.
+- Subtítulos y contador de años dentro de la zona segura de reels y TikTok.
+
+## Cambios de la versión 2 respecto a la versión 1
 
 - Se quitó lo de crear un lago con una presa. Ahora el lago se divide en dos partes.
 - El final dice "an HOA", no "a Pocono HOA". También quité la frase "people often call it a POA".
@@ -22,17 +35,17 @@
 
 1. If you find a lake in the Pocono woods, you have a getaway.
 2. But one lake is too big for one family. So, you buy the whole valley and cut it into hundreds of small lots. This is a **subdivision**.
-3. But who's going to buy a lot in the middle of the woods? So, you sell to families from New York, New Jersey and Philadelphia. In the 1960s, new interstates turn the trip into a weekend drive.
-4. But now hundreds of families share one lake. So, you divide it into two parts: one side for swimming, one side for boats.
-5. But empty lots are hard to sell. So, you add roads, a beach, a clubhouse, maybe a ski hill. These are the **amenities**.
+3. But who's going to buy the lots that are surrounded by woods? So, you sell to families from New York, New Jersey and Philadelphia. In the 1960s, new interstates turn the trip into a weekend drive.
+4. But now hundreds of families share one lake. So, you create a beach and a small area to swim. The rest of the lake is for boats.
+5. But empty lots are hard to sell. So, you build a clubhouse, a basketball court, maybe a ski hill. These are the **amenities**.
 6. But once the lots are sold, who plows the roads and keeps the beach open? Usually not the township. Inside many of these communities, the roads are private.
 7. So, every deed comes with rules and a yearly fee. These are the **covenants**.
 8. But someone has to collect the fees and decide how to spend them. So, the owners elect a board. This is the **HOA**.
-9. But you can't run it forever. So, once most of the lots are sold, you hand the keys to the owners. Today, a Pennsylvania law called the **Uniform Planned Community Act** sets many of the rules.
+9. Today, a Pennsylvania law called the **Uniform Planned Community Act** sets many of the rules.
 10. And these communities never went away. Owners still pay dues every year to keep the roads plowed and the beach open.
 11. But roads crack, docks rot, and the clubhouse roof leaks. So, a smart HOA saves a little every year. This is the **reserve fund**.
 12. And that line in the listing that says "lake rights"? It's not a bonus. It's a membership, with a yearly bill.
-13. Add a pool, a gate and a guard at the entrance. Congratulations, you just built an **HOA**.
+13. Add a pool, a gate and a guard at the entrance. Congratulations, you just built a **HOA**.
 
 ## El inicio (0:00–0:06): para que nadie se vaya
 

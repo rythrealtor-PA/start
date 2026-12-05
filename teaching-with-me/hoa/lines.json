@@ -25,7 +25,7 @@
  },
  {
   "id": "h03a",
-  "text": "But who's going to buy a lot in the middle of the woods?",
+  "text": "But who's going to buy the lots that are surrounded by woods?",
   "voice": "am_fenrir",
   "speed": 1.08
  },
@@ -50,9 +50,15 @@
  },
  {
   "id": "h04b",
-  "text": "So, you divide it into two parts: one side for swimming, one side for boats.",
+  "text": "So, you create a beach and a small area to swim.",
   "voice": "am_fenrir",
   "speed": 1.08
+ },
+ {
+  "id": "h04c",
+  "text": "The rest of the lake is for boats.",
+  "voice": "am_fenrir",
+  "speed": 1.05
  },
  {
   "id": "h05a",
@@ -62,7 +68,7 @@
  },
  {
   "id": "h05b",
-  "text": "So, you add roads, a beach, a clubhouse, maybe a ski hill.",
+  "text": "So, you build a clubhouse, a basketball court, maybe a ski hill.",
   "voice": "am_fenrir",
   "speed": 1.08
  },
@@ -110,22 +116,10 @@
  },
  {
   "id": "h08c",
-  "text": "This is the H.O.A.",
+  "text": "This is the Hoa.",
   "voice": "am_fenrir",
   "speed": 1.0,
   "asr": "This is the HOA."
- },
- {
-  "id": "h09a",
-  "text": "But you can't run it forever.",
-  "voice": "am_fenrir",
-  "speed": 1.08
- },
- {
-  "id": "h09b",
-  "text": "So, once most of the lots are sold, you hand the keys to the owners.",
-  "voice": "am_fenrir",
-  "speed": 1.08
  },
  {
   "id": "h09c",
@@ -148,7 +142,7 @@
  },
  {
   "id": "h11b",
-  "text": "So, a smart H.O.A. saves a little every year.",
+  "text": "So, a smart Hoa saves a little every year.",
   "voice": "am_fenrir",
   "speed": 1.08,
   "asr": "So, a smart HOA saves a little every year."
@@ -179,9 +173,9 @@
  },
  {
   "id": "h13b",
-  "text": "Congratulations, you just built an H.O.A.!",
+  "text": "Congratulations, you just built a Hoa!",
   "voice": "am_fenrir",
   "speed": 1.05,
-  "asr": "Congratulations, you just built an HOA!"
+  "asr": "Congratulations, you just built a HOA!"
  }
 ]
