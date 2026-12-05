@@ -15,12 +15,13 @@ float cloudShadow(vec2 xz){ vec2 p = (xz + uCloud) / 240.; float n = vn(p)*.55 +
 `;
 // o: { snow: strength 0..1 of whitening, reveal: {value} uniform (discard where attribute rv > value), snowU: own uniform }
 export function patch(mat, o = {}) {
-  const key = JSON.stringify({ s: o.snow || 0, r: !!o.reveal, u: !!o.snowU });
+  const key = JSON.stringify({ s: o.snow || 0, r: !!o.reveal, u: !!o.snowU, g: !!o.gone });
   mat.onBeforeCompile = (sh) => {
     sh.uniforms.uCloud = U.cloud; sh.uniforms.uCloudAmt = U.cloudAmt; sh.uniforms.uSnow = o.snowU || U.snow;
     if (o.reveal) sh.uniforms.uRv = o.reveal;
+    if (o.gone) sh.uniforms.uT = o.gone;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vWP; varying float vUp;' + (o.reveal ? '\nattribute float rv; varying float vRv;' : ''))
+      .replace('#include <common>', '#include <common>\nvarying vec3 vWP; varying float vUp;' + (o.reveal ? '\nattribute float rv; varying float vRv;' : '') + (o.gone ? '\nattribute float bt; varying float vBt;' : ''))
       .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
         vec4 wq = vec4(transformed, 1.0);
         #ifdef USE_INSTANCING
@@ -31,10 +32,10 @@ export function patch(mat, o = {}) {
         #ifdef USE_INSTANCING
           nq = mat3(instanceMatrix) * nq;
         #endif
-        vUp = normalize(mat3(modelMatrix) * nq).y;` + (o.reveal ? '\n vRv = rv;' : ''));
+        vUp = normalize(mat3(modelMatrix) * nq).y;` + (o.reveal ? '\n vRv = rv;' : '') + (o.gone ? '\n vBt = bt;' : ''));
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vWP; varying float vUp; uniform vec2 uCloud; uniform float uCloudAmt; uniform float uSnow;' + NOISE + (o.reveal ? '\nvarying float vRv; uniform float uRv;' : ''))
-      .replace('#include <color_fragment>', '#include <color_fragment>\n' + (o.reveal ? 'if (vRv > uRv) discard;\n' : '') +
+      .replace('#include <common>', '#include <common>\nvarying vec3 vWP; varying float vUp; uniform vec2 uCloud; uniform float uCloudAmt; uniform float uSnow;' + NOISE + (o.reveal ? '\nvarying float vRv; uniform float uRv;' : '') + (o.gone ? '\nvarying float vBt; uniform float uT;' : ''))
+      .replace('#include <color_fragment>', '#include <color_fragment>\n' + (o.reveal ? 'if (vRv > uRv) discard;\n' : '') + (o.gone ? 'if (uT > vBt) discard;\n' : '') +
         (o.snow ? `float sn = uSnow * ${(+o.snow).toFixed(3)} * smoothstep(.25, .75, vUp); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.93,.95,.98), sn);` : ''))
       .replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\n float cl = cloudShadow(vWP.xz); reflectedLight.directDiffuse *= 1.0 - uCloudAmt * cl; reflectedLight.directSpecular *= 1.0 - uCloudAmt * cl;');
   };
@@ -100,13 +101,15 @@ export const ROADS = (() => {
   const wB = [LAKE.x - (LAKE.rx * 1.12 + 110), LAKE.z];
   const entrance = [wB, [-330, LAKE.z + 4], [-392, LAKE.z + 6]];
   const highway = []; for (let z = -900; z <= 900; z += 20) highway.push([-410 + Math.sin(z / 330) * 18, z]);
-  return { ringA, ringB, spokes, entrance, highway };
+  const clubDrive = [[0, LAKE.z - (LAKE.rz * 1.12 + 110)], [8, -300], [20, -360], [24, -384]];
+  return { ringA, ringB, spokes, entrance, highway, clubDrive };
 })();
 export const HWX = z => -410 + Math.sin(z / 330) * 18;
 function polyLen(P) { let L = 0; for (let i = 1; i < P.length; i++) L += Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); return L; }
 export function polyAt(P, s) { let d = 0; for (let i = 1; i < P.length; i++) { const l = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); if (d + l >= s || i === P.length - 1) { const u = clamp((s - d) / (l || 1)); return { x: lerp(P[i - 1][0], P[i][0], u), z: lerp(P[i - 1][1], P[i][1], u), yaw: Math.atan2(P[i][1] - P[i - 1][1], P[i][0] - P[i - 1][0]) }; } d += l; } return { x: P[0][0], z: P[0][1], yaw: 0 }; }
 function distSeg(x, z, P) { let m = 1e9; for (let i = 1; i < P.length; i++) { const a = P[i - 1], b = P[i], dx = b[0] - a[0], dz = b[1] - a[1], t = clamp(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz || 1)); m = Math.min(m, Math.hypot(x - a[0] - t * dx, z - a[1] - t * dz)); } return m; }
 export function distRoads(x, z) { const R = ROADS; return Math.min(distSeg(x, z, R.ringA), distSeg(x, z, R.ringB), ...R.spokes.map(s => distSeg(x, z, s)), distSeg(x, z, R.entrance)); }
+export const distDrive = (x, z) => distSeg(x, z, ROADS.clubDrive);
 
 // a ribbon along a polyline; rv = 0..1 along its length (+ offset), per-vertex colour
 function ribbon(gb, P, w, col, y = .25, rv0 = 0, rv1 = 1, rvArr) {
@@ -133,8 +136,8 @@ export function buildRoads(scene) {
     const mesh = new THREE.Mesh(geo, m); mesh.receiveShadow = true; scene.add(mesh); return { mesh, u };
   };
   const all = [{ P: R.entrance, r0: 0, r1: .12 }, { P: R.ringB, r0: .12, r1: .55 }, ...R.spokes.map((s, i) => ({ P: s, r0: .55 + i * .04, r1: .59 + i * .04 })), { P: R.ringA, r0: .79, r1: 1 }];
-  const dirt = mk(null, '#a8875a', U.snow, 6, .18, all.map(o => ({ ...o, w: 5.5 })));
   const asphalt = mk(null, '#3f4247', U.snow, 7, .26, all);
+  const drive = mk(null, '#3f4247', U.snow, 6, .26, [{ P: R.clubDrive, r0: 0, r1: 1 }]);
   const hwSnow = { value: 0 };
   const hw = mk(null, '#45484d', hwSnow, 22, .32, [{ P: R.highway, r0: 0, r1: 1 }]);
   // centre line + edge lines on the highway (white dashes)
@@ -142,14 +145,15 @@ export function buildRoads(scene) {
   for (let s = 0; s < L - 12; s += 18) { const a = polyAt(R.highway, s), b = polyAt(R.highway, s + 8); for (const off of [-5.5, 0, 5.5]) { const P = [[a.x + off, a.z], [b.x + off, b.z]]; ribbon(gb, P, off ? .35 : .5, off ? '#f2f2ea' : '#e8c440', .36, s / L, (s + 8) / L, rv); } }
   const lg = gb.build(); lg.setAttribute('rv', new THREE.Float32BufferAttribute(rv, 1));
   const lines = new THREE.Mesh(lg, patch(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .8, side: THREE.DoubleSide }), { reveal: hw.u, snow: 1, snowU: hwSnow })); scene.add(lines);
-  return { dirt: dirt.u, asphalt: asphalt.u, hw: hw.u, hwSnow, meshes: [dirt.mesh, asphalt.mesh, hw.mesh, lines] };
+  return { asphalt: asphalt.u, drive: drive.u, hw: hw.u, hwSnow, meshes: [asphalt.mesh, drive.mesh, hw.mesh, lines] };
 }
 
 // ------------------------------------------------------------------ sites (fixed places) and lots
 export const SITE = {
-  club: { x: -18, z: 68, w: 26, d: 14, h: 7 }, beach: { x0: -118, x1: -48, z0: 44, z1: 62 }, dock: { x: 44, z0: 54, z1: 26 },
-  pool: { x: 24, z: 74, w: 16, d: 9 }, office: { x: -350, z: -62 }, gate: { x: -318, z: LAKE.z + 4 }, ski: { x: 70, z0: -560, z1: -430 },
-  thermo: { x: -30, z: 112 }, upca: { x: -440, z: 20 }, privateSign: { x: -378, z: LAKE.z + 16 },
+  club: { x: 28, z: -398, w: 26, d: 14, h: 7 }, court: { x: -22, z: -315, w: 28, d: 15 }, beach: { x0: -118, x1: -48, z0: 44, z1: 62 }, dock: { x: -110, z0: -106, z1: -76 },
+  swim: { x0: -106, x1: -62, z0: 20, z1: 44 },
+  pool: { x: 24, z: 74, w: 16, d: 9 }, office: { x: -350, z: -62 }, gate: { x: -318, z: LAKE.z + 4 }, ski: { x: 40, z0: -560, z1: -430 },
+  thermo: { x: 9, z: -377 }, upca: { x: -440, z: 20 },
 };
 export const LOTS = (() => {
   const out = [], R = ROADS, rnd = mulberry(7);
@@ -159,7 +163,8 @@ export const LOTS = (() => {
       const a = polyAt(P, s), nx = -Math.sin(a.yaw) * side, nz = Math.cos(a.yaw) * side;
       const x = a.x + nx * dist, z = a.z + nz * dist;
       if (lakeR(x, z) < 1.12) continue; if (distRoads(x, z) < dist - 4) continue;
-      if (Math.hypot(x - SITE.club.x, z - SITE.club.z) < 60 || (x > SITE.beach.x0 - 15 && x < SITE.beach.x1 + 15 && z > 30 && z < 100) || Math.hypot(x - SITE.pool.x, z - SITE.pool.z) < 30) continue;
+      if (distDrive(x, z) < 18) continue;
+      if (Math.hypot(x - (-18), z - 68) < 60 || (x > SITE.beach.x0 - 15 && x < SITE.beach.x1 + 15 && z > 30 && z < 100) || Math.hypot(x - SITE.pool.x, z - SITE.pool.z) < 30) continue;
       if (plateauK(x, z) > .25) continue;
       out.push({ x, z, yaw: a.yaw, side, tag, front: [a.x + nx * 5, a.z + nz * 5] });
     }
@@ -168,35 +173,56 @@ export const LOTS = (() => {
   // sale order: near the entrance and the water first
   for (const l of out) { const dE = Math.hypot(l.x - (-300), l.z - LAKE.z), dL = lakeR(l.x, l.z); l.k = dE / 600 + dL * .6 + rnd() * .5; }
   out.sort((a, b) => a.k - b.k);
-  out.forEach((l, i) => { const f = i / out.length; l.built = f < .14 ? lerp(14.2, 21.8, f / .14) : f < .34 ? lerp(30.4, 36.2, (f - .14) / .2) : f < .55 ? lerp(57.6, 68.8, (f - .34) / .21) : f < .78 ? lerp(69.8, 75.8, (f - .55) / .23) : Infinity; l.i = i; l.col = ['#f4f1e8', '#e9dcc0', '#c9d8e2', '#d7d2c8', '#b86b4b', '#efe6cf', '#9fb7a4'][Math.floor(rnd() * 7)]; l.roof = ['#4a4c52', '#5d4a3e', '#3e4a5a', '#6a6460'][Math.floor(rnd() * 4)]; l.type = Math.floor(rnd() * 3); });
+  out.forEach((l, i) => { const ang = ((Math.atan2(l.z - LAKE.z, l.x - LAKE.x) + Math.PI * 1.5) % (Math.PI * 2)) / (Math.PI * 2);   // a wave that runs around the lake
+    l.back = l.tag !== 'A'; l.built = !l.back ? 23.72 + ang * .85 : (hash(i * 7.7) < .1 ? Infinity : 39.5 + ang * .9); l.i = i; l.r = (i % 37) / 37 * .6 + hash(i) * .4; l.col = ['#f4f1e8', '#e9dcc0', '#c9d8e2', '#d7d2c8', '#b86b4b', '#efe6cf', '#9fb7a4'][Math.floor(rnd() * 7)]; l.roof = ['#4a4c52', '#5d4a3e', '#3e4a5a', '#6a6460'][Math.floor(rnd() * 4)]; l.type = Math.floor(rnd() * 3); });
   return out;
 })();
-export const HOME = (() => { let best = null, bd = 1e9; for (const l of LOTS) { const d = Math.hypot(l.x - (-262), l.z - 40); if (d < bd && l.tag === 'Bo') { bd = d; best = l; } } best.built = Math.min(best.built, 16.8); return best; })();
-export const LISTING = (() => { let best = null, bd = 1e9; for (const l of LOTS) { const d = Math.hypot(l.x - 150, l.z - 40); if (d < bd && l.tag === 'A') { bd = d; best = l; } } best.built = Math.min(best.built, 34); return best; })();
+export const HOME = (() => { let best = null, bd = 1e9; for (const l of LOTS) { const d = Math.hypot(l.x - (-262), l.z - 40); if (d < bd && l.tag === 'Bo') { bd = d; best = l; } } if (!isFinite(best.built)) best.built = 39.8; return best; })();
+export const LISTING = (() => { let best = null, bd = 1e9; for (const l of LOTS) { const d = Math.hypot(l.x - 150, l.z - 40); if (d < bd && l.tag === 'A') { bd = d; best = l; } } return best; })();
+export const cutAt = l => 6.1 + l.r * 3.5;   // the lot is surveyed and its trees cut as the tape reaches it
 
-// lot survey: orange tape outlines and stakes, revealed lot by lot (rv = lot order 0..1)
+// lot survey: orange tape outlines and stakes, revealed lot by lot (rv = lot order 0..1); a lot's tape and stakes go when its house goes up
+export const lotCorner = (l, u, v) => { const c = Math.cos(l.yaw), s = Math.sin(l.yaw), nx = -s * l.side, nz = c * l.side; return [l.x + c * u + nx * v, l.z + s * u + nz * v]; };
 export function buildSurvey(scene) {
-  const gb = new GB(), rv = [], stakes = [];
+  const gb = new GB(), rv = [], bt = [], stakes = [];
   const n = LOTS.length;
   LOTS.forEach((l, i) => {
     const c = Math.cos(l.yaw), s = Math.sin(l.yaw), nx = -s * l.side, nz = c * l.side;
     const corner = (u, v) => [l.x + c * u + nx * v, l.z + s * u + nz * v];
     const pts = [corner(-12.5, -14), corner(12.5, -14), corner(12.5, 14), corner(-12.5, 14), corner(-12.5, -14)];
-    const r = (i % 37) / 37 * .6 + hash(i) * .4;
-    for (let k = 1; k < pts.length; k++) ribbon(gb, [pts[k - 1], pts[k]], 1.3, '#ff7a1a', .55, r, r, rv);
-    for (let k = 0; k < 4; k++) stakes.push({ x: pts[k][0], z: pts[k][1], r });
+    const r = l.r, b = isFinite(l.built) ? l.built : 1e4;
+    for (let k = 1; k < pts.length; k++) { const n0 = rv.length; ribbon(gb, [pts[k - 1], pts[k]], 1.3, '#ff7a1a', .55, r, r, rv); for (let j = n0; j < rv.length; j++) bt.push(b); }
+    for (let k = 0; k < 4; k++) stakes.push({ x: pts[k][0], z: pts[k][1], r, b });
   });
-  const geo = gb.build(); geo.setAttribute('rv', new THREE.Float32BufferAttribute(rv, 1));
-  const u = { value: 0 };
-  const tape = new THREE.Mesh(geo, patch(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .6, emissive: '#ff5a00', emissiveIntensity: .25, side: THREE.DoubleSide }), { reveal: u, snow: 0 }));
+  const geo = gb.build(); geo.setAttribute('rv', new THREE.Float32BufferAttribute(rv, 1)); geo.setAttribute('bt', new THREE.Float32BufferAttribute(bt, 1));
+  const u = { value: 0 }, uT = { value: 0 };
+  const tape = new THREE.Mesh(geo, patch(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .6, emissive: '#ff5a00', emissiveIntensity: .25, side: THREE.DoubleSide }), { reveal: u, gone: uT, snow: .7 }));
   scene.add(tape);
   const sg = new THREE.CylinderGeometry(.45, .45, 4.2, 5); sg.translate(0, 2.1, 0);
   const sm = new THREE.InstancedMesh(sg, new THREE.MeshStandardMaterial({ color: '#ff6a10', emissive: '#ff4a00', emissiveIntensity: .35, roughness: .6 }), stakes.length); sm.castShadow = true;
   const m4 = new THREE.Matrix4();
-  let last = -1;
-  function update(v) { if (Math.abs(v - last) < 1e-4) return; last = v; stakes.forEach((st, i) => { const k = st.r <= v ? 1 : 0; m4.makeScale(k || .001, k || .001, k || .001).setPosition(st.x, H(st.x, st.z), st.z); sm.setMatrixAt(i, m4); }); sm.instanceMatrix.needsUpdate = true; }
-  update(0); scene.add(sm);
+  let last = '';
+  function update(v, t) { uT.value = t; const key = v.toFixed(4) + ':' + LOTS.filter(l => l.built <= t).length; if (key === last) return; last = key; stakes.forEach((st, i) => { const k = st.r <= v && st.b > t ? 1 : 0; m4.makeScale(k || .001, k || .001, k || .001).setPosition(st.x, H(st.x, st.z), st.z); sm.setMatrixAt(i, m4); }); sm.instanceMatrix.needsUpdate = true; }
+  update(0, 0); scene.add(sm);
   return { u, tape, stakes, sm, update };
+}
+
+// the lots that are not on the water, tinted red ("surrounded by woods" / "empty lots"); opacity from a uniform, gone once built
+export function buildBackLots(scene) {
+  const gb = new GB(), bt = [];
+  for (const l of LOTS) { if (!l.back) continue; const p = [lotCorner(l, -11.8, -13.3), lotCorner(l, 11.8, -13.3), lotCorner(l, 11.8, 13.3), lotCorner(l, -11.8, 13.3)].map(([x, z]) => [x, H(x, z) + .7, z]);
+    gb.quad(p[0], p[1], p[2], p[3], [0, 1, 0], '#e0262a'); gb.quad(p[3], p[2], p[1], p[0], [0, 1, 0], '#e0262a'); for (let j = 0; j < 12; j++) bt.push(isFinite(l.built) ? l.built : 1e4); }
+  const geo = gb.build(); geo.setAttribute('bt', new THREE.Float32BufferAttribute(bt, 1));
+  const op = { value: 0 }, uT = { value: 0 };
+  const m = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, fog: false });
+  m.onBeforeCompile = sh => {
+    sh.uniforms.uT = uT; sh.uniforms.uOp = op;
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute float bt; varying float vBt;').replace('#include <begin_vertex>', '#include <begin_vertex>\n vBt = bt;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vBt; uniform float uT; uniform float uOp;').replace('#include <color_fragment>', '#include <color_fragment>\n if (uT > vBt) discard;').replace('#include <opaque_fragment>', '#include <opaque_fragment>\n gl_FragColor.a *= uOp;');
+  };
+  m.customProgramCacheKey = () => 'backlots';
+  const mesh = new THREE.Mesh(geo, m); mesh.renderOrder = 4; scene.add(mesh);
+  return { op, uT, mesh, count: LOTS.filter(l => l.back).length };
 }
 
 // ------------------------------------------------------------------ forest (instanced), with clearing times
@@ -204,21 +230,18 @@ export function buildForest(scene) {
   const rnd = mulberry(11), T = [];
   const clearAt = (x, z) => {
     let t = Infinity;
-    const dR = distRoads(x, z); if (dR < 7) t = Math.min(t, dR < 4.5 ? 7.4 : 31.9);                    // tracks are cut with the survey; verges with the paving
-    if (Math.abs(x - HWX(z)) < 17) t = Math.min(t, 18.6 + (z + 900) / 1800 * 1.6);
-    for (const l of LOTS) { if (!isFinite(l.built)) continue; const d = Math.hypot(x - l.x, z - l.z); if (d < 9.5) t = Math.min(t, l.built - .1); }
-    if (x > SITE.beach.x0 - 4 && x < SITE.beach.x1 + 4 && z > 36 && z < 70) t = Math.min(t, 32.8);
-    if (Math.abs(x - SITE.club.x) < 26 && Math.abs(z - SITE.club.z) < 20) t = Math.min(t, 33.1);
-    if (Math.abs(x - SITE.pool.x) < 14 && Math.abs(z - SITE.pool.z) < 10) t = Math.min(t, 90.6);
-    if (Math.abs(x - SITE.ski.x) < 26 && z > SITE.ski.z0 - 40 && z < SITE.ski.z1 + 30) t = Math.min(t, 34.2);
-    if (Math.hypot(x - SITE.office.x, z - SITE.office.z) < 18 || (x > -365 && x < -296 && z > -75 && z < 12)) t = Math.min(t, 14.0);
-    if (Math.hypot(x - SITE.gate.x, z - SITE.gate.z) < 12) t = Math.min(t, 91.2);
-    if (Math.hypot(x - SITE.thermo.x, z - SITE.thermo.z) < 8) t = Math.min(t, 76);
+    if (distRoads(x, z) < 7) t = Math.min(t, 7.4);                                                    // the roads are cut with the survey
+    if (Math.abs(x - HWX(z)) < 17) t = Math.min(t, 19.5 + (z + 900) / 1800 * 2.0);                     // the interstate, as it draws itself
+    for (const l of LOTS) { const dx = x - l.x, dz = z - l.z; if (dx * dx + dz * dz > 400) continue; const c = Math.cos(l.yaw), s = Math.sin(l.yaw), u = dx * c + dz * s, v = (dx * -s + dz * c) * l.side; if (Math.abs(u) < 12 && Math.abs(v) < 13.5) t = Math.min(t, cutAt(l)); }
+    if (x > SITE.beach.x0 - 4 && x < SITE.beach.x1 + 4 && z > 36 && z < 70) t = Math.min(t, 26.55);
+    if ((Math.abs(x - SITE.club.x) < 30 && Math.abs(z - SITE.club.z) < 22) || distDrive(x, z) < 6 || Math.hypot(x - SITE.thermo.x, z - SITE.thermo.z) < 8) t = Math.min(t, 33.45);
+    if (Math.abs(x - SITE.court.x) < 20 && Math.abs(z - SITE.court.z) < 13) t = Math.min(t, 34.2);
+    if (Math.abs(x - SITE.pool.x) < 14 && Math.abs(z - SITE.pool.z) < 10) t = Math.min(t, 86.5);
+    if (Math.abs(x - SITE.ski.x) < 26 && z > SITE.ski.z0 - 40 && z < SITE.ski.z1 + 30) t = Math.min(t, 35.6);
+    if (Math.hypot(x - SITE.office.x, z - SITE.office.z) < 18 || (x > -365 && x < -296 && z > -75 && z < 12)) t = Math.min(t, 14.6);
+    if (Math.hypot(x - SITE.gate.x, z - SITE.gate.z) < 12) t = Math.min(t, 87.0);
     if (Math.hypot(x - 70, z - 60) < 13) t = -1;
-    if (Math.hypot(x - SITE.upca.x, z - SITE.upca.z) < 14 || (x > -456 && x < -374 && z > -8 && z < 90)) t = Math.min(t, 18.6);
-    if (x > -95 && x < 30 && z > 76 && z < 175) t = Math.min(t, 33.0);
-    { const vx = x - SITE.privateSign.x, vz = z - SITE.privateSign.z, along = vx * .68 + vz * .73, lat = Math.abs(vx * .73 - vz * .68);   // keep the PRIVATE ROAD sign in clear view of the plow shot
-      if (along > -3 && along < 30 && lat < 8) t = Math.min(t, 33.0); }
+    if (Math.hypot(x - SITE.upca.x, z - SITE.upca.z) < 14 || (x > -456 && x < -374 && z > -8 && z < 90)) t = Math.min(t, 19.5);
     return t;
   };
   const place = (x0, x1, z0, z1, step, scale) => {
@@ -247,7 +270,7 @@ export function buildForest(scene) {
   C.forEach((t, i) => { t.cc = CON[Math.floor(t.seed * 3)]; });
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), sv = new THREE.Vector3(), c = new THREE.Color();
   let lastKey = '';
-  function update(t, season) {   // season: {aut 0..1, bare 0..1}
+  function update(t, season = { aut: 0, bare: 0 }) {   // the story keeps one summer: aut/bare stay 0 (snow is a shader dusting)
     const key = Math.round(t * 48) + ':' + season.aut.toFixed(2) + season.bare.toFixed(2); if (key === lastKey) return; lastKey = key;
     D.forEach((tr, i) => {
       const k = tr.clear <= t ? Math.max(0, 1 - (t - tr.clear) / .12) : 1, s = tr.s * k, crown = 1 - season.bare * .45;
