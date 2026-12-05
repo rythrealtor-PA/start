@@ -59,6 +59,7 @@ const mbDir = MB.clone().sub(HC).setY(0).normalize(), mbSide = V(-mbDir.z, 0, mb
 const MBCAM = MB.clone().addScaledVector(mbDir, 17).addScaledVector(mbSide, -1.4).add(V(0, 4.0, 0)), MBLOOK = MB.clone().add(V(0, 1.35, 0)).addScaledVector(mbSide, -1.2);
 props.forsale.updateMatrixWorld(true); const FSB = props.forsale.localToWorld(V(1.0, 2.0, 0)); const FS = props.forsale.position.clone(), LC = V(W.LISTING.x, W.H(W.LISTING.x, W.LISTING.z), W.LISTING.z), fsDir = FS.clone().sub(LC).setY(0).normalize(), fsSide = V(-fsDir.z, 0, fsDir.x);
 const FSCAM = FSB.clone().addScaledVector(fsDir, 13).addScaledVector(fsSide, -3.2).add(V(0, 1.4, 0)), FSLOOK = FSB.clone().add(V(0, -.2, 0));
+const MBUP = MBCAM.clone().addScaledVector(mbDir, 10).add(V(0, 34, 0)), FSUP = FSCAM.clone().addScaledVector(fsDir, 8).add(V(0, 26, 0));   // lift straight up out of a close-up before travelling, so the camera never cuts through a house
 const PO = V(W.SITE.pool.x, W.H(W.SITE.pool.x, W.SITE.pool.z), W.SITE.pool.z), GT = V(W.SITE.gate.x, W.H(W.SITE.gate.x, W.SITE.gate.z), W.SITE.gate.z);
 const SUBD = S(V(0, 900, 620), V(0, 0, -50), 50);                                   // the whole subdivision, held still
 const SALES = S(V(-331, 40, 4), V(-348, 2, -50), 40, { follow: 'sales' });         // the sales office, its sign and the road in front
@@ -86,13 +87,13 @@ const SHOTS = [
   [33.35, CLUB], [33.8, CLUB], [34.2, COURT], [34.85, COURT], [35.4, CLUB], [38.3, CLUB],
   [38.9, S(V(-60, 470, 400), V(-60, 0, -50), 44)], [42.3, S(V(-60, 470, 400), V(-60, 0, -50), 44)],
   [42.85, ROADV], [48.0, S(V(-322, 50, 30), V(-392, 4, -52), 37.4, { follow: 'roads', bw: .17 })],
-  [48.5, S(MBCAM, MBLOOK, 24, { bw: .07, aper: 300, near: true })], [54.25, S(MBCAM.clone().addScaledVector(mbSide, -1.0), MBLOOK, 22.6, { bw: .07, aper: 300, near: true })],
-  [54.85, MEET], [60.35, S(V(-324, 35, -3), V(-351, 3, -55), 41.4, { follow: 'meeting' })],
+  [48.3, S(MBUP, MBLOOK, 30, { near: true })], [48.62, S(MBCAM, MBLOOK, 24, { bw: .07, aper: 300, near: true })], [54.25, S(MBCAM.clone().addScaledVector(mbSide, -1.0), MBLOOK, 22.6, { bw: .07, aper: 300, near: true })],
+  [54.5, S(MBUP, MBLOOK, 30, { near: true })], [55.0, MEET], [60.35, S(V(-324, 35, -3), V(-351, 3, -55), 41.4, { follow: 'meeting' })],
   [60.85, S(V(-395, 22, 66), V(-440, 9, 20), 34)], [65.6, S(V(-397, 23, 69), V(-440, 9, 20), 34)],
   [66.2, S(V(0, 300, 260), V(0, 0, -40), 40)], [72.2, S(V(0, 950, 640), V(0, 0, -80), 42)],
   [72.85, DOCKV], [74.55, DOCKV], [75.25, CLUBR], [79.85, S(V(25, 43, -313), V(19, 7, -386), 41.4, { follow: 'thermo' })],
-  [80.35, S(FSCAM, FSLOOK, 24, { bw: .05, aper: 300, near: true })], [86.05, S(FSCAM.clone().addScaledVector(fsSide, .5), FSLOOK, 23, { bw: .05, aper: 300, near: true })],
-  [86.4, S(PO.clone().add(V(30, 36, 62)), PO.clone().add(V(-4, 0, 2)), 34)], [86.85, S(PO.clone().add(V(28, 35, 60)), PO.clone().add(V(-4, 0, 2)), 34)],
+  [80.35, S(FSCAM, FSLOOK, 24, { bw: .05, aper: 300, near: true })], [86.05, S(FSCAM.clone().addScaledVector(fsSide, .5), FSLOOK, 23, { bw: .05, aper: 300, near: true })], [86.22, S(FSUP, FSLOOK, 30, { near: true })],
+  [86.45, S(PO.clone().add(V(30, 36, 62)), PO.clone().add(V(-4, 0, 2)), 34)], [86.85, S(PO.clone().add(V(28, 35, 60)), PO.clone().add(V(-4, 0, 2)), 34)],
   [87.15, S(GT.clone().add(V(40, 34, 52)), GT.clone().add(V(0, 1, -4)), 32)], [88.5, S(GT.clone().add(V(42, 36, 55)), GT.clone().add(V(0, 1, -4)), 32)],
   [92.4, S(V(-120, 820, 720), V(-80, 0, -60), 44, { bw: .55, mix: .15 })],
   [200, S(V(-120, 820, 720), V(-80, 0, -60), 44, { bw: .55, mix: .15 })],
