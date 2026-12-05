@@ -13,5 +13,5 @@ node core/render/video.mjs "$HERE" --fps 24 --size 1080x1920 --workers 2 --out "
 .venv/bin/python "$HERE/tools/score.py" "$HERE"
 .venv/bin/python "$HERE/tools/mix.py" "$HERE"
 sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/work/mix.wav" "$HERE/teaching-with-me-hoa.mp4" 24 1
-ffmpeg -v error -y -ss 35.6 -i "$HERE/teaching-with-me-hoa.mp4" -frames:v 1 -q:v 2 "$HERE/poster.jpg"
+ffmpeg -v error -y -ss 56.3 -i "$HERE/teaching-with-me-hoa.mp4" -frames:v 1 -q:v 2 "$HERE/poster.jpg"
 echo "done: $HERE/teaching-with-me-hoa.mp4"
