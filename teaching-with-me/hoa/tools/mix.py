@@ -87,7 +87,7 @@ for k in range(90):
 lap = bp(noise(DUR), 150, 900) * (.6 + .4 * np.abs(np.sin(2 * np.pi * .45 * tt))); lap = lap / (np.abs(lap).max() + 1e-9)
 hiss = bp(noise(DUR), 2500, 7000); hiss = hiss / (np.abs(hiss).max() + 1e-9)
 wind = bp(noise(DUR), 200, 1400) * (1 + .5 * np.sin(2 * np.pi * .23 * tt)); wind = wind / (np.abs(wind).max() + 1e-9)
-real = band(0, 3.4) + band(15.0, 17.6) + band(46.2, 50.5) + band(60.6, 62.6) + band(84.6, 90.6) + band(95, 101)
+real = band(0, 3.4) + band(15.0, 17.6) + band(46.2, 52.45) + band(60.6, 62.6) + band(84.6, 90.6) + band(95, 101)
 lapse = np.clip(1 - real, 0, 1) * band(1, 96.8)
 bed = (forest * .03 * (band(0, 36.7) + band(46.0, 101)) + birds * (.05 * real + .015) * (1 - band(36.7, 46.2))
        + lap * .03 * (band(.6, 3.6) + band(84.6, 90.6)) + hiss * .006 * lapse + wind * .05 * band(36.7, 46.2, .8) + lap * .025 * band(90.6, 96.9))

@@ -135,9 +135,9 @@ export function buildProps(scene, K) {
   const tSub = lakeTitle('SUBDIVISION', -10, -40, 165), tAmen = lakeTitle('AMENITIES', 0, -20, 170);
   // register the readable signs for the read-time check (face mesh, text, window)
   const reg = (id, text, mesh, t0, t1, pass) => P.signs.push({ id, text, mesh, t0, t1, pass });
-  reg('lots', 'LOTS FOR SALE', salesSign.face, 12.4, 22.4); reg('priv', 'PRIVATE ROAD', priv.face, 40.4, 46.2); reg('dues', 'ANNUAL DUES', envelope, K.fee - .1, 50.5);
-  reg('cov', 'COVENANTS RULES + YEARLY FEE', covSign.face, K.cov - .3, 50.5); reg('hoa', 'HOA CLUBHOUSE', hoaSign.face, K.hoa - .1, 57.5); reg('owners', 'OWNERS ASSOCIATION', officeSign.face, K.owners, 63.2);
-  reg('upca', 'PENNSYLVANIA UNIFORM PLANNED COMMUNITY ACT 1997', upca.face, K.law - .3, 69.4); reg('rf', 'RESERVE FUND', thermo.board.face, 76.8, 84.4); reg('lr', 'LAKE RIGHTS', forsale.rider.children[0], 84.6, K.bonus + .4); reg('mb', 'MEMBERSHIP + YEARLY BILL', forsale.rider.children[1], K.membership, 90.6);
+  reg('lots', 'LOTS FOR SALE', salesSign.face, 12.4, 22.4); reg('priv', 'PRIVATE ROAD', priv.face, 40.2, 43.0); reg('dues', 'ANNUAL DUES', envelope, K.fee - .1, 52.5);
+  reg('cov', 'COVENANTS RULES + YEARLY FEE', covSign.face, K.cov - .3, 52.5); reg('hoa', 'HOA CLUBHOUSE', hoaSign.face, K.hoa - .1, 58.5); reg('owners', 'OWNERS ASSOCIATION', officeSign.face, K.owners + .2, 65.2);
+  reg('upca', 'PENNSYLVANIA UNIFORM PLANNED COMMUNITY ACT 1997', upca.face, 65.1, 70.0); reg('rf', 'RESERVE FUND', thermo.board.face, 76.8, 84.4); reg('lr', 'LAKE RIGHTS', forsale.rider.children[0], 84.6, 87.0); reg('mb', 'MEMBERSHIP + YEARLY BILL', forsale.rider.children[1], 87.45, 90.9);
   reg('amen', 'AMENITIES', tAmen, K.amen - .1, 36.6, true); reg('sub', 'SUBDIVISION', tSub, K.subdiv - .1, 11.0, true);
 
   // ------------------------------------------------------------ per-frame update
@@ -147,7 +147,7 @@ export function buildProps(scene, K) {
     // canoe (real time at the start)
     { const u = clamp(t / 4.2), x = lerp(-40, 30, u), z = lerp(26, 4, u); canoe.position.set(x, WATER_Y, z); canoe.rotation.y = Math.atan2(-(4 - 26), 30 + 40) + Math.PI / 2 - 1.57; canoe.visible = t < 4.4; wake.visible = canoe.visible; wake.position.set(x - 4, WATER_Y + .05, z + 1.3); wake.scale.set(8, 1.4, 1); wake.rotation.z = -.3; P.targets.canoe = canoe.position.clone(); }
     // buildings appear
-    office.visible = tq > 14.0; officeSign.g.visible = tq > 14.2; salesSign.g.visible = tq > 12.4;
+    office.visible = tq > 14.0; officeSign.g.visible = tq > 14.2; salesSign.g.visible = tq > 12.4 && tq < 37.8;   // comes down on "once the lots are sold"
     { const f = seg(t, K.owners - .2, K.owners + .2), sx = Math.abs(Math.cos(f * Math.PI)); officeSign.g.scale.x = Math.max(.02, sx); const owners = f > .5; if (officeSign.face.material.map !== (owners ? ownersTex : officeSign.tex0)) { officeSign.face.material.map = owners ? ownersTex : officeSign.tex0; officeSign.face.material.emissiveMap = officeSign.face.material.map; officeSign.face.material.needsUpdate = true; } }
     const cA = seg(tq, K.club - .05, K.club + .55); club.visible = cA > 0; club.scale.set(1, Math.max(.001, eo(cA)), 1);
     amenTitle.visible = false;
@@ -184,12 +184,12 @@ export function buildProps(scene, K) {
     // boats: summer, after "boats"
     const boatOn = tq > K.boats - .1 && sumr;
     BOAT.forEach((b, i) => { const a = b.ph + tq * b.v * 2.2, x = b.cx + Math.cos(a) * b.r, z = b.cz + Math.sin(a) * b.r, yaw = a + Math.PI / 2, k = boatOn ? 1 : .001; v3.set(x, WATER_Y, z); q.setFromAxisAngle(UPV, -yaw); s3.setScalar(k); m4.compose(v3, q, s3); boats.setMatrixAt(i, m4); v3.set(x - Math.cos(yaw) * 7, WATER_Y + .04, z - Math.sin(yaw) * 7); q.setFromEuler(new THREE.Euler(-Math.PI / 2, 0, -yaw)); s3.set(10 * k, 2.4 * k, 1); m4.compose(v3, q, s3); wakes.setMatrixAt(i, m4); }); boats.instanceMatrix.needsUpdate = wakes.instanceMatrix.needsUpdate = true;
-    // crowd: beach people (summer), the meeting (50.5–57.5), finale beach
+    // crowd: beach people (summer), the meeting (52.45–58.45), finale beach
     let c = 0; const cput = (x, z, k = 1, ry = 0) => { if (c >= 140) return; m4.makeRotationY(ry).scale(s3.set(k, k, k)).setPosition(x, H(x, z), z); crowd.setMatrixAt(c++, m4); };
-    if (sumr && tq > K.beach + .3 && !(t > 50.2 && t < 57.6)) for (let i = 0; i < 46; i++) { const x = lerp(B.x0 + 3, B.x1 - 3, hash(i * 1.7)), z = lerp(B.z0 + 2, B.z1 - 2, hash(i * 2.9)); cput(x + Math.sin(tq * 3 + i) * .6, z); }
+    if (sumr && tq > K.beach + .3 && !(t > 52.2 && t < 59.1)) for (let i = 0; i < 46; i++) { const x = lerp(B.x0 + 3, B.x1 - 3, hash(i * 1.7)), z = lerp(B.z0 + 2, B.z1 - 2, hash(i * 2.9)); cput(x + Math.sin(tq * 3 + i) * .6, z); }
     let a2 = 0;
-    if (t > 50.4 && t < 57.6) {
-      const C0 = SITE.club, walk = eio(seg(tq, 50.6, 53.4));
+    if (t > 52.4 && t < 59.1) {
+      const C0 = SITE.club, walk = eio(seg(tq, 52.6, 54.6));
       for (let i = 0; i < 48; i++) {
         const row = Math.floor(i / 8), col = i % 8, tx = C0.x - 12 + col * 3.4, tz = C0.z + C0.d / 2 + 9 + row * 3, sx = tx + (hash(i) - .5) * 160, sz = tz + 60 + hash(i * 3) * 80;
         const x = lerp(sx, tx, walk), z = lerp(sz, tz, walk); cput(x, z, 1, Math.PI);
@@ -205,25 +205,29 @@ export function buildProps(scene, K) {
     const place = (p, x, z, yaw = 0, aL = 0, aR = 0, bob = 0) => { p.visible = true; p.position.copy(at(x, z)); p.rotation.set(0, yaw, 0); p.userData.arms[0].rotation.set(0, 0, -aL); p.userData.arms[1].rotation.set(0, 0, aR); p.position.y += bob; };
     if (t > 16.1 && t < 22.4) { const w = Math.sin(t * 10) * .4, up = seg(t, 16.4, 16.8); place(him, -333, -46, .9, .2, up * (2.6 + w)); place(her, -330, -43, .9, up * (2.6 - w), .2); P.targets.couple = him.position.clone(); }
     if (t > 42.4 && t < 46.3) { const hx = HOME.front[0], hz = HOME.front[1], dig = Math.sin(tq * 16) * .5; place(him, hx + 2, hz, .3, .3, 1.0 + dig); place(her, hx - 2, hz + 1.5, .3, 1.0 - dig, .3); shovels.forEach(s => s.visible = true); P.targets.couple = him.position.clone(); }
-    if (t > 57.4 && t < 63.2) { const hx = SITE.office.x + 8, hz = SITE.office.z + 14; place(dev, hx, hz, .5 + Math.PI * .5, .2, 0); place(him, hx + 4.2, hz + 2.2, .5 - Math.PI * .5, .2, 0); place(her, hx + 5.2, hz + 4.2, .5 - Math.PI * .5, 0, 0);
+    if (t > 57.4 && t < 65.65) { const hx = SITE.office.x + 8, hz = SITE.office.z + 14; place(dev, hx, hz, .5 + Math.PI * .5, .2, 0); place(him, hx + 4.2, hz + 2.2, .5 - Math.PI * .5, .2, 0); place(her, hx + 5.2, hz + 4.2, .5 - Math.PI * .5, 0, 0);
       const u = seg(t, K.keys - .2, K.keys + .5); dev.userData.arms[1].rotation.z = lerp(1.4, .2, u); him.userData.arms[1].rotation.z = lerp(.2, 1.4, u);
       key.visible = true; const kp = dev.position.clone().lerp(him.position, ss(u)); key.position.set(kp.x, kp.y + 3.0 + Math.sin(u * Math.PI) * .8, kp.z); key.rotation.set(0, t * 2, .3);
+      const st = ss(seg(t, K.keys + .5, K.keys + .8)); key.position.y -= st * 1.6; key.position.x += st * .55; key.position.z += st * .84;   // once handed over it comes down to his chest, under the sign
       const cheer = seg(t, K.owners, K.owners + .3); if (cheer > 0) { him.userData.arms[0].rotation.z = -cheer * 2.6; her.userData.arms[0].rotation.z = -cheer * 2.6; her.userData.arms[1].rotation.z = cheer * 2.6; }
-      P.targets.keys = key.position.clone(); }
+      P.targets.keys = V(kp.x, kp.y + 3.0, kp.z); }   // focus stays at sign height
     if (t > 76.6 && t < 84.5) { const hx = SITE.thermo.x + 6, hz = SITE.thermo.z + 5, worried = t < 82.8, shake = worried ? Math.sin(t * 9) * .25 : 0, cheer = seg(t, 83.0, 83.4); place(him, hx, hz, faceTo(hx, hz, SITE.thermo.x, SITE.thermo.z) + shake, .1 + cheer * 2.5, .1 + cheer * 2.5); place(her, hx + 2.2, hz + 1.2, faceTo(hx, hz, SITE.thermo.x, SITE.thermo.z) - shake, cheer * 2.5, worried ? 1.6 : cheer * 2.5); }
     if (t > 90.5) { const hx = SITE.pool.x - 10, hz = SITE.pool.z + 8, w = Math.sin(t * 9) * .35; place(him, hx, hz, 0, .2, 2.5 + w); place(her, hx + 2.4, hz, 0, 2.5 - w, .2); }
     // mailbox: envelope pops up on "fee"; the covenants sign on "covenants"
-    { const e = back(seg(t, K.fee - .15, K.fee + .3), 2); envelope.visible = e > 0 && t < 50.6; envelope.position.copy(mailbox.position).add(V(0, 1.6 + e * .45, 0)); envelope.rotation.y = Math.atan2(md[0], md[1]) + .35; envelope.scale.setScalar(Math.max(.001, e * .8)); P.targets.mailbox = mailbox.position.clone().add(V(0, 1.3, 0)); }
-    covSign.g.visible = t > K.cov - .35 && t < 50.6; covSign.g.scale.setScalar(Math.max(.001, back(seg(t, K.cov - .35, K.cov), 2)));
+    { const e = back(seg(t, K.fee - .15, K.fee + .3), 2); envelope.visible = e > 0 && t < 52.75; envelope.position.copy(mailbox.position).add(V(0, 1.6 + e * .45, 0)); envelope.rotation.y = Math.atan2(md[0], md[1]) + .35; envelope.scale.setScalar(Math.max(.001, e * .8)); P.targets.mailbox = mailbox.position.clone().add(V(0, 1.3, 0)); }
+    covSign.g.visible = t > K.cov - .35 && t < 52.75; covSign.g.scale.setScalar(Math.max(.001, back(seg(t, K.cov - .35, K.cov), 2)));
     // UPCA billboard rises on "law"
-    { const r = eo(seg(t, K.law - .4, K.law + .2)); upca.g.visible = t > K.law - .4; upca.g.position.y = (r - 1) * 14; P.targets.upca = V(SITE.upca.x, H(SITE.upca.x, SITE.upca.z) + 8, SITE.upca.z); }
+    { const r = eo(seg(t, 65.1, 65.7)); upca.g.visible = t > 65.1;   // rises as the camera lands, just before "Uniform Planned Community Act"
+      upca.g.position.y = (r - 1) * 14; P.targets.upca = V(SITE.upca.x, H(SITE.upca.x, SITE.upca.z) + 8, SITE.upca.z); }
     // reserve: potholes, the thermometer fills
     PH.forEach((p, i) => { const on = tq > K.crack - .1 + i * .04 && tq < 82.0, k = on ? 1 : .001; q.setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0)); v3.set(p.x, H(p.x, p.z) + .36, p.z); s3.set(k, k, k); m4.compose(v3, q, s3); potholes.setMatrixAt(i, m4); }); potholes.instanceMatrix.needsUpdate = true;
     { const f = ss(seg(t, K.saves - .1, 83.6)), h = .3 + f * 4.9, base = H(SITE.thermo.x, SITE.thermo.z) + 1.2 + .95; merc.scale.y = h; merc.position.set(0, base + h / 2, .2); thermo.board.g.visible = t > 76.0; P.targets.thermo = V(SITE.thermo.x, H(SITE.thermo.x, SITE.thermo.z) + 6, SITE.thermo.z); }
-    // listing: the rider flips on "bonus … membership"
-    { const f = eio(seg(t, K.bonus + .2, K.membership - .05)); forsale.rider.rotation.y = f * Math.PI; forsale.visible = t > 84.0; P.targets.listing = forsale.position.clone().add(V(0, 1.8, 0)); }
-    // township plow passes the entrance on "township"
-    { const z = lerp(-260, 260, seg(tq, K.township - 1.1, K.township + 1.1)); plow.visible = t > 40.4 && t < 43.8; plow.position.set(HWX(z) + 3, H(HWX(z), z) + .3, z); plow.rotation.y = Math.PI; P.targets.plow = plow.position.clone(); }
+    // listing: the rider flips as "It's not a bonus" starts
+    { const f = eio(seg(t, 87.0, 87.45));   // in the pause after "lake rights?", as "It's not a bonus" starts
+      forsale.rider.rotation.y = f * Math.PI; forsale.visible = t > 84.0; P.targets.listing = forsale.position.clone().add(V(0, 1.8, 0)); }
+    // township plow passes the PRIVATE ROAD entrance on "township" (same speed as before, starts further back so the shot can open earlier)
+    { const z = lerp(-380, 260, seg(tq, 40.31, K.township + 1.1)); plow.visible = t > 40.0 && t < 43.8; plow.position.set(HWX(z) + 3, H(HWX(z), z) + .3, z); plow.rotation.y = Math.PI; P.targets.plow = plow.position.clone(); }
+    priv.face.updateWorldMatrix(true, false); P.targets.privsign = priv.face.getWorldPosition(new THREE.Vector3());   // focus holds on the sign while the plow drives past it
     P.targets.club = V(SITE.club.x, H(SITE.club.x, SITE.club.z) + 4, SITE.club.z); P.targets.pool = V(SITE.pool.x, H(SITE.pool.x, SITE.pool.z), SITE.pool.z); P.targets.gate = V(SITE.gate.x, H(SITE.gate.x, SITE.gate.z), SITE.gate.z);
   };
   P.mailbox = mailbox; P.forsale = forsale;

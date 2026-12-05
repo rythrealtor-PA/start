@@ -217,6 +217,8 @@ export function buildForest(scene) {
     if (Math.hypot(x - 70, z - 60) < 13) t = -1;
     if (Math.hypot(x - SITE.upca.x, z - SITE.upca.z) < 14 || (x > -456 && x < -374 && z > -8 && z < 90)) t = Math.min(t, 18.6);
     if (x > -95 && x < 30 && z > 76 && z < 175) t = Math.min(t, 33.0);
+    { const vx = x - SITE.privateSign.x, vz = z - SITE.privateSign.z, along = vx * .68 + vz * .73, lat = Math.abs(vx * .73 - vz * .68);   // keep the PRIVATE ROAD sign in clear view of the plow shot
+      if (along > -3 && along < 30 && lat < 8) t = Math.min(t, 33.0); }
     return t;
   };
   const place = (x0, x1, z0, z1, step, scale) => {

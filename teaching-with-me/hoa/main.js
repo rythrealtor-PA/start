@@ -12,7 +12,7 @@ const TL = await (await fetch('timeline.json')).json(), K = TL.K, CAPS = TL.caps
 const LOGO = new Image(); LOGO.src = 'assets/ashwood_logo_src.jpg'; await LOGO.decode();
 
 let renderer = null;
-try { renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); } catch (e) { renderer = null; }   // the read-time check runs without WebGL
+try { if (!QS.has('nogl')) renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); } catch (e) { renderer = null; }   // the read-time check runs without WebGL (?nogl=1: signs and camera only, a few ms a step)
 const GL = !!renderer;
 if (GL) {
   renderer.setPixelRatio(1); renderer.setSize(SW, SH);
@@ -45,8 +45,8 @@ W.buildLand(scene);
 const roads = W.buildRoads(scene), survey = W.buildSurvey(scene), forest = W.buildForest(scene), houses = W.buildHouses(scene), props = buildProps(scene, K);
 
 // ---------------------------------------------------------------- story clock: years, time-lapse rate, seasons
-const YEARS = [[0, 1960], [3.4, 1960], [11.1, 1962], [22.4, 1968], [30.0, 1969], [36.5, 1973], [36.7, 1975.85], [46.2, 1976.1], [50.5, 1976.4], [57.5, 1979], [63.0, 1990], [69.4, 1997], [76.6, 2015], [84.4, 2024], [90.6, 2026], [200, 2026]];
-const REAL = [[0, 3.4], [15.0, 17.6], [46.2, 50.5], [60.6, 62.6], [84.6, 90.6], [95.0, 200]];
+const YEARS = [[0, 1960], [3.4, 1960], [11.1, 1962], [22.4, 1968], [30.0, 1969], [36.5, 1973], [36.7, 1975.85], [46.2, 1976.1], [52.45, 1976.4], [58.45, 1976.62], [65.1, 1990], [69.4, 1997], [76.6, 2015], [84.4, 2024], [90.6, 2026], [200, 2026]];
+const REAL = [[0, 3.4], [15.0, 17.6], [46.2, 52.45], [60.6, 62.6], [84.6, 90.6], [95.0, 200]];
 const yearAt = t => { let i = 0; while (i < YEARS.length - 2 && YEARS[i + 1][0] <= t) i++; const [t0, y0] = YEARS[i], [t1, y1] = YEARS[i + 1]; return lerp(y0, y1, seg(t, t0, t1)); };
 const isReal = t => REAL.some(([a, b]) => t >= a && t < b);
 const STEP_HZ = 112 * 4 / 60;    // sixteenth notes at 112 BPM: the time-lapse world steps on the grid, the camera stays smooth
@@ -89,20 +89,20 @@ const SHOTS = [
   [34.4, S(V(40, 520, 360), V(30, 20, -260), 42)],
   [36.4, S(V(40, 520, 360), V(30, 20, -260), 42)],
   [37.2, S(V(-60, 430, 380), V(-60, 0, -40), 42)],
-  [40.2, S(V(-60, 430, 380), V(-60, 0, -40), 42)],
-  [40.8, S(V(-300, 60, 60), V(-385, 0, -30), 36, { follow: 'plow' })],
-  [42.6, S(V(-300, 60, 60), V(-385, 0, -30), 36)],
+  [39.7, S(V(-60, 430, 380), V(-60, 0, -40), 42)],
+  [40.3, S(V(-300, 60, 60), V(-385, 0, -30), 36, { follow: 'privsign' })],
+  [42.6, S(V(-318, 50, 36), V(-384, 0, -29), 36, { follow: 'privsign' })],
   [43.0, S(HF.clone().add(V(40, 45, 60)), HF.clone(), 34, { follow: 'couple' })],
   [45.9, S(HF.clone().add(V(36, 40, 54)), HF.clone(), 34, { follow: 'couple' })],
   [46.5, S(MBCAM, MBLOOK, 24, { bw: .07, aper: 300, near: true })],
-  [50.3, S(MBCAM.clone().addScaledVector(mbSide, -.8), MBLOOK, 23, { bw: .07, aper: 300, near: true })],
-  [51.1, S(V(30, 55, 150), V(-15, 2, 86), 34)],
-  [57.3, S(V(26, 52, 144), V(-15, 2, 84), 34)],
-  [57.9, S(V(-312, 26, -6), V(-338, 2.5, -46), 30, { follow: 'keys', bw: .06 })],
-  [63.0, S(V(-313, 26, -8), V(-338, 2.5, -46), 30, { follow: 'keys', bw: .06 })],
-  [63.6, S(V(-395, 22, 66), V(-440, 9, 20), 34)],
-  [69.2, S(V(-397, 23, 69), V(-440, 9, 20), 34)],
-  [69.8, S(V(0, 300, 260), V(0, 0, -40), 40)],
+  [52.45, S(MBCAM.clone().addScaledVector(mbSide, -1.0), MBLOOK, 22.6, { bw: .07, aper: 300, near: true })],
+  [53.15, S(V(30, 55, 150), V(-15, 2, 86), 34)],
+  [58.45, S(V(26, 52, 144), V(-15, 2, 84), 34)],
+  [59.05, S(V(-312, 26, -6), V(-338, 2.5, -46), 30, { follow: 'keys', bw: .06 })],
+  [65.05, S(V(-313, 26, -8), V(-338, 2.5, -46), 30, { follow: 'keys', bw: .06 })],
+  [65.55, S(V(-395, 22, 66), V(-440, 9, 20), 34)],
+  [69.9, S(V(-397, 23, 69), V(-440, 9, 20), 34)],
+  [70.45, S(V(0, 300, 260), V(0, 0, -40), 40)],
   [76.4, S(V(0, 950, 640), V(0, 0, -80), 42)],
   [77.0, S(V(-20, 46, 178), V(-22, 4, 84), 38, { follow: 'thermo' })],
   [84.2, S(V(-23, 45, 175), V(-22, 4, 84), 38, { follow: 'thermo' })],
@@ -221,14 +221,14 @@ function events() {
   for (let i = 0; i < 6; i++) ev(K.divide - .1 + i * .18, 'buoy', { i });
   ev(K.swim - .05, 'splash'); ev(K.boats - .1, 'motor', { d: 1.4 });
   ev(K.roads - .3, 'paver', { d: .8 }); for (let i = 0; i < 8; i++) ev(K.club - .05 + i * .14, 'hammer', { i }); ev(K.beach - .05, 'pour'); ev(K.ski - .05, 'lift'); ev(K.amen - .1, 'title');
-  ev(36.7, 'winter', { d: 1.2 }); ev(K.township - 1.0, 'plow', { d: 2.0 }); for (let i = 0; i < 8; i++) ev(42.6 + i * .45, 'shovel');
+  ev(36.7, 'winter', { d: 1.2 }); ev(40.35, 'plow', { d: 2.6 }); for (let i = 0; i < 8; i++) ev(42.6 + i * .45, 'shovel');
   ev(K.deed - .2, 'creak'); ev(K.fee - .15, 'paper'); ev(K.cov - .3, 'title');
-  ev(50.7, 'murmur', { d: 4.8 }); ev(53.4, 'chairs'); ev(K.board, 'hands'); ev(K.hoa - .05, 'gavel');
+  ev(52.7, 'murmur', { d: 4.6 }); ev(54.6, 'chairs'); ev(K.board, 'hands'); ev(K.hoa - .05, 'gavel');
   ev(K.keys - .1, 'keys'); ev(K.owners - .1, 'flip'); ev(K.owners + .1, 'cheer', { g: .5 });
-  ev(K.law - .35, 'billboard'); ev(69.8, 'rise', { d: 6.4 });
+  ev(65.1, 'billboard'); ev(69.9, 'rise', { d: 6.3 });
   ev(K.crack - .05, 'crack'); ev(K.rot - .05, 'creak'); for (let i = 0; i < 6; i++) ev(K.leaks + i * .3, 'drip');
   for (let i = 0; i < 9; i++) ev(K.saves - .1 + i * .27, 'coin', { i }); ev(83.1, 'cheer', { g: .6 });
-  ev(K.bonus + .2, 'flip');
+  ev(87.0, 'flip');
   ev(K.pool - .1, 'splash'); ev(K.gate - .1, 'whoosh', { g: .5 }); ev(K.gate + .55, 'gatearm'); ev(K.guard - .1, 'pop', { g: .6 }); ev(K.congrats, 'cheer', { g: .7 }); ev(92.6, 'rise', { d: 4.2 });
   ev(K.logo - .45, 'card');
   return E.sort((a, b) => a.t - b.t);

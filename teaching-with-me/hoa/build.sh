@@ -7,7 +7,7 @@ cd "$LIB"
 [ -f "$HERE/voices/dur.json" ] || .venv/bin/python core/tts/tts.py "$HERE/lines.json" "$HERE/voices"
 .venv/bin/python core/tts/asr_check.py "$HERE/lines.json" "$HERE/voices" --lang en --model small
 ( cd "$HERE" && python3 tools/timeline.py > /dev/null )
-node core/render/readcheck.mjs "$HERE" --size 1080x1920 --step 0.08
+node core/render/readcheck.mjs "$HERE" --size 1080x1920 --step 0.04 --q nogl=1
 node core/render/events.mjs "$HERE" --size 1080x1920
 node core/render/video.mjs "$HERE" --fps 24 --size 1080x1920 --workers 2 --out "$HERE/out/video.mp4"
 .venv/bin/python "$HERE/tools/score.py" "$HERE"
