@@ -32,7 +32,7 @@ SUB = {   # what the subtitles say (the approved script; numbers as on screen)
  'h12a': "And that line in the listing that says \"lake rights\"?",
  'h12b': "It's not a bonus. It's a membership, with a yearly bill.",
  'h13a': "Add a pool, a gate and a guard at the entrance.",
- 'h13b': "Congratulations, you just built a HOA!",
+ 'h13b': "Congratulations, you just built an HOA!",
 }
 ALIAS = {'rites': 'rights', 'h.o.a.': 'hoa', 'h.o.a': 'hoa', '1960s': '1960s', 'onelake': 'one'}
 def norm(t): t = re.sub(r"[^\w'%-]", '', t.lower()); return ALIAS.get(t, t)

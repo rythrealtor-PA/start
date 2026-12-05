@@ -18,7 +18,7 @@
 - Un solo clima (verano). Nieva solo desde "ski hill" hasta "the roads are private", donde vuelve el verano y se ven los textos PUBLIC (interestatal) y PRIVATE (entrada).
 - La asamblea es en la casa del SALES OFFICE, con la gente en el césped y no en la calle.
 - Se quitó "But you can't run it forever. So, once most of the lots are sold, you hand the keys to the owners."
-- "HOA" se lee como palabra ("HOH-uh"), sin pausas; por eso el final dice "a HOA".
+- "HOA" se lee letra por letra (H-O-A), de corrido y sin pausas entre letras; el final dice "an HOA".
 - La maqueta queda fija: nada cambia de fondo, y casas y amenidades aparecen cuando se mencionan.
 - Subtítulos y contador de años dentro de la zona segura de reels y TikTok.
 
@@ -45,7 +45,7 @@
 10. And these communities never went away. Owners still pay dues every year to keep the roads plowed and the beach open.
 11. But roads crack, docks rot, and the clubhouse roof leaks. So, a smart HOA saves a little every year. This is the **reserve fund**.
 12. And that line in the listing that says "lake rights"? It's not a bonus. It's a membership, with a yearly bill.
-13. Add a pool, a gate and a guard at the entrance. Congratulations, you just built a **HOA**.
+13. Add a pool, a gate and a guard at the entrance. Congratulations, you just built an **HOA**.
 
 ## El inicio (0:00–0:06): para que nadie se vaya
 

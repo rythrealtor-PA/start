@@ -6,7 +6,7 @@
 **Voice:**
 - AI male voice `am_fenrir`, the most animated of the voices we tested (widest pitch range).
 - Speed 1.0–1.08; the law's name is read at 0.92 so every syllable is clear.
-- Every line passes the speech-to-text check except two of the recognizer's own mishearings ("turned", "rites"). "HOA" is read as one word, "HOH-uh" (`tools/voice_hoa.py`), so the ending says "a HOA".
+- Every line passes the speech-to-text check except two of the recognizer's own mishearings ("turned", "rites"). "HOA" is spelled H-O-A in one smooth breath, no stops between the letters (`tools/voice_hoa.py`); the ending says "an HOA".
 - The style asks for a relaxed voice; the creator asked for an animated one, and the creator's request wins.
 
 **Series rules:** `../FORMAT.md`.

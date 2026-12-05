@@ -116,10 +116,9 @@
  },
  {
   "id": "h08c",
-  "text": "This is the Hoa.",
+  "text": "This is the HOA.",
   "voice": "am_fenrir",
-  "speed": 1.0,
-  "asr": "This is the HOA."
+  "speed": 1.0
  },
  {
   "id": "h09c",
@@ -142,10 +141,9 @@
  },
  {
   "id": "h11b",
-  "text": "So, a smart Hoa saves a little every year.",
+  "text": "So, a smart HOA saves a little every year.",
   "voice": "am_fenrir",
-  "speed": 1.08,
-  "asr": "So, a smart HOA saves a little every year."
+  "speed": 1.08
  },
  {
   "id": "h11c",
@@ -173,9 +171,8 @@
  },
  {
   "id": "h13b",
-  "text": "Congratulations, you just built a Hoa!",
+  "text": "Congratulations, you just built an HOA!",
   "voice": "am_fenrir",
-  "speed": 1.05,
-  "asr": "Congratulations, you just built a HOA!"
+  "speed": 1.05
  }
 ]
