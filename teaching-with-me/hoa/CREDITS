@@ -1,0 +1,18 @@
+Teaching with me · How HOAs were born — credits for third-party material
+
+Script and facts: the creator's approved script (GUION.md); sources for every fact are listed there
+(Mount Pocono borough history, Pocono Mountains history, Greene Township, PA courts, the PA Uniform Planned Community Act).
+The valley, lake and community are invented and generic: no real community is shown or named.
+Logo: the Ashwood Real Estate Firm emblem, provided by the creator (used as provided).
+Voice: Kokoro-82M text-to-speech (hexgrad, Apache License 2.0) via kokoro-onnx (MIT), voice "am_fenrir". AI-generated.
+
+Fonts (SIL Open Font License 1.1, licence in fonts/): Overpass & Overpass Mono — Delve Withrington, Dave Bailey, Thomas Jockin (Red Hat)
+
+Music: original score written for this film (tools/score.py), played with sampled instruments:
+  Samples (CC0): Versilian Community Sample Library (Versilian Studios) (marimba, glockenspiel, vibraphone, xylophone, woodblock),
+  VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner) (pizzicato cellos and double bass),
+  FreePats project (kalimba).
+All foley (wind, wings, stakes, saw, engines, horn, buoys, splashes, hammers, plow, shovels, mailbox, crowd, gavel, keys, coins, gate) and ambience: synthesised in code.
+
+Picture: made in code for this film (three.js, MIT) in the Tilt-Shift Miniature style; procedural terrain, forest, houses and props.
+Speech check: faster-whisper (MIT).

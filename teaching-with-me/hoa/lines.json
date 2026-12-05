@@ -1,0 +1,187 @@
+[
+ {
+  "id": "h01",
+  "text": "If you find a lake in the Pocono woods, you have a getaway!",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h02a",
+  "text": "But one lake is too big for one family.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h02b",
+  "text": "So, you buy the whole valley and cut it into hundreds of small lots.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h02c",
+  "text": "This is a subdivision.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "h03a",
+  "text": "But who's going to buy a lot in the middle of the woods?",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h03b",
+  "text": "So, you sell to families from New York, New Jersey and Philadelphia.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h03c",
+  "text": "In the nineteen sixties, new interstates turn the trip into a weekend drive.",
+  "voice": "am_fenrir",
+  "speed": 1.08,
+  "asr": "In the 1960s, new interstates turn the trip into a weekend drive."
+ },
+ {
+  "id": "h04a",
+  "text": "But now hundreds of families share one lake.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h04b",
+  "text": "So, you divide it into two parts: one side for swimming, one side for boats.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h05a",
+  "text": "But empty lots are hard to sell.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h05b",
+  "text": "So, you add roads, a beach, a clubhouse, maybe a ski hill.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h05c",
+  "text": "These are the amenities.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "h06a",
+  "text": "But once the lots are sold, who plows the roads and keeps the beach open?",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h06b",
+  "text": "Usually not the township. Inside many of these communities, the roads are private.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h07a",
+  "text": "So, every deed comes with rules and a yearly fee.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h07b",
+  "text": "These are the covenants.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "h08a",
+  "text": "But someone has to collect the fees and decide how to spend them.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h08b",
+  "text": "So, the owners elect a board.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h08c",
+  "text": "This is the H.O.A.",
+  "voice": "am_fenrir",
+  "speed": 1.0,
+  "asr": "This is the HOA."
+ },
+ {
+  "id": "h09a",
+  "text": "But you can't run it forever.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h09b",
+  "text": "So, once most of the lots are sold, you hand the keys to the owners.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h09c",
+  "text": "Today, a Pennsylvania law called the Uniform Planned  Community Act sets many of the rules.",
+  "voice": "am_fenrir",
+  "speed": 0.92,
+  "asr": "Today, a Pennsylvania law called the Uniform Planned Community Act sets many of the rules."
+ },
+ {
+  "id": "h10",
+  "text": "And these communities never went away. Owners still pay dues every year to keep the roads plowed and the beach open.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h11a",
+  "text": "But roads crack, docks rot, and the clubhouse roof leaks.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h11b",
+  "text": "So, a smart H.O.A. saves a little every year.",
+  "voice": "am_fenrir",
+  "speed": 1.08,
+  "asr": "So, a smart HOA saves a little every year."
+ },
+ {
+  "id": "h11c",
+  "text": "This is the reserve fund.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "h12a",
+  "text": "And that line in the listing that says lake rights?",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h12b",
+  "text": "It's not a bonus. It's a membership, with a yearly bill.",
+  "voice": "am_fenrir",
+  "speed": 1.05
+ },
+ {
+  "id": "h13a",
+  "text": "Add a pool, a gate and a guard at the entrance.",
+  "voice": "am_fenrir",
+  "speed": 1.08
+ },
+ {
+  "id": "h13b",
+  "text": "Congratulations, you just built an H.O.A.!",
+  "voice": "am_fenrir",
+  "speed": 1.05,
+  "asr": "Congratulations, you just built an HOA!"
+ }
+]
