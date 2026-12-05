@@ -12,7 +12,7 @@ Music: original score written for this film (tools/score.py), played with sample
   Samples (CC0): Versilian Community Sample Library (Versilian Studios) (marimba, glockenspiel, vibraphone, xylophone, woodblock),
   VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner) (pizzicato cellos and double bass),
   FreePats project (kalimba).
-All foley (wind, wings, stakes, saw, engines, horn, buoys, splashes, hammers, plow, shovels, mailbox, crowd, gavel, keys, coins, gate) and ambience: synthesised in code.
+All foley (wind, wings, stakes, saw, engines, paper money, keys, buoys, splashes, hammers, chairlift, plow, mailbox, crowd, gavel, coins, gate) and ambience: synthesised in code.
 
 Picture: made in code for this film (three.js, MIT) in the Tilt-Shift Miniature style; procedural terrain, forest, houses and props.
 Speech check: faster-whisper (MIT).

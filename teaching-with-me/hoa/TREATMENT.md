@@ -1,12 +1,12 @@
 # Teaching with me · How HOAs were born: treatment
 
 **Style:** Tilt-Shift Miniature (`tilt-shift`).
-**Format:** vertical 1080×1920 at 24 fps, about 100.7 s.
+**Format:** vertical 1080×1920 at 24 fps, about 95.8 s (v3).
 
 **Voice:**
 - AI male voice `am_fenrir`, the most animated of the voices we tested (widest pitch range).
 - Speed 1.0–1.08; the law's name is read at 0.92 so every syllable is clear.
-- Every line passes the speech-to-text check. The only differences are same-sound spellings: "rights/rites", "HOA/H.O.A.".
+- Every line passes the speech-to-text check except two of the recognizer's own mishearings ("turned", "rites"). "HOA" is read as one word, "HOH-uh" (`tools/voice_hoa.py`), so the ending says "a HOA".
 - The style asks for a relaxed voice; the creator asked for an animated one, and the creator's request wins.
 
 **Series rules:** `../FORMAT.md`.
@@ -14,7 +14,9 @@
 - Pennsylvania facts; general, no single community is named.
 - The homeowner couple reacts at the problem moments.
 
-**Subtitles:** road-sign panels inside the lower sharp band. Also exported as `subtitles_en.srt`.
+**Subtitles:** road-sign panels at y≈1262–1346, above the reel / TikTok caption and buttons; the year counter sits at y≈262, below the top bar. Also exported as `subtitles_en.srt`.
+
+**v3 rules (from the creator's notes):** the model never changes behind the action: one summer, no seasons racing, no traffic or moving cloud shadows in the background, trees never change type; things appear only when the voice names them. Snow falls only from "ski hill" to "the roads are private". Every subject sits in the middle of the frame.
 
 ## 1. Three structures, and the choice
 
@@ -64,25 +66,32 @@ That gives a lot to process in the first three seconds, and the counter promises
   - back to summer for "today".
 - **The subject is the one saturated thing in the sharp band:** the lake, a lot line, the clubhouse, the sign at the gate.
 
-## 5. Shot list and beat sheet (seconds, anchored on the voice)
+## 5. Shot list and beat sheet (v3, seconds, anchored on the voice)
 
-| # | t | Camera | What |
+| # | Time | Camera | What happens |
 |---|---|---|---|
-| 1 | 0.0–1.0 | fast forward flight, high oblique, slight bank | forest and ridges, birds, cloud shadows; crest on "lake" |
-| 2 | 1.0–3.4 | slowing glide, band on the lake | the lake in real time: canoe, heron, cabin; counter **1960** |
-| 3 | 3.4–11.1 | high oblique wide, slow slide | time-lapse: survey stakes and orange tape grid the valley into numbered lots ("valley", "lots"); **SUBDIVISION** painted on a field |
-| 4 | 11.1–22.4 | rise and slide to the valley's edge | a highway draws itself in; 1960s cars stream in at time-lapse speed; a LOTS FOR SALE sign; the couple's car stops and they wave (real time); counter 1962 → 1968 |
-| 5 | 22.4–30.0 | push to the lake | buoys stretch across the lake ("divide"); a swimming beach on one side, boats on the other |
-| 6 | 30.0–36.5 | locked frame across months | time-lapse construction: roads paved, beach sand, clubhouse rising, a ski slope cut into the ridge; **AMENITIES** on the clubhouse roof; counter 1969 → 1972 |
-| 7 | 36.7–46.2 | winter, band on a road | snow falls in time-lapse and buries the roads; LOTS FOR SALE comes down on "once the lots are sold"; the band holds on the **PRIVATE ROAD** sign while the township plow drives past the entrance on "township" and keeps going; the couple shovel and stare |
-| 8 | 46.2–52.45 | dive to actor height (intimate close-up) | a mailbox; an envelope "ANNUAL DUES"; a deed with RULES + YEARLY FEE; **COVENANTS** |
-| 9 | 52.45–58.45 | rise to the clubhouse | tiny owners stream in; through the window, hands up, a board of five; **HOA** on the sign |
-| 10 | 58.45–69.9 | rack of the band from the sales office to the owners | the entrance sign changes from SALES OFFICE to OWNERS ASSOCIATION; a big key handover in real time; counter 1997; **UNIFORM PLANNED COMMUNITY ACT** on a roadside board |
-| 11 | 69.6–76.6 | vertical rise with log height | the whole community in summer time-lapse, beaches full, plows in winter flashes; counter races to 2026; **DUES PAID YEARLY** |
-| 12 | 76.7–84.4 | push on one corner | wear time-lapse (potholes, a dock sags, a roof leaks), then repairs; a jar of coins fills; the couple worried, then relieved; **RESERVE FUND** |
-| 13 | 84.6–90.6 | close-up on a FOR SALE sign | a rider "LAKE RIGHTS" flips to "MEMBERSHIP + YEARLY BILL" in the pause after "lake rights?" |
-| 14 | 90.6–96.9 | rise over the finished community | pool, gate and guard booth pop in on "pool", "gate", "guard"; the couple wave; the band widens (the lens un-tilts) |
-| 15 | 96.9–100.7 | — | the Ashwood logo on a white sign panel, held |
+| 1 | 0.0–1.0 | fast forward flight, high oblique | forest and ridges, birds; crest on "lake" |
+| 2 | 1.0–3.4 | slowing glide, band on the lake | the lake in real time: canoe, cabin; counter **1960** |
+| 3 | 3.4–11.2 | rise to a high view of the whole valley | survey tape and stakes draw the roads and the lots; the trees inside each lot are cut as the tape reaches it; **SUBDIVISION** on the lake |
+| 4 | 11.2–14.5 | the same view, held still | "the lots that are surrounded by woods": every lot that is not on the water turns red |
+| 5 | 14.6–19.0 | the sales office, centered | the office and its SALES OFFICE sign go up; three cars stop on the road, bills fly to the door, a key flies back, the car drives on |
+| 6 | 19.1–23.1 | over the interstate | the interstate draws itself; 1960s cars stream in |
+| 7 | 23.6–25.9 | the lake, then a push in | the lakefront houses go up in a wave on "hundreds of families"; swimmers and boats crowd the same water on "share one lake" |
+| 8 | 26.0–28.8 | steep view of the beach | sand and umbrellas on "beach"; a U of buoys runs out from the shore on "a small area to swim"; swimmers inside it |
+| 9 | 28.9–30.8 | the whole lake | boats fill the rest of the lake; a dock on the north shore |
+| 10 | 31.0–32.8 | behind the lakefront houses | "empty lots": the back lots, still empty, turn red again |
+| 11 | 32.9–38.3 | the clubhouse at the foot of the ski hill → the court → back | the clubhouse rises on "clubhouse"; the court a little away on "basketball court"; the chairlift on "ski hill", and the first snow; **AMENITIES** |
+| 12 | 38.4–42.3 | high winter view | on "once the lots are sold" the back lots fill with houses in the snow |
+| 13 | 42.8–48.0 | the interstate and the entrance road | the township plow passes the entrance on "township"; the snow melts on "Inside many of these communities"; **PUBLIC** over the interstate, **PRIVATE** over the entrance road |
+| 14 | 48.3–54.3 | close-up, real time | the mailbox; ANNUAL DUES; **COVENANTS** |
+| 15 | 55.0–60.4 | the sales office lawn | the owners walk in across the lawn (not on the road) and face the office; hands up on "board"; the sign flips from SALES OFFICE to **HOA OFFICE** on "HOA" |
+| 16 | 60.8–65.6 | the roadside billboard | **UNIFORM PLANNED COMMUNITY ACT**; counter 1997 |
+| 17 | 66.2–72.2 | vertical rise | the whole community; counter races to 2015 |
+| 18 | 72.8–74.6 | the dock and ring A | potholes on "crack", the dock sinks on "rot" |
+| 19 | 75.2–79.9 | the clubhouse and the thermometer | the roof leaks; the thermometer fills on "saves"; everything is fixed on "reserve fund"; the couple worried, then cheering |
+| 20 | 80.3–86.1 | close-up on a FOR SALE sign, real time | LAKE RIGHTS flips to MEMBERSHIP + YEARLY BILL as "It's not a bonus" starts |
+| 21 | 86.4–92.4 | pool, gate, then the rise | pool, gate and guard on their words; the couple cheer; the band widens |
+| 22 | 91.9–95.8 | — | the Ashwood logo on a white sign panel |
 
 ## 6. Cue map (music)
 
