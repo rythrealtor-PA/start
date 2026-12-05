@@ -74,13 +74,13 @@ That gives a lot to process in the first three seconds, and the counter promises
 | 4 | 11.1–22.4 | rise and slide to the valley's edge | a highway draws itself in; 1960s cars stream in at time-lapse speed; a LOTS FOR SALE sign; the couple's car stops and they wave (real time); counter 1962 → 1968 |
 | 5 | 22.4–30.0 | push to the lake | buoys stretch across the lake ("divide"); a swimming beach on one side, boats on the other |
 | 6 | 30.0–36.5 | locked frame across months | time-lapse construction: roads paved, beach sand, clubhouse rising, a ski slope cut into the ridge; **AMENITIES** on the clubhouse roof; counter 1969 → 1972 |
-| 7 | 36.7–46.2 | winter, band on a road | snow falls in time-lapse and buries the roads; a township plow passes outside the entrance and keeps going; the couple shovel and stare; **PRIVATE ROAD** sign |
-| 8 | 46.2–50.5 | dive to actor height (intimate close-up) | a mailbox; an envelope "ANNUAL DUES"; a deed with RULES + YEARLY FEE; **COVENANTS** |
-| 9 | 50.5–57.5 | rise to the clubhouse | tiny owners stream in; through the window, hands up, a board of five; **HOA** on the sign |
-| 10 | 57.5–69.4 | rack of the band from the sales office to the owners | the entrance sign changes from SALES OFFICE to OWNERS ASSOCIATION; a big key handover in real time; counter 1997; **UNIFORM PLANNED COMMUNITY ACT** on a roadside board |
+| 7 | 36.7–46.2 | winter, band on a road | snow falls in time-lapse and buries the roads; LOTS FOR SALE comes down on "once the lots are sold"; the band holds on the **PRIVATE ROAD** sign while the township plow drives past the entrance on "township" and keeps going; the couple shovel and stare |
+| 8 | 46.2–52.45 | dive to actor height (intimate close-up) | a mailbox; an envelope "ANNUAL DUES"; a deed with RULES + YEARLY FEE; **COVENANTS** |
+| 9 | 52.45–58.45 | rise to the clubhouse | tiny owners stream in; through the window, hands up, a board of five; **HOA** on the sign |
+| 10 | 58.45–69.9 | rack of the band from the sales office to the owners | the entrance sign changes from SALES OFFICE to OWNERS ASSOCIATION; a big key handover in real time; counter 1997; **UNIFORM PLANNED COMMUNITY ACT** on a roadside board |
 | 11 | 69.6–76.6 | vertical rise with log height | the whole community in summer time-lapse, beaches full, plows in winter flashes; counter races to 2026; **DUES PAID YEARLY** |
 | 12 | 76.7–84.4 | push on one corner | wear time-lapse (potholes, a dock sags, a roof leaks), then repairs; a jar of coins fills; the couple worried, then relieved; **RESERVE FUND** |
-| 13 | 84.6–90.6 | close-up on a FOR SALE sign | a rider "LAKE RIGHTS" flips to "MEMBERSHIP + YEARLY BILL" |
+| 13 | 84.6–90.6 | close-up on a FOR SALE sign | a rider "LAKE RIGHTS" flips to "MEMBERSHIP + YEARLY BILL" in the pause after "lake rights?" |
 | 14 | 90.6–96.9 | rise over the finished community | pool, gate and guard booth pop in on "pool", "gate", "guard"; the couple wave; the band widens (the lens un-tilts) |
 | 15 | 96.9–100.7 | — | the Ashwood logo on a white sign panel, held |
 
