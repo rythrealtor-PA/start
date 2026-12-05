@@ -134,7 +134,8 @@ function render(t) {
   roads.dirt.value = seg(tq, 7.0, 9.3); roads.asphalt.value = seg(tq, 32.1, 33.2); roads.hw.value = seg(tq, 18.2, 20.4);
   roads.hwSnow.value = tq > K.township ? se.snow * .12 : se.snow;
   survey.u.value = seg(tq, 6.1, 9.6) * 1.02; survey.update(survey.u.value); survey.tape.visible = survey.sm.visible = tq > 6 && tq < 32.4;
-  forest.update(tq, se); houses.update(tq); props.update(t, tq, y, se);
+  if (GL) { forest.update(tq, se); houses.update(tq); }      // the read-time check (no WebGL) only needs the signs and the camera
+  props.update(t, tq, y, se);
   const C = CAM = camAt(t);
   camera.position.copy(C.pos); camera.up.copy(UPY); camera.fov = C.fov; camera.near = C.near ? .1 : Math.max(.5, C.pos.y * .02); camera.far = 9000; camera.updateProjectionMatrix(); camera.lookAt(C.look); camera.updateMatrixWorld();
   hud(t, tq, y);
