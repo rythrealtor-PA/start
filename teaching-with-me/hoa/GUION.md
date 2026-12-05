@@ -29,7 +29,7 @@
 7. So, every deed comes with rules and a yearly fee. These are the **covenants**.
 8. But someone has to collect the fees and decide how to spend them. So, the owners elect a board. This is the **HOA**.
 9. But you can't run it forever. So, once most of the lots are sold, you hand the keys to the owners. Today, a Pennsylvania law called the **Uniform Planned Community Act** sets many of the rules.
-10. And these communities never went away. Today, owners still pay dues every year to keep the roads plowed and the beach open.
+10. And these communities never went away. Owners still pay dues every year to keep the roads plowed and the beach open.
 11. But roads crack, docks rot, and the clubhouse roof leaks. So, a smart HOA saves a little every year. This is the **reserve fund**.
 12. And that line in the listing that says "lake rights"? It's not a bonus. It's a membership, with a yearly bill.
 13. Add a pool, a gate and a guard at the entrance. Congratulations, you just built an **HOA**.
