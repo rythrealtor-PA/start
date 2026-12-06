@@ -102,3 +102,7 @@ Ashwood Real Estate · (570) 534-4404 · Equal Housing Opportunity
 - Pin a first comment: "Which side are you on: city condo or mountain house? 🏙️ vs 🏔️"
 - Answer every 600K comment by DM with 3–5 current Poconos listings under $600K, with beds, baths, sq ft and $/sq ft.
 - Rebuild the art with `python3 art/k600.py`, then `node art/render.js <dir> 2 <names…>`. It needs Caveat, Permanent Marker and JetBrains Mono from Google Fonts in `art/fonts/`. `art/k600-layout.json` has the row positions for the receipt values.
+
+## Video (9:16)
+
+`video/600k-nj-vs-poconos.mp4`: 35 s, 1080×1920, made from the Canva design as is (https://www.canva.com/d/58lvJiMMKw057Dx). Each 4:5 slide sits on a blurred copy of itself, a little smaller (90%) so the text stays clear of the TikTok/Reels buttons and caption. Seconds per slide: 4, 5, 5, 5, 5, 6, 5. Whoosh on the first frame, build-up and boom on the first cut, whooshes on the other cuts, ding on the last slide. All sounds made from scratch (no copyright).
