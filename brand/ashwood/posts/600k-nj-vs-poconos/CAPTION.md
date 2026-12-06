@@ -105,4 +105,4 @@ Ashwood Real Estate · (570) 534-4404 · Equal Housing Opportunity
 
 ## Video (9:16)
 
-`video/600k-nj-vs-poconos.mp4`: 35 s, 1080×1920, made from the Canva design as is (https://www.canva.com/d/58lvJiMMKw057Dx). Each 4:5 slide sits on a blurred copy of itself, a little smaller (90%) so the text stays clear of the TikTok/Reels buttons and caption. Seconds per slide: 4, 5, 5, 5, 5, 6, 5. Whoosh on the first frame, build-up and boom on the first cut, whooshes on the other cuts, ding on the last slide. All sounds made from scratch (no copyright).
+`video/600k-nj-vs-poconos.mp4`: 35 s, 1080×1920, made from the Canva design as is (https://www.canva.com/d/58lvJiMMKw057Dx). No blur: the solid sky color is extended up and the solid black/green bottom is extended down to fill 9:16. Slides are at 90% size so the text, numbers and photos stay inside the TikTok/Reels visible area (below the top bar, above the caption, left of the like/comment buttons). Seconds per slide: 4, 5, 5, 5, 5, 6, 5. Whoosh on the first frame, build-up and boom on the first cut, whooshes on the other cuts, ding on the last slide. All sounds made from scratch (no copyright).
