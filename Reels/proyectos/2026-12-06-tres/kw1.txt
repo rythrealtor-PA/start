@@ -1,0 +1,1 @@
+$10,000,cash,closing,25,45,price,time,roof,heating,motivation,save

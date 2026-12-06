@@ -1,0 +1,80 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "4-hook-text",
+   "start": 0.0,
+   "end": 3.25,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "final walkthrough and"
+    },
+    {
+     "t": "THE FRIDGE",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 3.3,
+   "end": 4.25,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "was"
+    },
+    {
+     "t": "GONE",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 4.3,
+   "end": 6.1,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "closing"
+    },
+    {
+     "t": "NEXT MORNING",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  }
+ ]
+}

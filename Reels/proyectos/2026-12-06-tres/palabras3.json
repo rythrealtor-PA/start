@@ -1,0 +1,569 @@
+{
+ "source": "tomas/2026-12-06/video3.mp4",
+ "engine": "faster-whisper",
+ "model": "small",
+ "language": "en",
+ "duration": 30.9,
+ "words": [
+  {
+   "w": "Imagine",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "w": "your",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "w": "house",
+   "start": 0.6,
+   "end": 0.92
+  },
+  {
+   "w": "is",
+   "start": 0.92,
+   "end": 1.08
+  },
+  {
+   "w": "almost",
+   "start": 1.08,
+   "end": 1.46
+  },
+  {
+   "w": "sold",
+   "start": 1.46,
+   "end": 1.86
+  },
+  {
+   "w": "and",
+   "start": 1.86,
+   "end": 2.14
+  },
+  {
+   "w": "three",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "w": "days",
+   "start": 2.32,
+   "end": 2.5
+  },
+  {
+   "w": "before",
+   "start": 2.5,
+   "end": 2.76
+  },
+  {
+   "w": "closing",
+   "start": 2.76,
+   "end": 3.18
+  },
+  {
+   "w": "the",
+   "start": 3.18,
+   "end": 3.44
+  },
+  {
+   "w": "buyer",
+   "start": 3.44,
+   "end": 3.68
+  },
+  {
+   "w": "walks",
+   "start": 3.68,
+   "end": 4.06
+  },
+  {
+   "w": "into",
+   "start": 4.06,
+   "end": 4.36
+  },
+  {
+   "w": "a",
+   "start": 4.36,
+   "end": 4.56
+  },
+  {
+   "w": "flood.",
+   "start": 4.56,
+   "end": 4.84
+  },
+  {
+   "w": "You",
+   "start": 5.02,
+   "end": 5.06
+  },
+  {
+   "w": "already",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "w": "moved",
+   "start": 5.3,
+   "end": 5.46
+  },
+  {
+   "w": "out,",
+   "start": 5.46,
+   "end": 5.76
+  },
+  {
+   "w": "you",
+   "start": 5.84,
+   "end": 6.06
+  },
+  {
+   "w": "turned",
+   "start": 6.06,
+   "end": 6.34
+  },
+  {
+   "w": "the",
+   "start": 6.34,
+   "end": 6.52
+  },
+  {
+   "w": "heat",
+   "start": 6.52,
+   "end": 6.68
+  },
+  {
+   "w": "way",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "w": "down",
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "w": "to",
+   "start": 7.14,
+   "end": 7.54
+  },
+  {
+   "w": "save",
+   "start": 7.54,
+   "end": 7.78
+  },
+  {
+   "w": "some",
+   "start": 7.78,
+   "end": 7.98
+  },
+  {
+   "w": "money.",
+   "start": 7.98,
+   "end": 8.32
+  },
+  {
+   "w": "So",
+   "start": 8.4,
+   "end": 8.54
+  },
+  {
+   "w": "who",
+   "start": 8.54,
+   "end": 8.74
+  },
+  {
+   "w": "pays",
+   "start": 8.74,
+   "end": 8.96
+  },
+  {
+   "w": "for",
+   "start": 8.96,
+   "end": 9.14
+  },
+  {
+   "w": "the",
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "w": "damage?",
+   "start": 9.28,
+   "end": 9.56
+  },
+  {
+   "w": "You",
+   "start": 9.76,
+   "end": 9.8
+  },
+  {
+   "w": "will",
+   "start": 9.8,
+   "end": 9.92
+  },
+  {
+   "w": "think",
+   "start": 9.92,
+   "end": 10.12
+  },
+  {
+   "w": "it's",
+   "start": 10.12,
+   "end": 10.36
+  },
+  {
+   "w": "buyer's",
+   "start": 10.36,
+   "end": 10.74
+  },
+  {
+   "w": "problem",
+   "start": 10.74,
+   "end": 11.0
+  },
+  {
+   "w": "now,",
+   "start": 11.0,
+   "end": 11.32
+  },
+  {
+   "w": "but",
+   "start": 11.58,
+   "end": 11.8
+  },
+  {
+   "w": "that's",
+   "start": 11.8,
+   "end": 12.1
+  },
+  {
+   "w": "not",
+   "start": 12.1,
+   "end": 12.2
+  },
+  {
+   "w": "the",
+   "start": 12.2,
+   "end": 12.38
+  },
+  {
+   "w": "case.",
+   "start": 12.38,
+   "end": 12.64
+  },
+  {
+   "w": "Until",
+   "start": 12.78,
+   "end": 12.98
+  },
+  {
+   "w": "closing,",
+   "start": 12.98,
+   "end": 13.48
+  },
+  {
+   "w": "the",
+   "start": 13.92,
+   "end": 14.02
+  },
+  {
+   "w": "house",
+   "start": 14.02,
+   "end": 14.26
+  },
+  {
+   "w": "is",
+   "start": 14.26,
+   "end": 14.42
+  },
+  {
+   "w": "still",
+   "start": 14.42,
+   "end": 14.74
+  },
+  {
+   "w": "yours.",
+   "start": 14.74,
+   "end": 15.0
+  },
+  {
+   "w": "And",
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "w": "the",
+   "start": 15.52,
+   "end": 15.64
+  },
+  {
+   "w": "heat",
+   "start": 15.64,
+   "end": 15.82
+  },
+  {
+   "w": "isn't",
+   "start": 15.82,
+   "end": 16.14
+  },
+  {
+   "w": "the",
+   "start": 16.14,
+   "end": 16.28
+  },
+  {
+   "w": "only",
+   "start": 16.28,
+   "end": 16.48
+  },
+  {
+   "w": "thing",
+   "start": 16.48,
+   "end": 16.68
+  },
+  {
+   "w": "that",
+   "start": 16.68,
+   "end": 16.86
+  },
+  {
+   "w": "sellers",
+   "start": 16.86,
+   "end": 17.12
+  },
+  {
+   "w": "shut",
+   "start": 17.12,
+   "end": 17.46
+  },
+  {
+   "w": "off",
+   "start": 17.46,
+   "end": 17.76
+  },
+  {
+   "w": "too",
+   "start": 17.76,
+   "end": 18.08
+  },
+  {
+   "w": "early.",
+   "start": 18.08,
+   "end": 18.46
+  },
+  {
+   "w": "Keep",
+   "start": 18.86,
+   "end": 19.04
+  },
+  {
+   "w": "the",
+   "start": 19.04,
+   "end": 19.22
+  },
+  {
+   "w": "heat",
+   "start": 19.22,
+   "end": 19.38
+  },
+  {
+   "w": "on,",
+   "start": 19.38,
+   "end": 19.66
+  },
+  {
+   "w": "keep",
+   "start": 20.06,
+   "end": 20.14
+  },
+  {
+   "w": "the",
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "w": "water",
+   "start": 20.34,
+   "end": 20.58
+  },
+  {
+   "w": "on,",
+   "start": 20.58,
+   "end": 20.94
+  },
+  {
+   "w": "and",
+   "start": 21.12,
+   "end": 21.18
+  },
+  {
+   "w": "the",
+   "start": 21.18,
+   "end": 21.28
+  },
+  {
+   "w": "power",
+   "start": 21.28,
+   "end": 21.52
+  },
+  {
+   "w": "on",
+   "start": 21.52,
+   "end": 21.82
+  },
+  {
+   "w": "until",
+   "start": 21.82,
+   "end": 22.36
+  },
+  {
+   "w": "closing.",
+   "start": 22.36,
+   "end": 22.84
+  },
+  {
+   "w": "And",
+   "start": 23.04,
+   "end": 23.14
+  },
+  {
+   "w": "have",
+   "start": 23.14,
+   "end": 23.34
+  },
+  {
+   "w": "someone",
+   "start": 23.34,
+   "end": 23.7
+  },
+  {
+   "w": "check",
+   "start": 23.7,
+   "end": 23.98
+  },
+  {
+   "w": "the",
+   "start": 23.98,
+   "end": 24.18
+  },
+  {
+   "w": "house",
+   "start": 24.18,
+   "end": 24.46
+  },
+  {
+   "w": "every",
+   "start": 24.46,
+   "end": 24.76
+  },
+  {
+   "w": "few",
+   "start": 24.76,
+   "end": 24.96
+  },
+  {
+   "w": "days.",
+   "start": 24.96,
+   "end": 25.16
+  },
+  {
+   "w": "If",
+   "start": 25.42,
+   "end": 25.56
+  },
+  {
+   "w": "you",
+   "start": 25.56,
+   "end": 25.68
+  },
+  {
+   "w": "want",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "w": "to",
+   "start": 25.8,
+   "end": 25.9
+  },
+  {
+   "w": "sell",
+   "start": 25.9,
+   "end": 26.16
+  },
+  {
+   "w": "your",
+   "start": 26.16,
+   "end": 26.36
+  },
+  {
+   "w": "house",
+   "start": 26.36,
+   "end": 26.64
+  },
+  {
+   "w": "this",
+   "start": 26.64,
+   "end": 26.88
+  },
+  {
+   "w": "winter,",
+   "start": 26.88,
+   "end": 27.18
+  },
+  {
+   "w": "save",
+   "start": 27.18,
+   "end": 27.84
+  },
+  {
+   "w": "this",
+   "start": 27.84,
+   "end": 28.1
+  },
+  {
+   "w": "and",
+   "start": 28.1,
+   "end": 28.34
+  },
+  {
+   "w": "comment",
+   "start": 28.34,
+   "end": 28.64
+  },
+  {
+   "w": "the",
+   "start": 28.64,
+   "end": 28.8
+  },
+  {
+   "w": "word",
+   "start": 28.8,
+   "end": 28.94
+  },
+  {
+   "w": "winter",
+   "start": 28.94,
+   "end": 29.24
+  },
+  {
+   "w": "for",
+   "start": 29.24,
+   "end": 29.5
+  },
+  {
+   "w": "my",
+   "start": 29.5,
+   "end": 29.66
+  },
+  {
+   "w": "sellers",
+   "start": 29.66,
+   "end": 29.96
+  },
+  {
+   "w": "checklist.",
+   "start": 29.96,
+   "end": 30.38
+  }
+ ]
+}

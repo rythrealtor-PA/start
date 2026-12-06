@@ -1,0 +1,103 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,90,140,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.06,0:00:06.34,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}turned{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} way
+Dialogue: 0,0:00:06.34,0:00:06.52,Caption,,0,0,0,,{\an5\pos(540,1330)}turned {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} way
+Dialogue: 0,0:00:06.52,0:00:06.68,Caption,,0,0,0,,{\an5\pos(540,1330)}turned the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} way
+Dialogue: 0,0:00:06.68,0:00:06.88,Caption,,0,0,0,,{\an5\pos(540,1330)}turned the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} {\c&H004BB0E8}way{\r}
+Dialogue: 0,0:00:06.88,0:00:07.14,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}down{\r} to save some
+Dialogue: 0,0:00:07.14,0:00:07.54,Caption,,0,0,0,,{\an5\pos(540,1330)}down {\c&H004BB0E8}to{\r} save some
+Dialogue: 0,0:00:07.54,0:00:07.78,Caption,,0,0,0,,{\an5\pos(540,1330)}down to {\c&H004BB0E8}save{\r} some
+Dialogue: 0,0:00:07.78,0:00:07.98,Caption,,0,0,0,,{\an5\pos(540,1330)}down to save {\c&H004BB0E8}some{\r}
+Dialogue: 0,0:00:07.98,0:00:08.40,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}money.{\r}
+Dialogue: 0,0:00:08.40,0:00:08.54,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}So{\r} who pays for
+Dialogue: 0,0:00:08.54,0:00:08.74,Caption,,0,0,0,,{\an5\pos(540,1330)}So {\c&H004BB0E8}who{\r} pays for
+Dialogue: 0,0:00:08.74,0:00:08.96,Caption,,0,0,0,,{\an5\pos(540,1330)}So who {\c&H004BB0E8}pays{\r} for
+Dialogue: 0,0:00:08.96,0:00:09.14,Caption,,0,0,0,,{\an5\pos(540,1330)}So who pays {\c&H004BB0E8}for{\r}
+Dialogue: 0,0:00:09.14,0:00:09.28,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}damage?{\r}
+Dialogue: 0,0:00:09.28,0:00:09.76,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}damage?{\r}
+Dialogue: 0,0:00:09.76,0:00:09.80,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}You{\r} will think it's
+Dialogue: 0,0:00:09.80,0:00:09.92,Caption,,0,0,0,,{\an5\pos(540,1330)}You {\c&H004BB0E8}will{\r} think it's
+Dialogue: 0,0:00:09.92,0:00:10.12,Caption,,0,0,0,,{\an5\pos(540,1330)}You will {\c&H004BB0E8}think{\r} it's
+Dialogue: 0,0:00:10.12,0:00:10.36,Caption,,0,0,0,,{\an5\pos(540,1330)}You will think {\c&H004BB0E8}it's{\r}
+Dialogue: 0,0:00:10.36,0:00:10.74,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}buyer's{\r} problem now,
+Dialogue: 0,0:00:10.74,0:00:11.00,Caption,,0,0,0,,{\an5\pos(540,1330)}buyer's {\c&H004BB0E8}problem{\r} now,
+Dialogue: 0,0:00:11.00,0:00:11.58,Caption,,0,0,0,,{\an5\pos(540,1330)}buyer's problem {\c&H004BB0E8}now,{\r}
+Dialogue: 0,0:00:11.58,0:00:11.80,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}but{\r} that's not the
+Dialogue: 0,0:00:11.80,0:00:12.10,Caption,,0,0,0,,{\an5\pos(540,1330)}but {\c&H004BB0E8}that's{\r} not the
+Dialogue: 0,0:00:12.10,0:00:12.20,Caption,,0,0,0,,{\an5\pos(540,1330)}but that's {\c&H004BB0E8}not{\r} the
+Dialogue: 0,0:00:12.20,0:00:12.38,Caption,,0,0,0,,{\an5\pos(540,1330)}but that's not {\c&H004BB0E8}the{\r}
+Dialogue: 0,0:00:12.38,0:00:12.78,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}case.{\r}
+Dialogue: 0,0:00:12.78,0:00:12.98,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}Until{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing,{\r}
+Dialogue: 0,0:00:12.98,0:00:13.63,Caption,,0,0,0,,{\an5\pos(540,1330)}Until {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing,{\r}
+Dialogue: 0,0:00:13.92,0:00:14.02,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} house is still
+Dialogue: 0,0:00:14.02,0:00:14.26,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\c&H004BB0E8}house{\r} is still
+Dialogue: 0,0:00:14.26,0:00:14.42,Caption,,0,0,0,,{\an5\pos(540,1330)}the house {\c&H004BB0E8}is{\r} still
+Dialogue: 0,0:00:14.42,0:00:14.74,Caption,,0,0,0,,{\an5\pos(540,1330)}the house is {\c&H004BB0E8}still{\r}
+Dialogue: 0,0:00:14.74,0:00:15.15,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}yours.{\r}
+Dialogue: 0,0:00:15.36,0:00:15.52,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}And{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} isn't
+Dialogue: 0,0:00:15.52,0:00:15.64,Caption,,0,0,0,,{\an5\pos(540,1330)}And {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} isn't
+Dialogue: 0,0:00:15.64,0:00:15.82,Caption,,0,0,0,,{\an5\pos(540,1330)}And the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} isn't
+Dialogue: 0,0:00:15.82,0:00:16.14,Caption,,0,0,0,,{\an5\pos(540,1330)}And the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} {\c&H004BB0E8}isn't{\r}
+Dialogue: 0,0:00:16.14,0:00:16.28,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} only thing that
+Dialogue: 0,0:00:16.28,0:00:16.48,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\c&H004BB0E8}only{\r} thing that
+Dialogue: 0,0:00:16.48,0:00:16.68,Caption,,0,0,0,,{\an5\pos(540,1330)}the only {\c&H004BB0E8}thing{\r} that
+Dialogue: 0,0:00:16.68,0:00:16.86,Caption,,0,0,0,,{\an5\pos(540,1330)}the only thing {\c&H004BB0E8}that{\r}
+Dialogue: 0,0:00:16.86,0:00:17.12,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}sellers{\r} shut off too
+Dialogue: 0,0:00:17.12,0:00:17.46,Caption,,0,0,0,,{\an5\pos(540,1330)}sellers {\c&H004BB0E8}shut{\r} off too
+Dialogue: 0,0:00:17.46,0:00:17.76,Caption,,0,0,0,,{\an5\pos(540,1330)}sellers shut {\c&H004BB0E8}off{\r} too
+Dialogue: 0,0:00:17.76,0:00:18.08,Caption,,0,0,0,,{\an5\pos(540,1330)}sellers shut off {\c&H004BB0E8}too{\r}
+Dialogue: 0,0:00:18.08,0:00:18.61,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}early.{\r}
+Dialogue: 0,0:00:18.86,0:00:19.04,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}Keep{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} on,
+Dialogue: 0,0:00:19.04,0:00:19.22,Caption,,0,0,0,,{\an5\pos(540,1330)}Keep {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} on,
+Dialogue: 0,0:00:19.22,0:00:19.38,Caption,,0,0,0,,{\an5\pos(540,1330)}Keep the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} on,
+Dialogue: 0,0:00:19.38,0:00:19.81,Caption,,0,0,0,,{\an5\pos(540,1330)}Keep the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}heat{\r} {\c&H004BB0E8}on,{\r}
+Dialogue: 0,0:00:20.06,0:00:20.14,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}keep{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}water{\r} on,
+Dialogue: 0,0:00:20.14,0:00:20.34,Caption,,0,0,0,,{\an5\pos(540,1330)}keep {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}water{\r} on,
+Dialogue: 0,0:00:20.34,0:00:20.58,Caption,,0,0,0,,{\an5\pos(540,1330)}keep the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}water{\r} on,
+Dialogue: 0,0:00:20.58,0:00:21.12,Caption,,0,0,0,,{\an5\pos(540,1330)}keep the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}water{\r} {\c&H004BB0E8}on,{\r}
+Dialogue: 0,0:00:21.12,0:00:21.18,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}and{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}power{\r} on
+Dialogue: 0,0:00:21.18,0:00:21.28,Caption,,0,0,0,,{\an5\pos(540,1330)}and {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}power{\r} on
+Dialogue: 0,0:00:21.28,0:00:21.52,Caption,,0,0,0,,{\an5\pos(540,1330)}and the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}power{\r} on
+Dialogue: 0,0:00:21.52,0:00:21.82,Caption,,0,0,0,,{\an5\pos(540,1330)}and the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}power{\r} {\c&H004BB0E8}on{\r}
+Dialogue: 0,0:00:21.82,0:00:22.36,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}until{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing.{\r}
+Dialogue: 0,0:00:22.36,0:00:23.04,Caption,,0,0,0,,{\an5\pos(540,1330)}until {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing.{\r}
+Dialogue: 0,0:00:23.04,0:00:23.14,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}And{\r} have someone check
+Dialogue: 0,0:00:23.14,0:00:23.34,Caption,,0,0,0,,{\an5\pos(540,1330)}And {\c&H004BB0E8}have{\r} someone check
+Dialogue: 0,0:00:23.34,0:00:23.70,Caption,,0,0,0,,{\an5\pos(540,1330)}And have {\c&H004BB0E8}someone{\r} check
+Dialogue: 0,0:00:23.70,0:00:23.98,Caption,,0,0,0,,{\an5\pos(540,1330)}And have someone {\c&H004BB0E8}check{\r}
+Dialogue: 0,0:00:23.98,0:00:24.18,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} house every few
+Dialogue: 0,0:00:24.18,0:00:24.46,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\c&H004BB0E8}house{\r} every few
+Dialogue: 0,0:00:24.46,0:00:24.76,Caption,,0,0,0,,{\an5\pos(540,1330)}the house {\c&H004BB0E8}every{\r} few
+Dialogue: 0,0:00:24.76,0:00:24.96,Caption,,0,0,0,,{\an5\pos(540,1330)}the house every {\c&H004BB0E8}few{\r}
+Dialogue: 0,0:00:24.96,0:00:25.42,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}days.{\r}
+Dialogue: 0,0:00:25.42,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}If{\r} you want to
+Dialogue: 0,0:00:25.56,0:00:25.68,Caption,,0,0,0,,{\an5\pos(540,1330)}If {\c&H004BB0E8}you{\r} want to
+Dialogue: 0,0:00:25.68,0:00:25.80,Caption,,0,0,0,,{\an5\pos(540,1330)}If you {\c&H004BB0E8}want{\r} to
+Dialogue: 0,0:00:25.80,0:00:25.90,Caption,,0,0,0,,{\an5\pos(540,1330)}If you want {\c&H004BB0E8}to{\r}
+Dialogue: 0,0:00:25.90,0:00:26.16,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}sell{\r} your house this
+Dialogue: 0,0:00:26.16,0:00:26.36,Caption,,0,0,0,,{\an5\pos(540,1330)}sell {\c&H004BB0E8}your{\r} house this
+Dialogue: 0,0:00:26.36,0:00:26.64,Caption,,0,0,0,,{\an5\pos(540,1330)}sell your {\c&H004BB0E8}house{\r} this
+Dialogue: 0,0:00:26.64,0:00:26.88,Caption,,0,0,0,,{\an5\pos(540,1330)}sell your house {\c&H004BB0E8}this{\r}
+Dialogue: 0,0:00:26.88,0:00:27.23,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}winter,{\r}
+Dialogue: 0,0:00:27.18,0:00:27.84,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}save{\r} this and comment
+Dialogue: 0,0:00:27.84,0:00:28.10,Caption,,0,0,0,,{\an5\pos(540,1330)}save {\c&H004BB0E8}this{\r} and comment
+Dialogue: 0,0:00:28.10,0:00:28.34,Caption,,0,0,0,,{\an5\pos(540,1330)}save this {\c&H004BB0E8}and{\r} comment
+Dialogue: 0,0:00:28.34,0:00:28.64,Caption,,0,0,0,,{\an5\pos(540,1330)}save this and {\c&H004BB0E8}comment{\r}
+Dialogue: 0,0:00:28.64,0:00:28.80,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} word {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}winter{\r} for
+Dialogue: 0,0:00:28.80,0:00:28.94,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\c&H004BB0E8}word{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}winter{\r} for
+Dialogue: 0,0:00:28.94,0:00:29.24,Caption,,0,0,0,,{\an5\pos(540,1330)}the word {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}winter{\r} for
+Dialogue: 0,0:00:29.24,0:00:29.50,Caption,,0,0,0,,{\an5\pos(540,1330)}the word {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}winter{\r} {\c&H004BB0E8}for{\r}
+Dialogue: 0,0:00:29.50,0:00:29.66,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}my{\r} sellers {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}checklist.{\r}
+Dialogue: 0,0:00:29.66,0:00:29.96,Caption,,0,0,0,,{\an5\pos(540,1330)}my {\c&H004BB0E8}sellers{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}checklist.{\r}
+Dialogue: 0,0:00:29.96,0:00:30.53,Caption,,0,0,0,,{\an5\pos(540,1330)}my sellers {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}checklist.{\r}

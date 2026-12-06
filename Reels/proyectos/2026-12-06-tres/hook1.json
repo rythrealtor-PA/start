@@ -1,0 +1,80 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "4-hook-text",
+   "start": 0.0,
+   "end": 2.9,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "imagine offering"
+    },
+    {
+     "t": "$10K OVER ASKING",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 2.95,
+   "end": 4.7,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "on a"
+    },
+    {
+     "t": "POCONOS HOUSE",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 4.75,
+   "end": 6.55,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "and still"
+    },
+    {
+     "t": "LOSING IT",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  }
+ ]
+}

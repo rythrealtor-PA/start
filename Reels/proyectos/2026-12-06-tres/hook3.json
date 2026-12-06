@@ -1,0 +1,82 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "4-hook-text",
+   "start": 0.0,
+   "end": 1.88,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "your house is"
+    },
+    {
+     "t": "ALMOST SOLD",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  },
+  {
+   "style": "4-hook-text",
+   "start": 1.93,
+   "end": 4.9,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "3 days before closing"
+    },
+    {
+     "t": "A FLOOD",
+     "font": "heavy",
+     "color": "#FFFFFF",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.8
+    }
+   ],
+   "front": true,
+   "y": 640
+  },
+  {
+   "style": "4-hook-text",
+   "start": 4.95,
+   "end": 6.08,
+   "overlap": 20,
+   "min_top": 240,
+   "lines": [
+    {
+     "font": "serif",
+     "color": "#FFFFFF",
+     "shadow": 0.85,
+     "fit": true,
+     "max_size": 78,
+     "t": "you already"
+    },
+    {
+     "t": "MOVED OUT",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.28
+    }
+   ]
+  }
+ ]
+}
