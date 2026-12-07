@@ -29,3 +29,24 @@
 20. In a PA planned community, how many days does the buyer have to cancel after receiving the resale certificate? → 5 days
 21. How many continuing education hours does a PA licensee need each renewal period? → 14 hours every 2 years
 22. When do Pennsylvania real estate licenses expire? → May 31 of even-numbered years
+
+## MÁS DIFÍCILES (agregadas)
+### HARD
+23. Within how many business days of a loan application must the borrower receive the Loan Estimate? → 3 business days
+24. How many business days before closing must the borrower receive the Closing Disclosure? → At least 3 business days
+25. What does "TRID" stand for? → TILA-RESPA Integrated Disclosure
+26. How many protected classes are in the federal Fair Housing Act? → 7: race, color, religion, national origin, sex, familial status, disability
+27. In what year was the federal Fair Housing Act passed? → 1968
+28. What is the formula for a cap rate? → Net operating income ÷ property value
+29. What are "riparian rights"? → The water rights of owners whose land touches a river or stream (littoral = lake or sea)
+30. In PA, who must hold a buyer's deposit money? → The broker, in an escrow account
+### EXPERT
+31. Name a protected class in the PA Human Relations Act that is NOT in the federal Fair Housing Act. → Ancestry, age (40+), or use of a guide or support animal
+32. In a PA firm, what arrangement lets the broker assign different agents to the buyer and seller in the same deal? → Designated agency
+33. What is a "transaction licensee" in PA? → A licensee who helps with a deal without being the agent of either party
+34. What is the difference between an easement appurtenant and an easement in gross? → Appurtenant benefits a neighboring piece of land and runs with it; in gross benefits a person or company (like a utility)
+35. What form of ownership is only for married couples and protects the home from one spouse's creditors? → Tenancy by the entirety
+36. In a 1031 exchange, how many days do you have to identify and to close on the replacement property? → 45 days to identify, 180 days to close
+37. What is the capital gains exclusion when selling a primary home, and what is the rule to get it? → $250,000 single / $500,000 married; owned and lived in it 2 of the last 5 years
+38. What is the general FIRPTA withholding rate when a foreign person sells U.S. property? → 15% of the sale price
+39. Under the Homeowners Protection Act, at what loan-to-value does PMI end automatically? → 78% of the original value (on schedule)
