@@ -50,3 +50,41 @@
 37. What is the capital gains exclusion when selling a primary home, and what is the rule to get it? → $250,000 single / $500,000 married; owned and lived in it 2 of the last 5 years
 38. What is the general FIRPTA withholding rate when a foreign person sells U.S. property? → 15% of the sale price
 39. Under the Homeowners Protection Act, at what loan-to-value does PMI end automatically? → 78% of the original value (on schedule)
+
+## SECCIÓN: PREGUNTAS DE EXAMEN (cortas)
+### Tierra y medidas
+40. Square feet in an acre? → 43,560
+41. Acres in a section? → 640
+42. Square miles in a township (survey)? → 36
+43. A metes and bounds description must return to the…? → Point of beginning
+### Propiedad y derechos
+44. Highest form of ownership? → Fee simple absolute
+45. Life estate measured by someone else's life? → Pur autre vie
+46. Acronym for the fixture test? → MARIA
+47. The 4 government powers (PETE)? → Police power, Eminent domain, Taxation, Escheat
+48. Property goes to the state when someone dies with no will and no heirs? → Escheat
+49. Lien that usually has top priority? → Property tax lien
+### Escrituras y contratos
+50. Deed with the most protection for the buyer? → General warranty deed
+51. Deed with no warranties at all? → Quitclaim deed
+52. A contract with a minor is…? → Voidable
+53. Law that says real estate contracts must be in writing? → Statute of Frauds
+54. Recording a deed gives what kind of notice? → Constructive notice
+### Agencia y ética
+55. Fiduciary duties acronym? → OLD CAR
+56. Who is the principal in a listing agreement? → The seller
+57. Listing where the broker gets paid no matter who sells? → Exclusive right to sell
+58. Pushing buyers toward or away from areas because of a protected class? → Steering
+59. Pressuring owners to sell by saying a protected class is moving in? → Blockbusting
+60. Lenders refusing loans in certain areas? → Redlining
+### Financiamiento y matemáticas
+61. One "point" equals…? → 1% of the loan amount
+62. What does PITI stand for? → Principal, interest, taxes, insurance
+63. Loan $240,000 on a $300,000 home. LTV? → 80%
+64. A large final loan payment is called a…? → Balloon payment
+### Avalúo y arrendamientos
+65. Best appraisal approach for a single-family home? → Sales comparison approach
+66. Best approach for a new or special-purpose building? → Cost approach
+67. Loss in value from something outside the property? → External (economic) obsolescence
+68. Lease where the tenant also pays taxes, insurance and upkeep? → Net lease
+69. Lease with a set end date? → Estate for years
