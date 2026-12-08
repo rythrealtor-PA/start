@@ -4,11 +4,10 @@
     "address": "9781 Auburn Dr",
     "city": "Tobyhanna, PA",
     "price": "$215,000",
-    "was": "$229,900",
     "beds": 3,
     "baths": 1.5,
     "sqft": 1525,
-    "status": "For sale"
+    "status": "Sold"
   },
   {
     "photo": "assets/img/listings/hutson-hill-lot-14-murcp0un.jpg",

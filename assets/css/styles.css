@@ -842,10 +842,30 @@ a { color: var(--brass-lt); }
 /* Sized by height, not width: the two marks have very different aspect ratios,
    so matching their optical weight means matching how tall they read. */
 .footer__mark { width: auto; }
-/* The Real lockup stacks a wordmark above the boxed logo, so it needs real
-   height before that top line is readable at all. */
 .footer__mark--team { height: 4.25rem; }
-.footer__mark--broker { height: 4rem; }
+
+/* The brokerage, set as type until Ashwood's logo file arrives: the firm's
+   name in the display face over a small spaced line, about as tall as the
+   team mark beside it. Swap in an <img class="footer__mark"> when ready. */
+.footer__wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  color: var(--ivory);
+}
+.footer__wordmark-name {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.03em;
+}
+.footer__wordmark-sub {
+  margin-top: 0.45rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--brass-lt);
+}
 
 .footer__divider {
   width: 1px;

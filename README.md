@@ -18,7 +18,7 @@ Everything personal lives in **`assets/js/config.js`**.
 |---|---|
 | Phone | done — 929.345.6838 |
 | Email | done — `ryth.realtor@gmail.com` |
-| Brokerage | done — Real of Pennsylvania |
+| Brokerage | done — Ashwood Real Estate Firm (since December 2026; before that, Real of Pennsylvania) |
 | PA license | done — RS380174 |
 | Instagram / TikTok / Facebook | done |
 | Headshot | done — `assets/img/ryth-vara.jpg` |
@@ -64,7 +64,7 @@ Pennsylvania requires advertising to identify the broker, so the brokerage name
 and licence number are **not** optional decoration here — they render in two
 places, both built from `config.js` so they cannot drift apart:
 
-- the bio in the Discover section ("Bilingual REALTOR® with Real of Pennsylvania")
+- the bio in the Discover section ("Bilingual REALTOR® with Ashwood Real Estate Firm")
 - the footer line, beside the brokerage and team logos
 
 If your broker has specific requirements about wording, logo size, or the
@@ -75,11 +75,15 @@ add it beside the other marks in the footer.
 
 ### Logos
 
-`assets/img/real-of-pennsylvania.png` is a **reversed** (white-on-transparent)
-version, generated from the black-on-white original so it reads on the dark
-page. The artwork is unchanged — only its colour is flipped, which is what a
-reversed logo is. If Real's brand portal provides an official reversed asset,
-prefer that file and drop it in at the same path.
+The footer shows the team mark (`assets/img/hs-group.png`) beside the
+brokerage. Until Ashwood's logo file arrives, the brokerage is set as text
+(`footer__wordmark`). To use the logo: save a light-on-transparent version as
+`assets/img/ashwood.png` (the page is dark), and in the footer of index.html,
+es/index.html, privacy.html, terms.html, 404.html and tools/build-guides.mjs
+replace the `<span class="footer__wordmark" …>` with
+`<img class="footer__mark footer__mark--broker" src="assets/img/ashwood.png" alt="Ashwood Real Estate Firm">`
+(keep `data-broker-mark` on the homepages), set its height in styles.css, then
+run `node tools/prerender.mjs`.
 
 ### Contact form
 

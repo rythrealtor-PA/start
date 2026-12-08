@@ -24,6 +24,8 @@ export const CONFIG = {
 
     // The brokerage office line, shown beside the brokerage name in the
     // footer (Pennsylvania advertising rules expect the broker's number).
+    // Ashwood opened at the same office (1636 US 209, Suite 106), which has
+    // used this line for years.
     officePhone: '570.801.7441',
     officePhoneHref: '+15708017441',
   },
@@ -31,7 +33,8 @@ export const CONFIG = {
   // Pennsylvania requires advertising to identify the broker, so `brokerage`
   // and `license` are rendered in both the bio and the footer rather than
   // being optional decoration.
-  brokerage: 'Real of Pennsylvania',
+  // Ryth moved from Real of Pennsylvania to Ashwood in December 2026.
+  brokerage: 'Ashwood Real Estate Firm',
   license: 'RS380174',
 
   // The team Ryth works under; its mark sits beside the brokerage's in the footer.

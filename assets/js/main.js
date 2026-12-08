@@ -37,8 +37,9 @@ function renderBrandMarks() {
   const team = document.querySelector('[data-team-mark]');
   const broker = document.querySelector('[data-broker-mark]');
   if (CONFIG.team) team.alt = CONFIG.team; else team.closest('.footer__brand').remove();
-  if (CONFIG.brokerage) broker.alt = CONFIG.brokerage;
-  else broker.closest('.footer__brand').remove();
+  // The brokerage mark is a logo image or, until one arrives, the name as text.
+  if (!CONFIG.brokerage) broker.closest('.footer__brand').remove();
+  else if (broker.tagName === 'IMG') broker.alt = CONFIG.brokerage;
 }
 
 function renderContactLinks() {

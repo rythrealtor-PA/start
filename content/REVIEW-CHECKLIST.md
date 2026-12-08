@@ -29,8 +29,17 @@ Updated October 12, 2026. Items are ordered from most to least important.
 - [ ] Zillow profile (zillow.com/profile/ryth%20realtor) does not match the
       site: it shows the brokerage as "Coldwell Banker Hearhside- Heather
       Schierloh Group", the office as "1656 Route 209, Brodheasville, PA
-      18058". The site, Google and the MLS say Real of Pennsylvania, 1636 US
-      209, Suite 106, Brodheadsville, PA 18322. Update Zillow so all match.
+      18058". The site now says Ashwood Real Estate Firm, 1636 US 209,
+      Suite 106, Brodheadsville, PA 18322. Update Zillow so all match.
+- [ ] Brokerage change (December 2026): the site now says Ashwood Real
+      Estate Firm everywhere. Update Google Business Profile, Zillow,
+      Realtor.com, Facebook, Instagram and LinkedIn to match.
+- [ ] Confirm Ashwood's office phone is still 570.801.7441 and its address
+      is still 1636 US 209, Suite 106 (Ashwood says "same location").
+- [ ] Ashwood logo: send a PNG or SVG. Until then the footer shows the name
+      as text (see README, "Logos").
+- [x] 9781 Auburn Dr: marked Sold (December 2026). It shows the last list
+      price, $215,000; send the final sale price if it should show that.
 - [x] Zillow rating: removed from the homepage, as Ryth asked, so the page
       does not send visitors to Zillow. The Zillow profile stays in the
       site's hidden profile list (config.js, profiles).
@@ -93,7 +102,7 @@ Built in English and Spanish:
 - [ ] Testimonials stay in the words the client wrote. If Flor B. (or anyone
       else) first wrote theirs in Spanish, send the original text so the
       Spanish page can show it.
-- [ ] Footer in Spanish: "Licencia RS380174 · Bróker: Real of Pennsylvania ·
+- [ ] Footer in Spanish: "Licencia RS380174 · Bróker: Ashwood Real Estate Firm ·
       Oficina 570.801.7441". Confirm with your broker that Spanish-language
       ads are fine with this wording.
 

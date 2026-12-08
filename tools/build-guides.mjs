@@ -543,8 +543,7 @@ function footer(t) {
       </span>
       <span class="footer__divider" aria-hidden="true"></span>
       <span class="footer__brand">
-        <img class="footer__mark footer__mark--broker" src="${prefix}assets/img/real-of-pennsylvania.png"
-             alt="Real of Pennsylvania" width="900" height="460" loading="lazy">
+        <span class="footer__wordmark"><span class="footer__wordmark-name">Ashwood</span><span class="footer__wordmark-sub">Real Estate Firm</span></span>
       </span>
     </div>
 
