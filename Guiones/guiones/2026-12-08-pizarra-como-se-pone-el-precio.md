@@ -1,61 +1,66 @@
-# Video IA estilo pizarra: How your Poconos home's price is really set
+# Video IA estilo pizarra: How your Poconos home's price is really set (v2)
 | Plataforma | Duración | Objetivo | Audiencia | Formato | Voz |
 |---|---|---|---|---|---|
-| Reels/TikTok/Shorts 9:16 | ~50 s | Leads vendedores + autoridad local | Dueños que piensan vender | Pizarra blanca animada (loop de dopamina) | Voz IA en inglés |
+| Reels/TikTok/Shorts 9:16 | ~75 s | Leads vendedores + autoridad local | Dueños que piensan vender | Pizarra blanca animada | Voz IA en inglés |
 
 ## Texto para grabar (voz IA)
-[HOOK]
-That online estimate of your home? It's a guess. Here's how a real price is set.
+[ESCENA 1]
+How can you know how much your property is really worth?
 
-[STAKES]
-Price it too high, and your house just sits. Too low, and you leave money on the table.
+[ESCENA 2]
+Because if you don't know it, you can lose a lot of money. Price it too high, and your house just sits. Too low, and you leave thousands on the table.
 
-[BIG QUESTION]
+[ESCENA 3]
 So how do you find the right number?
 
-[HEAD FAKE]
+[ESCENA 4]
 You'd think we just check what the house next door sold for. Nope. That's only the start.
 
-[PAYOFF 1]
+[ESCENA 5]
 First, we find 3 homes like yours that sold recently, close by. Same size, same bedrooms, similar condition. These are called comps.
 
-[RE-HOOK]
+[ESCENA 6]
 Then comes the part no website can do.
 
-[PAYOFF 2]
-We adjust. Your house has lake access? Worth more. An extra acre? Worth more. The septic needs replacing? Worth less.
+[ESCENA 7]
+Real estate professionals adjust. Your house has lake access? Worth more. An extra acre? Worth more. The septic system needs replacing? Worth less.
 
-[PAYOFF 3]
+[ESCENA 8]
 And we check what's for sale right now. That's your competition. Now you have a price that brings buyers in.
 
-[CTA]
-Thinking of selling? Save this, and comment WORTH. I'll tell you what your home could really sell for.
+[ESCENA 9]
+Sometimes you can't find the exact details of the comps. That's why real estate professionals use the MLS, to get the most accurate information and make better estimates.
+
+[ESCENA 10]
+Thinking of selling? Comment WORTH, and I'll tell you what your home could sell for. We post real estate videos every day, so follow us for more videos like this.
 
 ## Estilo de todas las imágenes (pegar al final de cada prompt)
 Whiteboard animation style: black and dark green marker drawings on a clean white board, simple hand-drawn sketches, a few gold accents, no shading, plenty of white space, vertical 9:16, no extra text.
 
-## Escena por escena (qué se dibuja, texto en pantalla y prompt de imagen)
-1. 0–6 s · Un celular con una app que muestra "$???" y un signo de interrogación; una mano tacha el número. Texto: `Online estimate = a GUESS 🤔`
-   Prompt: A smartphone showing a home value app with "$???" on the screen, a big question mark next to it, a hand with a marker crossing out the number.
-2. 6–14 s · Una balanza: a la izquierda una casa con etiqueta "TOO HIGH" y telarañas (se queda sin vender); a la derecha una casa con "TOO LOW" y billetes volando. Texto: `Too high = sits · Too low = lost money`
+## Escena por escena (dibujo · texto en pantalla · prompt)
+1. Una casa con un signo de pregunta y un signo de dólar encima. Texto: `How much is YOUR home worth? 🤔`
+   Prompt: A simple house with a big question mark and a dollar sign floating above it.
+2. Balanza: "TOO HIGH" con telarañas / "TOO LOW" con billetes volando. Texto: `Don't know it? You lose money 💸`
    Prompt: A balance scale; on the left a house with a "TOO HIGH" price tag and cobwebs, on the right a house with a "TOO LOW" tag and dollar bills flying away.
-3. 14–17 s · Un gran signo de pregunta sobre una casa. Texto: `So what's the RIGHT price?`
+3. Signo de pregunta gigante sobre una casa. Texto: `So what's the RIGHT price?`
    Prompt: A simple house with a giant question mark above it.
-4. 17–24 s · Dos casas lado a lado ("YOUR HOUSE" y "NEXT DOOR"); una flecha entre ellas con una ✗. Texto: `Next door's price? Only the start`
+4. "YOUR HOUSE" y "NEXT DOOR" con flecha tachada. Texto: `Next door's price? Only the start`
    Prompt: Two houses side by side labeled "YOUR HOUSE" and "NEXT DOOR", an arrow between them crossed out with a big X.
-5. 24–32 s · Tu casa al centro y 3 casas parecidas alrededor con la etiqueta "SOLD" y un mapa sencillo con puntos cercanos. Texto: `3 COMPS: similar homes sold nearby`
+5. Tu casa al centro y 3 casas "SOLD" alrededor en un mapa. Texto: `3 COMPS: similar homes sold nearby`
    Prompt: One house in the center and three similar houses around it, each with a small "SOLD" sign, connected by dotted lines on a simple map.
-6. 32–36 s · La mano dibuja rápido una lupa sobre las casas. Texto: `The part no website can do 👀`
+6. Una mano dibuja una lupa sobre la casa. Texto: `The part no website can do 👀`
    Prompt: A hand drawing a big magnifying glass over a house.
-7. 36–44 s · Al lado de la casa aparecen 3 ajustes: un lago con "+", un terreno con "1 ACRE +", una fosa séptica con "−". Texto: `Lake access ➕ · Extra acre ➕ · Old septic ➖`
+7. Lago "+", "1 ACRE" "+", fosa séptica "−", uno por uno. Texto: `Lake access ➕ · Extra acre ➕ · Old septic ➖`
    Prompt: A house with three labels around it: a small lake with a plus sign, a land plot labeled "1 ACRE" with a plus sign, and an underground septic tank with a minus sign.
-8. 44–52 s · Varios letreros de "FOR SALE" alrededor (la competencia) y luego tu casa con una etiqueta de precio dorada y personas caminando hacia ella. Texto: `The RIGHT price brings buyers in 🏡`
+8. Casas "FOR SALE" alrededor y tu casa con etiqueta dorada y gente llegando. Texto: `The RIGHT price brings buyers in 🏡`
    Prompt: Several houses with "FOR SALE" signs around one house that has a gold price tag, with small stick figures walking toward it.
-9. 52–59 s · Burbuja de comentario con "WORTH" y el logo de Ashwood. Texto: `Comment WORTH 👇`
-   Prompt: A speech bubble with the word "WORTH" and a small house icon, with space at the bottom for a logo.
+9. Una computadora con una pantalla "MLS" llena de datos y casas, y un check verde. Texto: `Pros use the MLS 💻 = accurate data`
+   Prompt: A laptop with a screen labeled "MLS" showing small house icons, charts and data rows, with a big green check mark next to it.
+10. Burbuja "WORTH", botón "FOLLOW" y logo de Ashwood. Texto: `Comment WORTH 👇 · Follow for daily videos`
+   Prompt: A speech bubble with the word "WORTH", a "FOLLOW" button with a hand pointing at it, and space at the bottom for a logo.
 
 ## Cómo hacerlo con IA
-- Imágenes: Nano Banana (prompt de la escena + bloque de estilo). Usa la misma imagen anterior como referencia para mantener el estilo.
-- Animación: Kling imagen→video con "A hand with a black marker draws this sketch on a whiteboard, line by line, smooth, realistic, 4 seconds." O usa el efecto de dibujo a mano de Canva/CapCut.
-- Voz: voz IA en inglés, tono cálido, velocidad normal; sonido de marcador al dibujar.
-- Números: es un ejemplo general, sin precios inventados. Si pones un precio final, usa uno real del MLS.
+- Imágenes: Nano Banana (prompt + estilo), usando la imagen anterior como referencia.
+- Animación: Kling "A hand with a black marker draws this sketch on a whiteboard, line by line, smooth, realistic, 4 seconds." o efecto de dibujo de Canva/CapCut.
+- Voz IA en inglés, cálida; sonido de marcador al dibujar.
+- "We post real estate videos every day": decirlo solo si de verdad publican a diario.
