@@ -588,12 +588,12 @@ function buildPage() {
   for (const [a, b] of [[[808, 5406], [790, 5392]], [[804, 5448], [784, 5450]], [[810, 5480], [792, 5498]]]) PEN([a, b], { layer: 'coral', w: 3.4, ta: 0.1, tb: 0.1 }, 67.18 + rnd(0, 0.06), 0.03);
   TXT('Follow for daily videos', 230, 5600, 56, { f: 'CB', k: 0.86 }, 67.26, 0.70);
   // the Ashwood logo, pasted on the page as a round sticker over an offset paper block
-  const LCX = 540, LCY = 5850, LRAD = 190;
+  const LCX = 600, LCY = 5890, LRAD = 228;
   BLOB(ell(LCX, LCY, LRAD + 6, LRAD + 6, 0, 0, TAU, 60), C.shadow, { dx: 10, dy: 9, a: 0.8, sp: 12 }, 67.20, 0.10);
   addEl({ t0: 67.32, d: 0.30, kind: 'color', wx: [LCX, LCY], apply(prog) {
     const f = TG.fx, r = LRAD * S, cx = PX(LCX), cy = PY(LCY);
     f.save(); f.globalAlpha = clamp(prog); f.beginPath(); f.arc(cx, cy, r, 0, TAU); f.clip();
-    f.drawImage(LOGO, 0, 440, 1116, 1116, cx - r, cy - r, r * 2, r * 2); f.restore(); } });
+    f.drawImage(LOGO, 0, 492, 1116, 1116, cx - r, cy - r, r * 2, r * 2); f.restore(); } });   // the emblem's own circle (centre 558, 1050), phone number included
   circleStroke(LCX, LCY, LRAD + 2, { w: 2.6, a0: -1.2 }, 67.66, 0.20);
   CUE.done = 68.2;
 
@@ -653,7 +653,9 @@ function buildPage() {
     { t: 63.55, x: 540, y: 2760, z: 0.355, r: 0.0, k: 'g' },     // the whole page: the method
     { t: 65.05, x: 540, y: 2770, z: 0.357, r: 0.0, k: 'd' },
     { t: 66.00, x: 560, y: 5966, z: 1.10, r: 0.0, k: 'g' },      // FOLLOW and the logo, clear of the subtitle chip
-    { t: FULL, x: 561, y: 5970, z: 1.11, r: 0.0, k: 'd' }];
+    { t: 69.05, x: 561, y: 5970, z: 1.11, r: 0.0, k: 'd' },
+    { t: 69.90, x: 605, y: 5790, z: 1.40, r: 0.0, k: 'g' },      // the subtitles are gone: centre the call to action and the logo (the MLS note stays out of frame)
+    { t: FULL, x: 605, y: 5792, z: 1.41, r: 0.0, k: 'd' }];
   CAM.forEach((b, i) => { if (i && (b.k === 'g' || b.k === 'p') && b.t > CAM[i - 1].t) SFX.push({ t: CAM[i - 1].t, type: b.k === 'p' ? 'punch' : 'gesture', d: b.t - CAM[i - 1].t, pan: 0 }); });
   SFX.push({ t: CUE.reg, type: 'reg', d: 0.4, pan: -0.1 });
   EL.sort((a, b) => a.t0 - b.t0);   // marks in drawing order (the cache keeps finished marks)
