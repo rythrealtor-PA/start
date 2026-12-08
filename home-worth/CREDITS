@@ -1,0 +1,16 @@
+How Much Is Your Home Worth? — credits for third-party material
+
+Script: the creator's own, read word for word (the adjustments line recorded as three lines).
+Voice: Kokoro-82M text-to-speech (hexgrad, Apache License 2.0) via kokoro-onnx (MIT), voice "am_fenrir". AI-generated.
+Logo: the Ashwood Real Estate Firm emblem, provided by the creator (used as provided).
+
+Font (SIL Open Font License 1.1, licence in fonts/OFL-caveat.txt):
+  Caveat — Impallari Type / Google Fonts (Bold, SemiBold and Medium instances)
+
+Music: original score written for this film (mix.py), played with sampled instruments:
+  Samples (CC0): FreePats (nylon guitar, kalimba, egg shaker), Karoryfer Samples / sfzinstruments (jazz double bass
+  "Sneakybass"), Versilian Community Sample Library (Versilian Studios) (vibraphone).
+Pencil foley and room tone: synthesised in code from the page's marks (no samples).
+
+Drawings, lettering and camera: made in code for this film in the Tablet Sketch Explainer style.
+Speech check: faster-whisper (MIT).

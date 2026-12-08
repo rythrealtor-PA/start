@@ -1,0 +1,7 @@
+out/
+work/
+stills/
+voices/
+*.mp4
+*.wav
+__pycache__/

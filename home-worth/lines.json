@@ -1,0 +1,117 @@
+[
+ {
+  "id": "v01",
+  "text": "How can you know how much your property is really worth?",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v02",
+  "text": "Because if you don't know it, you can lose a lot of money.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v03",
+  "text": "Price it too high, and your house just sits.",
+  "voice": "am_fenrir",
+  "speed": 0.98
+ },
+ {
+  "id": "v04",
+  "text": "Too low, and you leave thousands on the table.",
+  "voice": "am_fenrir",
+  "speed": 0.98
+ },
+ {
+  "id": "v05",
+  "text": "So how do you find the right number?",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v06",
+  "text": "You'd think we just check what the house next door sold for.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v07",
+  "text": "Nope. That's only the start.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v08",
+  "text": "First, we find three homes like yours that sold recently, close by.",
+  "voice": "am_fenrir",
+  "speed": 1.0,
+  "asr": "First, we find 3 homes like yours that sold recently, close by."
+ },
+ {
+  "id": "v09",
+  "text": "Same size, same bedrooms, similar condition. These are called comps.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "Then comes the part no website can do.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v11",
+  "text": "Real estate professionals adjust.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v12a",
+  "text": "Your house has lake access? Worth more.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v12b",
+  "text": "An extra acre? Worth more.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v12c",
+  "text": "The septic system needs replacing? Worth less.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v13",
+  "text": "And we check what's for sale right now. That's your competition.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v14",
+  "text": "Now you have a price that brings buyers in.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v15",
+  "text": "Sometimes you can't find the exact details of the comps.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v16",
+  "text": "That's why real estate professionals use the MLS, to get the most accurate information and make better estimates.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ },
+ {
+  "id": "v17",
+  "text": "We post real estate videos every day, so follow us for more videos like this.",
+  "voice": "am_fenrir",
+  "speed": 1.0
+ }
+]
