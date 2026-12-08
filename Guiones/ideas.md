@@ -81,3 +81,8 @@ Meta: presencia en YouTube y autoridad como experto en bienes raíces de los Poc
 - "The cheapest house on the street sold first." (estrategia de precio)
 - "The buyer's loan was approved… then they changed jobs." (no cambiar nada antes del cierre)
 - "The inspection passed. The chimney didn't." (inspecciones extra en los Poconos: chimenea, estufa de leña)
+
+## Videos IA estilo pizarra blanca (2026-12-08)
+- Where your money really goes when you buy a home in the Poconos (enganche, cierre, transfer tax, inspecciones de pozo/fosa/radón, HOA) → comment COSTS
+- How your Poconos home's price is really set (comps y ajustes: lakefront vs access, terreno, fosa séptica) → comment WORTH
+- Lakefront vs lake access vs lake view, explained in 60 seconds → comment LAKE
