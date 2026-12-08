@@ -2,7 +2,7 @@
 
 **Style:** Tablet Sketch Explainer (`ipad-sketch`). One cream pencil page on a tablet: pencil lines go down first, then flat colour blocks laid a little off the line. The canvas pans, pinches and turns between ideas, and a stylus rides each mark as it is made.
 
-**Format:** vertical 1080×1920 at 24 fps (on ones), about 69.5 s.
+**Format:** vertical 1080×1920 at 24 fps (on ones), 72 s.
 
 **Voice:** the creator's script, word for word, read by an AI male voice (Kokoro `am_fenrir`, speed 1.0).
 - The adjustments line is recorded as three lines so each question gets its own beat.
@@ -148,7 +148,7 @@ There is no piano and no strings.
 | 48.4–49.1 | Near-silence. |
 | 49.1–52.6 | Thin: guitar only, a minor colour (Bm) for the missing details. |
 | 52.6–59.8 | On "MLS" the full chord returns (Gmaj9 → D), with a bright vibraphone on the green ✓. |
-| 59.8–69.5 | Groove, then the last D chord lands on the FOLLOW button and rings out over the logo. |
+| 59.8–72 | Groove under the FOLLOW button and the logo (a kalimba note on each); the last D chord lands at 69.6 s and rings out to the end. |
 
 ## 8. Sound design
 

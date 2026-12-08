@@ -74,7 +74,7 @@ CHART = ['G', 'C/G', 'G', 'Em7', 'Cmaj7', 'D', 'G', 'D/F#', 'Em7', 'Cmaj7', 'D',
 QUIET = [(30.35, 31.00), (50.60, 51.50)]          # near-silences: before the browser, before the comp card
 THIN = (51.50, 55.30)                              # the missing details: guitar only
 quiet = lambda t: any(a <= t < b for a, b in QUIET)
-END = 66.0                                        # the FOLLOW button: the last chord lands here and rings
+END = 69.6                                        # the groove plays under the FOLLOW button and the logo; the last chord rings out to the end
 ev = []
 PAT = [0, 2, 3, 4, 1, 3, 2, 4]                    # fingerpicking: thumb, then up and down the voicing on the eighths
 for b, name in enumerate(CHART):
@@ -97,21 +97,21 @@ for i in range(int(FULL / (BEAT / 2))):                            # the shaker,
     t = i * BEAT / 2 + BEAT / 4
     if t < 13.4 or quiet(t) or t > END - 0.1 or THIN[0] <= t < THIN[1]: continue
     ev.append(dict(t=t, inst='world_perc', pitch='egg_shaker_soft', dur=0.2, vel=0.16 + 0.08 * (i % 2), pan=0.3))
-# landings: "MLS" (58.06) and the FOLLOW button (66.0); the last chord rings to the end
+# landings: "MLS" (58.06) and the end (69.6); the last chord rings to the end
 for T, ch in [(58.06, 'Gmaj9'), (END, 'G')]:
     vo, root, fifth = VO_[ch]; vo = [n + TR for n in vo]; root += TR; fifth += TR
     for j, p in enumerate(vo + [vo[2] + 12]):
-        ev.append(dict(t=T + j * 0.03, inst='guitar_nylon', pitch=p, dur=2.4, vel=0.46, pan=-0.25 + j * 0.08))
-    ev.append(dict(t=T, inst='jazz_bass', pitch=root, dur=2.4, vel=0.66, pan=0))
-    ev.append(dict(t=T, inst='vibraphone', pitch=(71 if ch == 'Gmaj9' else 74) + TR, dur=2.0, vel=0.34, pan=0.25))
-    ev.append(dict(t=T + 0.02, inst='vibraphone', pitch=(78 if ch == 'Gmaj9' else 79) + TR, dur=2.0, vel=0.28, pan=0.3))
+        ev.append(dict(t=T + j * 0.03, inst='guitar_nylon', pitch=p, dur=2.4 if T < END else 4.6, vel=0.46, pan=-0.25 + j * 0.08))
+    ev.append(dict(t=T, inst='jazz_bass', pitch=root, dur=2.4 if T < END else 4.4, vel=0.66, pan=0))
+    ev.append(dict(t=T, inst='vibraphone', pitch=(71 if ch == 'Gmaj9' else 74) + TR, dur=2.0 if T < END else 4.2, vel=0.34, pan=0.25))
+    ev.append(dict(t=T + 0.02, inst='vibraphone', pitch=(78 if ch == 'Gmaj9' else 79) + TR, dur=2.0 if T < END else 4.2, vel=0.28, pan=0.3))
 # one kalimba note per new idea (D major); a falling figure for the bills, rising for "worth more", falling for "worth less"
 for t, p, v in [(1.70, 74, 0.38), (2.16, 78, 0.36), (2.78, 69, 0.34), (5.06, 71, 0.32), (6.30, 74, 0.32), (7.50, 76, 0.34), (10.05, 69, 0.34),
                 (11.06, 81, 0.30), (11.29, 78, 0.30), (11.52, 74, 0.30), (13.48, 74, 0.36), (15.80, 69, 0.32), (16.62, 71, 0.32), (17.72, 74, 0.34),
                 (21.66, 69, 0.32), (22.04, 74, 0.32), (22.38, 76, 0.32), (22.72, 78, 0.32), (26.80, 74, 0.30), (27.76, 76, 0.30), (28.70, 78, 0.30),
                 (28.98, 81, 0.34), (31.06, 69, 0.36), (34.40, 74, 0.34), (37.34, 78, 0.32), (37.50, 81, 0.30), (39.96, 78, 0.32), (40.12, 81, 0.30),
                 (43.16, 74, 0.32), (43.32, 69, 0.30), (44.60, 71, 0.32), (48.64, 76, 0.34), (49.44, 78, 0.30), (51.62, 71, 0.30), (55.40, 74, 0.32),
-                (61.12, 78, 0.30), (67.32, 81, 0.32)]:
+                (61.12, 78, 0.30), (65.98, 81, 0.32), (67.32, 86, 0.30)]:
     ev.append(dict(t=t, inst='kalimba', pitch=p, dur=1.6, vel=v, pan=0.22))
 ev.append(dict(t=59.50, inst='vibraphone', pitch=86, dur=1.8, vel=0.32, pan=0.3))   # the green check
 S.seed(13)
