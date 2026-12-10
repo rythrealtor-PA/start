@@ -131,7 +131,9 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - Herramienta: `python3 herramientas/bere.py --input video_1080x1920.mp4 --spec bere.json --output salida.mp4`
 
 - **Entrada de izquierda a derecha** (2026-12-10): en algunos bloques (`"enter": "lr"`) cada palabra entra con barrido de izquierda a derecha + leve deslizamiento, en vez del pop. Alternar tramos pop / izquierda-derecha.
-- **Arriba de la cabeza** cuando hay pared libre: bloques de máx. 2 líneas, `"y": 365`, mismo tamaño 135 (ej. `proyectos/2026-12-10-bere/`).
+- **Arriba de la cabeza** cuando hay pared libre: bloques de máx. 2 líneas, mismo tamaño 135 como máximo (ej. `proyectos/2026-12-10-bere/`).
+- **ZONA SEGURA OBLIGATORIA (2026-12-10):** poner `"safe": [160, 270, 920, 520]` (x0, y0, x1, y1) en el spec de bere.py: el bloque se achica y se mueve solo para que las letras queden SIEMPRE dentro (contando el pop 1.25x y el deslizamiento izquierda→derecha). x ≤ 920 deja libre la columna de botones de TikTok/Reels; y ≥ 270 queda bajo la barra de arriba. Ajustar y1 al alto de la cabeza (o usar zona abajo, p. ej. [160, 1180, 920, 1480]).
+- **Verificar antes de entregar:** `python3 proyectos/2026-12-10-bere/verificar.py spec.json` revisa todos los cuadros → debe decir "cuadros fuera: 0".
 
 ### 9b · "Title degradado" (extra del Bere edit, guardado el 2026-12-10)
 - **Título ARRIBA de los subtítulos**, en una zona que NO tape la cara (la usuaria dice más o menos dónde: `"y"`).

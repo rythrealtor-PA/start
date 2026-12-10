@@ -64,7 +64,42 @@ def word_img(text, size, color, tracking):
     return out, w, asc
 
 
-def layout_block(b):
+def ink_box(placed, thr=40, grow=0.0, left=0):
+    """caja real de las letras (sin la sombra suave). grow = cuánto crece cada palabra en el pop (0.125 = 1.25x
+    desde su centro); left = px que se desliza desde la izquierda en la entrada "lr"."""
+    x0 = y0 = 1e9; x1 = y1 = -1e9
+    for p in placed:
+        im = p["im"]; bb = im.split()[3].point(lambda v: 255 if v > thr else 0).getbbox()
+        if not bb: continue
+        cx, cy = im.size[0] / 2, im.size[1] / 2
+        bx0 = cx + (bb[0] - cx) * (1 + 2 * grow); bx1 = cx + (bb[2] - cx) * (1 + 2 * grow)
+        by0 = cy + (bb[1] - cy) * (1 + 2 * grow); by1 = cy + (bb[3] - cy) * (1 + 2 * grow)
+        x0 = min(x0, p["x"] + min(bx0, bb[0] - left)); y0 = min(y0, p["y"] + by0)
+        x1 = max(x1, p["x"] + bx1); y1 = max(y1, p["y"] + by1)
+    return x0, y0, x1, y1
+
+
+def layout_block(b, safe=None):
+    """safe = (x0, y0, x1, y1): zona segura de Reels/TikTok. El bloque se achica y se mueve hasta que las letras
+    quedan adentro EN TODO MOMENTO (contando el pop de 1.25x y el deslizamiento de la entrada izquierda→derecha)."""
+    if not safe: return _layout(b)
+    lr = b.get("enter") == "lr"; grow = 0.0 if lr else 0.125; left = 45 if lr else 0
+    for _ in range(60):
+        placed = _layout(b)
+        x0, y0, x1, y1 = ink_box(placed, grow=grow, left=left)
+        if x1 - x0 <= safe[2] - safe[0] - 4 and y1 - y0 <= safe[3] - safe[1] - 4: break
+        b["size"] = b.get("size", 150) * 0.97
+        if "size_w" in b: b["size_w"] *= 0.97
+    dx = (safe[0] + safe[2]) / 2 - (x0 + x1) / 2
+    dx = max(dx, safe[0] + 2 - x0); dx = min(dx, safe[2] - 2 - x1)
+    dy = 0.0
+    if y0 < safe[1] + 2: dy = safe[1] + 2 - y0
+    if y1 + dy > safe[3] - 2: dy = safe[3] - 2 - y1
+    for p in placed: p["x"] += dx; p["y"] += dy
+    return placed
+
+
+def _layout(b):
     size_y = b.get("size", 150); size_w = b.get("size_w", size_y * 0.72)
     for _ in range(30):
         lines = []
@@ -260,7 +295,7 @@ def main():
     if a.input == "-": return
     blocks = spec.get("blocks", [])
     for b in blocks:
-        b["placed"] = layout_block(b)
+        b["placed"] = layout_block(b, spec.get("safe"))
         st = min(p["at"] for p in b["placed"]); b["start"] = min(b["start"], st)
     header = spec.get("header")
     if header: header["img"] = header_img(header)

@@ -39,3 +39,4 @@
 - 2026-12-02: Cierre chistoso (blooper): 0.7 s de "TV malograda" (estática + bandas + pitido 1 kHz) y luego el clip en blanco y negro con su voz. Los bloopers suelen venir con audio mucho más bajo: normalizar ese clip por separado antes de unirlo.
 
 - 2026-12-10 · Nuevo "title degradado" en Bere edit (9b): título grande con degradado amarillo→blanco, rebote al entrar, y sus palabras se quitan de los subtítulos. Clash Display no se puede bajar en la nube (Fontshare bloqueado): usar Inter Display ExtraBold hasta que manden el .otf.
+- 2026-12-10 · La usuaria pidió que los subtítulos queden SIEMPRE dentro de la zona segura de Reels/TikTok (botones no deben tapar texto) y "no cometer errores": usar `"safe"` en bere.py y correr verificar.py (0 cuadros fuera) antes de entregar.

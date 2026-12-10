@@ -1,4 +1,5 @@
-"""Bere edit arriba (espacio libre sobre la cabeza), misma fuente/tamaño que el seminario (Poppins Black, 135).
+"""Zona segura Reels/TikTok: x 160–920 (columna de botones libre), y 270–520 (bajo la barra de arriba, sobre la cabeza).
+Bere edit arriba (espacio libre sobre la cabeza), misma fuente/tamaño que el seminario (Poppins Black, 135).
 Algunos tramos entran de izquierda a derecha ("enter": "lr")."""
 import json, unicodedata, os
 P = os.path.dirname(os.path.abspath(__file__))
@@ -34,5 +35,5 @@ for k, ls in enumerate(blocks):
     b = {"start": st, "end": round(en, 2), "y": 365, "size": 135, "lines": ls}
     if k in LR: b["enter"] = "lr"
     out.append(b)
-json.dump({"blocks": out}, open(f"{P}/bere.json", "w"), indent=1, ensure_ascii=False)
+json.dump({"safe": [160, 270, 920, 520], "blocks": out}, open(f"{P}/bere.json", "w"), indent=1, ensure_ascii=False)
 for k, b in enumerate(out): print(f"{b['start']:5.2f}-{b['end']:5.2f}", "LR" if k in LR else "  ", " / ".join(" ".join(t for t, c, a in l) for l in b["lines"]))
