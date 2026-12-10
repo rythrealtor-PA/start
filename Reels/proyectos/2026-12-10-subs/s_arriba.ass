@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,90,140,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.08,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Te{\r} entregaron el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.08,0:00:00.36,Caption,,0,0,0,,{\an5\pos(540,290)}Te {\c&H004ACBEE}entregaron{\r} el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.36,0:00:00.48,Caption,,0,0,0,,{\an5\pos(540,290)}Te entregaron {\c&H004ACBEE}el{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.48,0:00:00.78,Caption,,0,0,0,,{\an5\pos(540,290)}Te entregaron el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.78,0:00:00.96,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}pero{\r} si tu contrato
+Dialogue: 0,0:00:00.96,0:00:01.10,Caption,,0,0,0,,{\an5\pos(540,290)}pero {\c&H004ACBEE}si{\r} tu contrato
+Dialogue: 0,0:00:01.10,0:00:01.22,Caption,,0,0,0,,{\an5\pos(540,290)}pero si {\c&H004ACBEE}tu{\r} contrato
+Dialogue: 0,0:00:01.22,0:00:01.62,Caption,,0,0,0,,{\an5\pos(540,290)}pero si tu {\c&H004ACBEE}contrato{\r}
+Dialogue: 0,0:00:01.62,0:00:01.80,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}tiene{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:01.80,0:00:02.34,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.34,0:00:02.42,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} {\c&H004ACBEE}de{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.42,0:00:02.88,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.88,0:00:03.08,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}no{\r} eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.08,0:00:03.30,Caption,,0,0,0,,{\an5\pos(540,290)}no {\c&H004ACBEE}eres{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.30,0:00:03.70,Caption,,0,0,0,,{\an5\pos(540,290)}no eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.70,0:00:03.96,Caption,,0,0,0,,{\an5\pos(540,290)}no eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} {\c&H004ACBEE}hasta{\r}
+Dialogue: 0,0:00:03.96,0:00:04.12,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}que{\r} termines de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.12,0:00:04.46,Caption,,0,0,0,,{\an5\pos(540,290)}que {\c&H004ACBEE}termines{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.46,0:00:04.54,Caption,,0,0,0,,{\an5\pos(540,290)}que termines {\c&H004ACBEE}de{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.54,0:00:04.87,Caption,,0,0,0,,{\an5\pos(540,290)}que termines de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
