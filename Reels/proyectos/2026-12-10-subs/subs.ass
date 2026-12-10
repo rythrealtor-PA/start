@@ -1,0 +1,122 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,90,140,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.08,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Te{\r} entregaron el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.08,0:00:00.36,Caption,,0,0,0,,{\an5\pos(540,290)}Te {\c&H004ACBEE}entregaron{\r} el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.36,0:00:00.48,Caption,,0,0,0,,{\an5\pos(540,290)}Te entregaron {\c&H004ACBEE}el{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.48,0:00:00.78,Caption,,0,0,0,,{\an5\pos(540,290)}Te entregaron el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA,{\r}
+Dialogue: 0,0:00:00.78,0:00:00.96,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,290,540,290,0,240)}{\c&H004ACBEE}pero{\r} si tu contrato
+Dialogue: 0,0:00:00.96,0:00:01.10,Caption,,0,0,0,,{\an5\clip(140,0,785,1920)\t(0,60,\clip(140,0,1000,1920))\move(532,290,540,290,0,60)}pero {\c&H004ACBEE}si{\r} tu contrato
+Dialogue: 0,0:00:01.10,0:00:01.22,Caption,,0,0,0,,{\an5\pos(540,290)}pero si {\c&H004ACBEE}tu{\r} contrato
+Dialogue: 0,0:00:01.22,0:00:01.62,Caption,,0,0,0,,{\an5\pos(540,290)}pero si tu {\c&H004ACBEE}contrato{\r}
+Dialogue: 0,0:00:01.62,0:00:01.80,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}tiene{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:01.80,0:00:02.34,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.34,0:00:02.42,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} {\c&H004ACBEE}de{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.42,0:00:02.88,Caption,,0,0,0,,{\an5\pos(540,290)}tiene {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad,{\r}
+Dialogue: 0,0:00:02.88,0:00:03.08,Caption,,0,0,0,,{\an5\pos(540,290)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}no{\r} eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.08,0:00:03.30,Caption,,0,0,0,,{\an5\pos(540,290)}no {\c&H004ACBEE}eres{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.30,0:00:03.70,Caption,,0,0,0,,{\an5\pos(540,290)}no eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} hasta
+Dialogue: 0,0:00:03.70,0:00:03.96,Caption,,0,0,0,,{\an5\pos(540,290)}no eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}dueño{\r} {\c&H004ACBEE}hasta{\r}
+Dialogue: 0,0:00:03.96,0:00:04.12,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,290,540,290,0,240)}{\c&H004ACBEE}que{\r} termines de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.12,0:00:04.46,Caption,,0,0,0,,{\an5\clip(140,0,713,1920)\t(0,80,\clip(140,0,1000,1920))\move(530,290,540,290,0,80)}que {\c&H004ACBEE}termines{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.46,0:00:04.54,Caption,,0,0,0,,{\an5\pos(540,290)}que termines {\c&H004ACBEE}de{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.54,0:00:04.87,Caption,,0,0,0,,{\an5\pos(540,290)}que termines de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar.{\r}
+Dialogue: 0,0:00:04.88,0:00:05.00,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Te{\r} dieron las {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}llaves{\r}
+Dialogue: 0,0:00:05.00,0:00:05.20,Caption,,0,0,0,,{\an5\pos(540,1330)}Te {\c&H004ACBEE}dieron{\r} las {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}llaves{\r}
+Dialogue: 0,0:00:05.20,0:00:05.30,Caption,,0,0,0,,{\an5\pos(540,1330)}Te dieron {\c&H004ACBEE}las{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}llaves{\r}
+Dialogue: 0,0:00:05.30,0:00:05.66,Caption,,0,0,0,,{\an5\pos(540,1330)}Te dieron las {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}llaves{\r}
+Dialogue: 0,0:00:05.66,0:00:05.86,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}y{\r} sigues pagando las
+Dialogue: 0,0:00:05.86,0:00:06.16,Caption,,0,0,0,,{\an5\pos(540,1330)}y {\c&H004ACBEE}sigues{\r} pagando las
+Dialogue: 0,0:00:06.16,0:00:06.62,Caption,,0,0,0,,{\an5\pos(540,1330)}y sigues {\c&H004ACBEE}pagando{\r} las
+Dialogue: 0,0:00:06.62,0:00:06.74,Caption,,0,0,0,,{\an5\pos(540,1330)}y sigues pagando {\c&H004ACBEE}las{\r}
+Dialogue: 0,0:00:06.74,0:00:07.18,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}cuotas{\r} a la inmobiliaria.
+Dialogue: 0,0:00:07.18,0:00:07.26,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}cuotas{\r} {\c&H004ACBEE}a{\r} la inmobiliaria.
+Dialogue: 0,0:00:07.26,0:00:07.34,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}cuotas{\r} a {\c&H004ACBEE}la{\r} inmobiliaria.
+Dialogue: 0,0:00:07.34,0:00:07.96,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}cuotas{\r} a la {\c&H004ACBEE}inmobiliaria.{\r}
+Dialogue: 0,0:00:07.96,0:00:08.40,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Revisa{\r} si tu contrato
+Dialogue: 0,0:00:08.40,0:00:08.56,Caption,,0,0,0,,{\an5\pos(540,1330)}Revisa {\c&H004ACBEE}si{\r} tu contrato
+Dialogue: 0,0:00:08.56,0:00:08.68,Caption,,0,0,0,,{\an5\pos(540,1330)}Revisa si {\c&H004ACBEE}tu{\r} contrato
+Dialogue: 0,0:00:08.68,0:00:09.20,Caption,,0,0,0,,{\an5\pos(540,1330)}Revisa si tu {\c&H004ACBEE}contrato{\r}
+Dialogue: 0,0:00:09.20,0:00:09.46,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}dice{\r} que la inmobiliaria
+Dialogue: 0,0:00:09.46,0:00:09.74,Caption,,0,0,0,,{\an5\pos(540,1330)}dice {\c&H004ACBEE}que{\r} la inmobiliaria
+Dialogue: 0,0:00:09.74,0:00:09.86,Caption,,0,0,0,,{\an5\pos(540,1330)}dice que {\c&H004ACBEE}la{\r} inmobiliaria
+Dialogue: 0,0:00:09.86,0:00:10.42,Caption,,0,0,0,,{\an5\pos(540,1330)}dice que la {\c&H004ACBEE}inmobiliaria{\r}
+Dialogue: 0,0:00:10.42,0:00:10.74,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}se{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad{\r}
+Dialogue: 0,0:00:10.74,0:00:11.22,Caption,,0,0,0,,{\an5\pos(540,1330)}se {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad{\r}
+Dialogue: 0,0:00:11.22,0:00:11.30,Caption,,0,0,0,,{\an5\pos(540,1330)}se {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} {\c&H004ACBEE}la{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad{\r}
+Dialogue: 0,0:00:11.30,0:00:11.74,Caption,,0,0,0,,{\an5\pos(540,1330)}se {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}reserva{\r} la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propiedad{\r}
+Dialogue: 0,0:00:11.74,0:00:12.00,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}hasta{\r} que pagues todo
+Dialogue: 0,0:00:12.00,0:00:12.14,Caption,,0,0,0,,{\an5\pos(540,1330)}hasta {\c&H004ACBEE}que{\r} pagues todo
+Dialogue: 0,0:00:12.14,0:00:12.42,Caption,,0,0,0,,{\an5\pos(540,1330)}hasta que {\c&H004ACBEE}pagues{\r} todo
+Dialogue: 0,0:00:12.42,0:00:12.66,Caption,,0,0,0,,{\an5\pos(540,1330)}hasta que pagues {\c&H004ACBEE}todo{\r}
+Dialogue: 0,0:00:12.66,0:00:12.82,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}el{\r} precio o una
+Dialogue: 0,0:00:12.82,0:00:13.14,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\c&H004ACBEE}precio{\r} o una
+Dialogue: 0,0:00:13.14,0:00:13.32,Caption,,0,0,0,,{\an5\pos(540,1330)}el precio {\c&H004ACBEE}o{\r} una
+Dialogue: 0,0:00:13.32,0:00:13.50,Caption,,0,0,0,,{\an5\pos(540,1330)}el precio o {\c&H004ACBEE}una{\r}
+Dialogue: 0,0:00:13.50,0:00:13.86,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}parte.{\r}
+Dialogue: 0,0:00:13.86,0:00:14.02,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Y{\r} el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Código{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Civil{\r}
+Dialogue: 0,0:00:14.02,0:00:14.10,Caption,,0,0,0,,{\an5\pos(540,1330)}Y {\c&H004ACBEE}el{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Código{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Civil{\r}
+Dialogue: 0,0:00:14.10,0:00:14.46,Caption,,0,0,0,,{\an5\pos(540,1330)}Y el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Código{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Civil{\r}
+Dialogue: 0,0:00:14.46,0:00:14.76,Caption,,0,0,0,,{\an5\pos(540,1330)}Y el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Código{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}Civil{\r}
+Dialogue: 0,0:00:14.76,0:00:15.16,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}lo{\r} permite.
+Dialogue: 0,0:00:15.16,0:00:15.72,Caption,,0,0,0,,{\an5\pos(540,1330)}lo {\c&H004ACBEE}permite.{\r}
+Dialogue: 0,0:00:15.72,0:00:15.90,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}Si{\r} tu contrato tiene
+Dialogue: 0,0:00:15.90,0:00:16.04,Caption,,0,0,0,,{\an5\clip(140,0,785,1920)\t(0,60,\clip(140,0,1000,1920))\move(532,1330,540,1330,0,60)}Si {\c&H004ACBEE}tu{\r} contrato tiene
+Dialogue: 0,0:00:16.04,0:00:16.58,Caption,,0,0,0,,{\an5\pos(540,1330)}Si tu {\c&H004ACBEE}contrato{\r} tiene
+Dialogue: 0,0:00:16.58,0:00:16.92,Caption,,0,0,0,,{\an5\pos(540,1330)}Si tu contrato {\c&H004ACBEE}tiene{\r}
+Dialogue: 0,0:00:16.92,0:00:17.28,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}ese{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pacto,{\r}
+Dialogue: 0,0:00:17.28,0:00:17.78,Caption,,0,0,0,,{\an5\pos(540,1330)}ese {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pacto,{\r}
+Dialogue: 0,0:00:17.78,0:00:17.96,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}el{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA{\r} sigue siendo
+Dialogue: 0,0:00:17.96,0:00:18.34,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA{\r} sigue siendo
+Dialogue: 0,0:00:18.34,0:00:18.66,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA{\r} {\c&H004ACBEE}sigue{\r} siendo
+Dialogue: 0,0:00:18.66,0:00:19.08,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}DEPA{\r} sigue {\c&H004ACBEE}siendo{\r}
+Dialogue: 0,0:00:19.08,0:00:19.22,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}de{\r} la inmobiliaria hasta
+Dialogue: 0,0:00:19.22,0:00:19.30,Caption,,0,0,0,,{\an5\clip(140,0,642,1920)\t(0,100,\clip(140,0,1000,1920))\move(527,1330,540,1330,0,100)}de {\c&H004ACBEE}la{\r} inmobiliaria hasta
+Dialogue: 0,0:00:19.30,0:00:19.80,Caption,,0,0,0,,{\an5\clip(140,0,928,1920)\t(0,20,\clip(140,0,1000,1920))\move(537,1330,540,1330,0,20)}de la {\c&H004ACBEE}inmobiliaria{\r} hasta
+Dialogue: 0,0:00:19.80,0:00:20.16,Caption,,0,0,0,,{\an5\pos(540,1330)}de la inmobiliaria {\c&H004ACBEE}hasta{\r}
+Dialogue: 0,0:00:20.16,0:00:20.32,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}que{\r} lo canceles.
+Dialogue: 0,0:00:20.32,0:00:20.44,Caption,,0,0,0,,{\an5\pos(540,1330)}que {\c&H004ACBEE}lo{\r} canceles.
+Dialogue: 0,0:00:20.44,0:00:20.96,Caption,,0,0,0,,{\an5\pos(540,1330)}que lo {\c&H004ACBEE}canceles.{\r}
+Dialogue: 0,0:00:20.96,0:00:21.12,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Pero{\r} si se pierde
+Dialogue: 0,0:00:21.12,0:00:21.26,Caption,,0,0,0,,{\an5\pos(540,1330)}Pero {\c&H004ACBEE}si{\r} se pierde
+Dialogue: 0,0:00:21.26,0:00:21.42,Caption,,0,0,0,,{\an5\pos(540,1330)}Pero si {\c&H004ACBEE}se{\r} pierde
+Dialogue: 0,0:00:21.42,0:00:21.98,Caption,,0,0,0,,{\an5\pos(540,1330)}Pero si se {\c&H004ACBEE}pierde{\r}
+Dialogue: 0,0:00:21.98,0:00:22.26,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}o{\r} se daña,
+Dialogue: 0,0:00:22.26,0:00:22.42,Caption,,0,0,0,,{\an5\pos(540,1330)}o {\c&H004ACBEE}se{\r} daña,
+Dialogue: 0,0:00:22.42,0:00:22.90,Caption,,0,0,0,,{\an5\pos(540,1330)}o se {\c&H004ACBEE}daña,{\r}
+Dialogue: 0,0:00:22.90,0:00:23.12,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}el{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}riesgo{\r} ya es
+Dialogue: 0,0:00:23.12,0:00:23.72,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}riesgo{\r} ya es
+Dialogue: 0,0:00:23.72,0:00:23.98,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}riesgo{\r} {\c&H004ACBEE}ya{\r} es
+Dialogue: 0,0:00:23.98,0:00:24.16,Caption,,0,0,0,,{\an5\pos(540,1330)}el {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}riesgo{\r} ya {\c&H004ACBEE}es{\r}
+Dialogue: 0,0:00:24.16,0:00:24.54,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}tuyo{\r} desde que te
+Dialogue: 0,0:00:24.54,0:00:24.88,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}tuyo{\r} {\c&H004ACBEE}desde{\r} que te
+Dialogue: 0,0:00:24.88,0:00:25.06,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}tuyo{\r} desde {\c&H004ACBEE}que{\r} te
+Dialogue: 0,0:00:25.06,0:00:25.16,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}tuyo{\r} desde que {\c&H004ACBEE}te{\r}
+Dialogue: 0,0:00:25.16,0:00:25.28,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}lo{\r} entrega.
+Dialogue: 0,0:00:25.28,0:00:25.70,Caption,,0,0,0,,{\an5\clip(140,0,570,1920)\t(0,120,\clip(140,0,1000,1920))\move(525,1330,540,1330,0,120)}lo {\c&H004ACBEE}entrega.{\r}
+Dialogue: 0,0:00:25.70,0:00:25.86,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}Cuando{\r} terminas de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar,{\r}
+Dialogue: 0,0:00:25.86,0:00:26.32,Caption,,0,0,0,,{\an5\pos(540,1330)}Cuando {\c&H004ACBEE}terminas{\r} de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar,{\r}
+Dialogue: 0,0:00:26.32,0:00:26.40,Caption,,0,0,0,,{\an5\pos(540,1330)}Cuando terminas {\c&H004ACBEE}de{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar,{\r}
+Dialogue: 0,0:00:26.40,0:00:26.84,Caption,,0,0,0,,{\an5\pos(540,1330)}Cuando terminas de {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}pagar,{\r}
+Dialogue: 0,0:00:26.84,0:00:27.58,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}recién{\r} eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propietario.{\r}
+Dialogue: 0,0:00:27.58,0:00:27.78,Caption,,0,0,0,,{\an5\pos(540,1330)}recién {\c&H004ACBEE}eres{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propietario.{\r}
+Dialogue: 0,0:00:27.78,0:00:28.38,Caption,,0,0,0,,{\an5\pos(540,1330)}recién eres {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}propietario.{\r}
+Dialogue: 0,0:00:28.38,0:00:28.68,Caption,,0,0,0,,{\an5\clip(140,0,141,1920)\t(0,240,\clip(140,0,1000,1920))\move(510,1330,540,1330,0,240)}{\c&H004ACBEE}Ese{\r} día pide por
+Dialogue: 0,0:00:28.68,0:00:28.88,Caption,,0,0,0,,{\an5\pos(540,1330)}Ese {\c&H004ACBEE}día{\r} pide por
+Dialogue: 0,0:00:28.88,0:00:29.38,Caption,,0,0,0,,{\an5\pos(540,1330)}Ese día {\c&H004ACBEE}pide{\r} por
+Dialogue: 0,0:00:29.38,0:00:29.48,Caption,,0,0,0,,{\an5\pos(540,1330)}Ese día pide {\c&H004ACBEE}por{\r}
+Dialogue: 0,0:00:29.48,0:00:29.86,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004ACBEE}escrito{\r} la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}constancia{\r} de
+Dialogue: 0,0:00:29.86,0:00:30.22,Caption,,0,0,0,,{\an5\pos(540,1330)}escrito {\c&H004ACBEE}la{\r} {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}constancia{\r} de
+Dialogue: 0,0:00:30.22,0:00:31.10,Caption,,0,0,0,,{\an5\pos(540,1330)}escrito la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}constancia{\r} de
+Dialogue: 0,0:00:31.10,0:00:31.30,Caption,,0,0,0,,{\an5\pos(540,1330)}escrito la {\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}constancia{\r} {\c&H004ACBEE}de{\r}
+Dialogue: 0,0:00:31.30,0:00:32.21,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004ACBEE\fscx118\fscy118}cancelación.{\r}
