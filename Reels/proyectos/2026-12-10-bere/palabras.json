@@ -1,0 +1,569 @@
+{
+ "source": "tomas/2026-12-10b/base.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 35.805011,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "firmas",
+   "start": 0.22,
+   "end": 0.68
+  },
+  {
+   "w": "que",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "w": "conoces",
+   "start": 0.8,
+   "end": 1.22
+  },
+  {
+   "w": "la",
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "w": "situación",
+   "start": 1.36,
+   "end": 1.76
+  },
+  {
+   "w": "registral",
+   "start": 1.76,
+   "end": 2.62
+  },
+  {
+   "w": "del",
+   "start": 2.62,
+   "end": 2.76
+  },
+  {
+   "w": "terreno,",
+   "start": 2.76,
+   "end": 3.18
+  },
+  {
+   "w": "puedes",
+   "start": 3.26,
+   "end": 3.68
+  },
+  {
+   "w": "perder",
+   "start": 3.68,
+   "end": 4.02
+  },
+  {
+   "w": "dos",
+   "start": 4.02,
+   "end": 4.52
+  },
+  {
+   "w": "protecciones",
+   "start": 4.52,
+   "end": 5.06
+  },
+  {
+   "w": "frente",
+   "start": 5.06,
+   "end": 5.52
+  },
+  {
+   "w": "al",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "w": "código",
+   "start": 5.76,
+   "end": 5.94
+  },
+  {
+   "w": "civil.",
+   "start": 5.94,
+   "end": 6.26
+  },
+  {
+   "w": "En",
+   "start": 6.44,
+   "end": 6.56
+  },
+  {
+   "w": "un",
+   "start": 6.56,
+   "end": 6.68
+  },
+  {
+   "w": "centro",
+   "start": 6.68,
+   "end": 6.92
+  },
+  {
+   "w": "comercial,",
+   "start": 6.92,
+   "end": 7.28
+  },
+  {
+   "w": "el",
+   "start": 7.52,
+   "end": 7.68
+  },
+  {
+   "w": "contrato",
+   "start": 7.68,
+   "end": 8.2
+  },
+  {
+   "w": "que",
+   "start": 8.2,
+   "end": 8.3
+  },
+  {
+   "w": "le",
+   "start": 8.3,
+   "end": 8.4
+  },
+  {
+   "w": "dieron",
+   "start": 8.4,
+   "end": 8.68
+  },
+  {
+   "w": "a",
+   "start": 8.68,
+   "end": 8.78
+  },
+  {
+   "w": "una",
+   "start": 8.78,
+   "end": 8.98
+  },
+  {
+   "w": "compradora",
+   "start": 8.98,
+   "end": 9.54
+  },
+  {
+   "w": "decía",
+   "start": 9.54,
+   "end": 9.84
+  },
+  {
+   "w": "que",
+   "start": 9.84,
+   "end": 10.26
+  },
+  {
+   "w": "ella",
+   "start": 10.26,
+   "end": 10.44
+  },
+  {
+   "w": "conocía",
+   "start": 10.44,
+   "end": 10.94
+  },
+  {
+   "w": "la",
+   "start": 10.94,
+   "end": 11.06
+  },
+  {
+   "w": "situación",
+   "start": 11.06,
+   "end": 11.32
+  },
+  {
+   "w": "registral.",
+   "start": 11.32,
+   "end": 12.12
+  },
+  {
+   "w": "Parece",
+   "start": 12.16,
+   "end": 12.34
+  },
+  {
+   "w": "una",
+   "start": 12.34,
+   "end": 12.88
+  },
+  {
+   "w": "frase",
+   "start": 12.88,
+   "end": 13.3
+  },
+  {
+   "w": "de",
+   "start": 13.3,
+   "end": 13.5
+  },
+  {
+   "w": "trámite,",
+   "start": 13.5,
+   "end": 14.0
+  },
+  {
+   "w": "pero",
+   "start": 14.02,
+   "end": 14.16
+  },
+  {
+   "w": "el",
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "w": "terreno",
+   "start": 14.32,
+   "end": 14.72
+  },
+  {
+   "w": "no",
+   "start": 14.72,
+   "end": 14.98
+  },
+  {
+   "w": "estaba",
+   "start": 14.98,
+   "end": 15.26
+  },
+  {
+   "w": "a",
+   "start": 15.26,
+   "end": 15.54
+  },
+  {
+   "w": "nombre",
+   "start": 15.54,
+   "end": 15.82
+  },
+  {
+   "w": "de",
+   "start": 15.82,
+   "end": 16.0
+  },
+  {
+   "w": "quien",
+   "start": 16.0,
+   "end": 16.22
+  },
+  {
+   "w": "le",
+   "start": 16.22,
+   "end": 16.38
+  },
+  {
+   "w": "vendía.",
+   "start": 16.38,
+   "end": 16.86
+  },
+  {
+   "w": "El",
+   "start": 16.94,
+   "end": 17.14
+  },
+  {
+   "w": "código",
+   "start": 17.14,
+   "end": 17.36
+  },
+  {
+   "w": "civil",
+   "start": 17.36,
+   "end": 17.7
+  },
+  {
+   "w": "dice",
+   "start": 17.7,
+   "end": 18.28
+  },
+  {
+   "w": "que",
+   "start": 18.28,
+   "end": 18.58
+  },
+  {
+   "w": "la",
+   "start": 18.58,
+   "end": 18.74
+  },
+  {
+   "w": "venta",
+   "start": 18.74,
+   "end": 19.22
+  },
+  {
+   "w": "de",
+   "start": 19.22,
+   "end": 19.3
+  },
+  {
+   "w": "un",
+   "start": 19.3,
+   "end": 19.44
+  },
+  {
+   "w": "bien",
+   "start": 19.44,
+   "end": 19.62
+  },
+  {
+   "w": "ajeno",
+   "start": 19.62,
+   "end": 19.98
+  },
+  {
+   "w": "es",
+   "start": 19.98,
+   "end": 20.34
+  },
+  {
+   "w": "rescindible,",
+   "start": 20.34,
+   "end": 21.18
+  },
+  {
+   "w": "salvo",
+   "start": 21.3,
+   "end": 21.88
+  },
+  {
+   "w": "que",
+   "start": 21.88,
+   "end": 22.0
+  },
+  {
+   "w": "el",
+   "start": 22.0,
+   "end": 22.04
+  },
+  {
+   "w": "comprador",
+   "start": 22.04,
+   "end": 22.52
+  },
+  {
+   "w": "hubiese",
+   "start": 22.52,
+   "end": 22.88
+  },
+  {
+   "w": "sabido",
+   "start": 22.88,
+   "end": 23.44
+  },
+  {
+   "w": "que",
+   "start": 23.44,
+   "end": 23.6
+  },
+  {
+   "w": "no",
+   "start": 23.6,
+   "end": 23.76
+  },
+  {
+   "w": "era",
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "w": "del",
+   "start": 23.96,
+   "end": 24.1
+  },
+  {
+   "w": "vendedor,",
+   "start": 24.1,
+   "end": 24.6
+  },
+  {
+   "w": "y",
+   "start": 24.62,
+   "end": 24.8
+  },
+  {
+   "w": "que",
+   "start": 24.8,
+   "end": 24.88
+  },
+  {
+   "w": "pierdes",
+   "start": 24.88,
+   "end": 25.28
+  },
+  {
+   "w": "el",
+   "start": 25.28,
+   "end": 25.44
+  },
+  {
+   "w": "saneamiento",
+   "start": 25.44,
+   "end": 25.82
+  },
+  {
+   "w": "si",
+   "start": 25.82,
+   "end": 26.1
+  },
+  {
+   "w": "al",
+   "start": 26.1,
+   "end": 26.2
+  },
+  {
+   "w": "firmar",
+   "start": 26.2,
+   "end": 26.62
+  },
+  {
+   "w": "sabías",
+   "start": 26.62,
+   "end": 27.04
+  },
+  {
+   "w": "que",
+   "start": 27.04,
+   "end": 27.18
+  },
+  {
+   "w": "el",
+   "start": 27.18,
+   "end": 27.28
+  },
+  {
+   "w": "bien",
+   "start": 27.28,
+   "end": 27.42
+  },
+  {
+   "w": "era",
+   "start": 27.42,
+   "end": 27.6
+  },
+  {
+   "w": "ajeno",
+   "start": 27.6,
+   "end": 27.96
+  },
+  {
+   "w": "o",
+   "start": 27.96,
+   "end": 28.12
+  },
+  {
+   "w": "litigioso.",
+   "start": 28.12,
+   "end": 28.66
+  },
+  {
+   "w": "Esa",
+   "start": 28.66,
+   "end": 28.88
+  },
+  {
+   "w": "frase",
+   "start": 28.88,
+   "end": 29.14
+  },
+  {
+   "w": "es",
+   "start": 29.14,
+   "end": 29.46
+  },
+  {
+   "w": "la",
+   "start": 29.46,
+   "end": 29.6
+  },
+  {
+   "w": "que",
+   "start": 29.6,
+   "end": 29.8
+  },
+  {
+   "w": "van",
+   "start": 29.8,
+   "end": 29.96
+  },
+  {
+   "w": "a",
+   "start": 29.96,
+   "end": 30.1
+  },
+  {
+   "w": "usar",
+   "start": 30.1,
+   "end": 30.3
+  },
+  {
+   "w": "para",
+   "start": 30.3,
+   "end": 30.66
+  },
+  {
+   "w": "decir",
+   "start": 30.66,
+   "end": 31.02
+  },
+  {
+   "w": "que",
+   "start": 31.02,
+   "end": 31.28
+  },
+  {
+   "w": "sabías.",
+   "start": 31.28,
+   "end": 31.7
+  },
+  {
+   "w": "Antes",
+   "start": 31.74,
+   "end": 31.98
+  },
+  {
+   "w": "de",
+   "start": 31.98,
+   "end": 32.22
+  },
+  {
+   "w": "firmar",
+   "start": 32.22,
+   "end": 32.7
+  },
+  {
+   "w": "una",
+   "start": 32.7,
+   "end": 33.12
+  },
+  {
+   "w": "compra,",
+   "start": 33.12,
+   "end": 33.6
+  },
+  {
+   "w": "lee",
+   "start": 33.78,
+   "end": 34.26
+  },
+  {
+   "w": "la",
+   "start": 34.26,
+   "end": 34.58
+  },
+  {
+   "w": "partida.",
+   "start": 34.58,
+   "end": 35.08
+  }
+ ]
+}

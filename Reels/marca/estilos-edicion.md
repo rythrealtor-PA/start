@@ -130,6 +130,9 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - Opcional: **b-roll de ciudad/casas como fondo** detrás de la persona (usar `"backgrounds"` de text_behind.py antes de aplicar el texto).
 - Herramienta: `python3 herramientas/bere.py --input video_1080x1920.mp4 --spec bere.json --output salida.mp4`
 
+- **Entrada de izquierda a derecha** (2026-12-10): en algunos bloques (`"enter": "lr"`) cada palabra entra con barrido de izquierda a derecha + leve deslizamiento, en vez del pop. Alternar tramos pop / izquierda-derecha.
+- **Arriba de la cabeza** cuando hay pared libre: bloques de máx. 2 líneas, `"y": 365`, mismo tamaño 135 (ej. `proyectos/2026-12-10-bere/`).
+
 ### 9b · "Title degradado" (extra del Bere edit, guardado el 2026-12-10)
 - **Título ARRIBA de los subtítulos**, en una zona que NO tape la cara (la usuaria dice más o menos dónde: `"y"`).
 - La **palabra importante va GRANDE** (MAYÚSCULAS, ~170 px, se achica sola para caber en 900 px de ancho); el resto del título va pequeño en blanco arriba/abajo de ella.

@@ -17,6 +17,7 @@ bere.json:
  ]
 }
 Cada palabra: [texto, "w" (blanco) | "y" (amarillo), segundo en que aparece (absoluto)].
+Bloque con "enter": "lr" → las palabras entran con barrido de izquierda a derecha en vez del pop.
 
 "title degradado" (opcional, va ARRIBA de los subtítulos, donde no tape la cara):
  "titles": [{"text": "la legislación", "big": "legislación", "y": 1080, "size": 170,
@@ -44,6 +45,7 @@ W, H = 1080, 1920
 MAXW = 900            # ancho máximo del bloque (zona segura de Reels/TikTok)
 POP = 0.14            # duración del "pop" de cada palabra
 OUT_D = 0.12          # salida del bloque
+LR_D = 0.22           # "enter": "lr" → cada palabra entra con barrido de izquierda a derecha
 
 
 def word_img(text, size, color, tracking):
@@ -224,6 +226,13 @@ def frame_overlay(t, blocks, header, titles=()):
         k_out = min(1.0, max(0.0, (b["end"] - t) / OUT_D))
         for p in b["placed"]:
             if t < p["at"]: continue
+            if b.get("enter") == "lr":   # entrada de izquierda a derecha: barrido + desliza desde la izquierda
+                k = min(1.0, (t - p["at"]) / LR_D); e = ease_out(k); im = p["im"]
+                cw = max(1, int(im.size[0] * e))
+                if cw < im.size[0]: im = im.crop((0, 0, cw, im.size[1]))
+                if k_out < 1: im = im.copy(); im.putalpha(im.split()[3].point(lambda v: int(v * k_out)))
+                lay.alpha_composite(im, (int(p["x"] - 45 * (1 - e)), int(p["y"])))
+                continue
             k = min(1.0, (t - p["at"]) / POP); sc = 1.25 - 0.25 * ease_out(k); a = ease_out(k) * k_out
             im = p["im"]
             if sc != 1:
