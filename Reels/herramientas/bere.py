@@ -17,8 +17,17 @@ bere.json:
  ]
 }
 Cada palabra: [texto, "w" (blanco) | "y" (amarillo), segundo en que aparece (absoluto)].
+
+"title degradado" (opcional, va ARRIBA de los subtítulos, donde no tape la cara):
+ "titles": [{"text": "la legislación", "big": "legislación", "y": 1080, "size": 170,
+             "start": 3.2, "end": 6.0}]          # o "desde"/"hasta": palabra dicha (con --words)
+ - la palabra "big" va GRANDE, MAYÚSCULAS, degradado amarillo (fuerte en las puntas, casi blanco al centro)
+   y sombra oscura suave alrededor; el resto del título va pequeño en blanco (arriba/abajo de la grande).
+ - entra cayendo desde arriba con rebote (se pasa un poco de su lugar y regresa, como pelota).
+ - las palabras del título NO salen en los subtítulos: --words palabras.json --words-out palabras_sin_titulo.json
+   escribe una copia sin esas palabras (dentro del tiempo del título) para pasársela a captions.py.
 """
-import argparse, json, os, subprocess
+import argparse, json, math, os, re, subprocess, unicodedata
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -26,6 +35,11 @@ REELS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F_WORD = os.path.join(REELS, "marca/fuentes/Poppins-Black.ttf")
 F_HEAD = os.path.join(REELS, "marca/fuentes/Montserrat-ExtraBold.ttf")
 WHITE, YELLOW = (255, 255, 255), (238, 203, 74)
+# fuente del título: Clash Display si está en marca/fuentes (Fontshare), si no Inter Display (muy parecida, sin remates)
+_TCANDS = [os.path.join(REELS, "marca/fuentes", n) for n in ("ClashDisplay-Semibold.otf", "ClashDisplay-Bold.otf",
+           "ClashDisplay-Semibold.ttf", "ClashDisplay-Bold.ttf")] + \
+          ["/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf", "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"]
+GRAD_EDGE, GRAD_MID = (247, 190, 24), (255, 251, 232)   # amarillo fuerte en las puntas → casi blanco al centro
 W, H = 1080, 1920
 MAXW = 900            # ancho máximo del bloque (zona segura de Reels/TikTok)
 POP = 0.14            # duración del "pop" de cada palabra
@@ -90,11 +104,119 @@ def header_img(hd):
     out = Image.new("RGBA", im.size, (0, 0, 0, 0)); out.alpha_composite(sh, (0, 4)); out.alpha_composite(im); return out
 
 
+# ---------------- "title degradado" ----------------
+def _font_title():
+    for c in _TCANDS:
+        if os.path.exists(c): return c
+    import glob
+    g = glob.glob("/usr/share/fonts/**/InterDisplay-ExtraBold.otf", recursive=True)
+    return g[0] if g else F_WORD
+
+
+def _norm(w):
+    w = unicodedata.normalize("NFD", w.lower()); w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9$%]", "", w)
+
+
+def _txt(text, font, color, tracking):
+    xs, x = [], 0
+    for ch in text: xs.append(x); x += font.getlength(ch) + tracking
+    asc, desc = font.getmetrics(); w = int(x - tracking) + 2; h = asc + desc
+    im = Image.new("L", (w, h), 0); d = ImageDraw.Draw(im)
+    for ch, cx in zip(text, xs): d.text((cx, 0), ch, font=font, fill=255)
+    bb = im.getbbox(); im = im.crop((bb[0], bb[1], bb[2], bb[3])) if bb else im
+    return im
+
+
+def title_img(tt):
+    ff = tt.get("font") or _font_title()
+    words = tt["text"].split(); big = tt.get("big") or max(words, key=len)
+    bi = [k for k, w in enumerate(words) if _norm(w) == _norm(big.split()[0])]
+    bi = bi[0] if bi else 0; nb = len(big.split())
+    before, bigw, after = " ".join(words[:bi]), " ".join(words[bi:bi + nb]), " ".join(words[bi + nb:])
+    if tt.get("upper", True): bigw = bigw.upper()
+    size = tt.get("size", 170)
+    while True:  # zona segura: máx 900 px de ancho
+        fb = ImageFont.truetype(ff, int(size)); m = _txt(bigw, fb, None, -0.02 * size)
+        if m.size[0] <= MAXW or size < 60: break
+        size *= 0.95
+    # degradado horizontal: amarillo fuerte en las puntas, casi blanco en el medio
+    w, h = m.size; xs = np.abs(np.linspace(-1, 1, w)) ** 1.5
+    cols = np.array(GRAD_MID)[None, :] * (1 - xs[:, None]) + np.array(GRAD_EDGE)[None, :] * xs[:, None]
+    vy = np.linspace(1.0, 0.93, h)[:, None, None]  # un toque más cálido abajo para dar cuerpo
+    rgb = np.clip(cols[None, :, :] * vy, 0, 255).astype(np.uint8)
+    bigim = Image.fromarray(np.dstack([rgb, np.array(m)[:, :, None]]).astype(np.uint8), "RGBA")
+    ss = tt.get("size_small", size * 0.38); fs = ImageFont.truetype(ff, int(ss))
+    parts = []
+    if before: parts.append(("s", _txt(before.upper() if tt.get("upper_small") else before, fs, None, -0.01 * ss)))
+    parts.append(("b", bigim))
+    if after: parts.append(("s", _txt(after.upper() if tt.get("upper_small") else after, fs, None, -0.01 * ss)))
+    gap = int(size * 0.10); pad = 60
+    tw = max(p[1].size[0] for p in parts); th = sum(p[1].size[1] for p in parts) + gap * (len(parts) - 1)
+    im = Image.new("RGBA", (tw + 2 * pad, th + 2 * pad), (0, 0, 0, 0)); y = pad
+    for kind, p in parts:
+        x = pad + (tw - p.size[0]) // 2
+        if kind == "b": im.alpha_composite(p, (x, y))
+        else:
+            wl = Image.new("RGBA", p.size, (255, 255, 255, 0)); wl.putalpha(p); im.alpha_composite(wl, (x, y))
+        y += p.size[1] + gap
+    # sombra oscura suave alrededor (no solo abajo)
+    a = im.split()[3]
+    sh1 = a.filter(ImageFilter.GaussianBlur(16)).point(lambda v: int(min(255, v * 1.1) * 0.62))
+    sh2 = a.filter(ImageFilter.GaussianBlur(5)).point(lambda v: int(v * 0.35))
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    for shm, off in ((sh1, 6), (sh2, 3)):
+        s_ = Image.new("RGBA", im.size, (0, 0, 0, 0)); s_.putalpha(shm); out.alpha_composite(s_, (0, off))
+    out.alpha_composite(im)
+    return out
+
+
+def bounce(t, drop=240):
+    """desplazamiento vertical (px) t s después de entrar: cae desde arriba, se pasa ~15% y regresa."""
+    if t >= 0.9: return 0.0
+    w = 2 * math.pi * 1.7; z = 6.5
+    return -drop * math.cos(w * t) * math.exp(-z * t)
+
+
+def resolve_titles(titles, words):
+    ws = words["words"] if words else []
+    def find(word, after, end=False):
+        for x in ws:
+            if x["start"] >= after - 0.05 and _norm(x["w"]) == _norm(word): return x["end"] if end else x["start"]
+        raise SystemExit(f"no encuentro la palabra '{word}' en --words")
+    for tt in titles:
+        if "start" not in tt and "desde" in tt: tt["start"] = max(0.0, find(tt["desde"], tt.get("buscar_desde", 0)) - 0.05)
+        if "end" not in tt and "hasta" in tt: tt["end"] = find(tt["hasta"], tt["start"], end=True) + 0.15
+
+
+def words_without_titles(words, titles):
+    """copia de palabras.json sin las palabras del título mientras el título está en pantalla."""
+    out = dict(words); keep = []
+    for x in words["words"]:
+        drop = False
+        for tt in titles:
+            tw = {_norm(w) for w in tt["text"].split()}
+            if tt["start"] - 0.6 <= x["start"] < tt["end"] and _norm(x["w"]) in tw: drop = True
+        if not drop: keep.append(x)
+    out["words"] = keep; return out
+
+
+def draw_titles(lay, t, titles):
+    for tt in titles:
+        if not (tt["start"] <= t < tt["end"]): continue
+        dt = t - tt["start"]; im = tt["img"]
+        a = min(1.0, dt / 0.08) * min(1.0, max(0.0, (tt["end"] - t) / 0.15))
+        if a < 1: im = im.copy(); im.putalpha(im.split()[3].point(lambda v: int(v * a)))
+        y = tt.get("y", 1080) - tt["img"].size[1] / 2 + bounce(dt, tt.get("drop", 240))
+        lay.alpha_composite(im, ((W - im.size[0]) // 2, int(y)))
+
+
 def ease_out(x): return 1 - (1 - x) ** 3
 
 
-def frame_overlay(t, blocks, header):
+def frame_overlay(t, blocks, header, titles=()):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw_titles(lay, t, titles)
     if header and header["start"] <= t < header["end"]:
         lay.alpha_composite(header["img"], (0, int(header.get("y", 250))))
     for b in blocks:
@@ -114,10 +236,19 @@ def frame_overlay(t, blocks, header):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", required=True); ap.add_argument("--spec", required=True); ap.add_argument("--output", required=True)
+    ap.add_argument("--input", required=True, help="'-' = solo generar --words-out"); ap.add_argument("--spec", required=True); ap.add_argument("--output", default="")
     ap.add_argument("--crf", default="20")
+    ap.add_argument("--words", help="palabras.json (para 'desde'/'hasta' y para quitar del subtítulo las palabras del título)")
+    ap.add_argument("--words-out", help="escribe palabras.json sin las palabras del título (para captions.py)")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
+    words = json.load(open(a.words)) if a.words else None
+    titles = spec.get("titles", [])
+    resolve_titles(titles, words)
+    for tt in titles: tt["img"] = title_img(tt)
+    if a.words_out and words:
+        json.dump(words_without_titles(words, titles), open(a.words_out, "w"), ensure_ascii=False)
+    if a.input == "-": return
     blocks = spec.get("blocks", [])
     for b in blocks:
         b["placed"] = layout_block(b)
@@ -138,7 +269,7 @@ def main():
         buf = dec.stdout.read(W * H * 3)
         if len(buf) < W * H * 3: break
         t = i / fps; i += 1
-        lay = frame_overlay(t, blocks, header)
+        lay = frame_overlay(t, blocks, header, titles)
         if lay.getbbox() is None: enc.stdin.write(buf); continue
         fr = Image.frombuffer("RGB", (W, H), buf, "raw", "RGB", 0, 1).convert("RGBA"); fr.alpha_composite(lay)
         enc.stdin.write(fr.convert("RGB").tobytes())

@@ -129,3 +129,19 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - **Título fijo arriba** opcional: blanco, MAYÚSCULAS, Montserrat ExtraBold ~50 px, 1–2 líneas, todo el video.
 - Opcional: **b-roll de ciudad/casas como fondo** detrás de la persona (usar `"backgrounds"` de text_behind.py antes de aplicar el texto).
 - Herramienta: `python3 herramientas/bere.py --input video_1080x1920.mp4 --spec bere.json --output salida.mp4`
+
+### 9b · "Title degradado" (extra del Bere edit, guardado el 2026-12-10)
+- **Título ARRIBA de los subtítulos**, en una zona que NO tape la cara (la usuaria dice más o menos dónde: `"y"`).
+- La **palabra importante va GRANDE** (MAYÚSCULAS, ~170 px, se achica sola para caber en 900 px de ancho); el resto del título va pequeño en blanco arriba/abajo de ella.
+- **Fuente gruesa y simple, sin remates, tipo Clash Display.** Si `marca/fuentes/ClashDisplay-Semibold.otf` existe se usa esa; si no, Inter Display ExtraBold (Fontshare está bloqueado en la nube → pedirle el archivo a la usuaria).
+- **Degradado amarillo**: amarillo fuerte (#F7BE18) en las puntas → casi blanco (#FFFBE8) en el medio, + **sombra oscura suave alrededor**.
+- **Entrada con rebote**: cae desde arriba, se pasa ~35 px de su lugar y regresa (como pelota, ~0.6 s). Sale con fade corto.
+- Dura **desde que se dice hasta la palabra que diga la usuaria** (`"desde"`/`"hasta"` con `--words`).
+- **Va de la mano con los subtítulos:** las palabras del título NO salen en los subtítulos (`--words-out` genera el palabras.json filtrado).
+- **Subtítulos de abajo igual que el 2026-12-06** (blanco + palabras en amarillo/dorado, mismo pop): `captions.py --size 62 --y 1330 --max-words 4 --keywords ...`.
+- Uso:
+  ```
+  python3 herramientas/bere.py --input v.mp4 --spec titulo.json --words palabras.json --words-out palabras_sin_titulo.json --output t.mp4
+  python3 <skill>/captions.py --words palabras_sin_titulo.json --keywords "..." --style marca/estilo.md --fontsdir marca/fuentes --size 62 --y 1330 --max-words 4 --output subs.ass --burn t.mp4 --burn-out final.mp4
+  ```
+  `titulo.json`: `{"titles":[{"text":"la legislación","big":"legislación","y":1060,"size":170,"desde":"la","hasta":"negocio"}]}`

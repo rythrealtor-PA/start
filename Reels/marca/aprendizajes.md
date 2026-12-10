@@ -37,3 +37,5 @@
 - 2026-12-02: Al quitar tomas repetidas, NO cortar el final de la palabra anterior ("interesante" quedó cortada): usar el mapa de energía del audio para ubicar el fin real y dejar ~0.2 s antes del siguiente clip. Transcribir cada fragmento por separado para saber qué palabra es cada uno.
 - 2026-12-02: Extras de celebración: confeti 0–2 s con sonido MUY bajo (≈ -24 dBFS), banner Bere arriba ("¡ENTRADAS AGOTADAS!!!") y tarjeta de horarios con la hora que se ilumina cuando la menciona (`proyectos/2026-12-02-seminario/extras.py`).
 - 2026-12-02: Cierre chistoso (blooper): 0.7 s de "TV malograda" (estática + bandas + pitido 1 kHz) y luego el clip en blanco y negro con su voz. Los bloopers suelen venir con audio mucho más bajo: normalizar ese clip por separado antes de unirlo.
+
+- 2026-12-10 · Nuevo "title degradado" en Bere edit (9b): título grande con degradado amarillo→blanco, rebote al entrar, y sus palabras se quitan de los subtítulos. Clash Display no se puede bajar en la nube (Fontshare bloqueado): usar Inter Display ExtraBold hasta que manden el .otf.
