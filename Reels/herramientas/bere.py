@@ -46,6 +46,7 @@ MAXW = 900            # ancho máximo del bloque (zona segura de Reels/TikTok)
 POP = 0.14            # duración del "pop" de cada palabra
 OUT_D = 0.12          # salida del bloque
 LR_D = 0.22           # "enter": "lr" → cada palabra entra con barrido de izquierda a derecha
+LR_SLIDE = 10          # px que se desliza (poco, para no pisar la palabra anterior)
 
 
 def word_img(text, size, color, tracking):
@@ -83,7 +84,7 @@ def layout_block(b, safe=None):
     """safe = (x0, y0, x1, y1): zona segura de Reels/TikTok. El bloque se achica y se mueve hasta que las letras
     quedan adentro EN TODO MOMENTO (contando el pop de 1.25x y el deslizamiento de la entrada izquierda→derecha)."""
     if not safe: return _layout(b)
-    lr = b.get("enter") == "lr"; grow = 0.0 if lr else 0.125; left = 45 if lr else 0
+    lr = b.get("enter") == "lr"; grow = 0.0 if lr else 0.125; left = LR_SLIDE if lr else 0
     for _ in range(60):
         placed = _layout(b)
         x0, y0, x1, y1 = ink_box(placed, grow=grow, left=left)
@@ -266,7 +267,7 @@ def frame_overlay(t, blocks, header, titles=()):
                 cw = max(1, int(im.size[0] * e))
                 if cw < im.size[0]: im = im.crop((0, 0, cw, im.size[1]))
                 if k_out < 1: im = im.copy(); im.putalpha(im.split()[3].point(lambda v: int(v * k_out)))
-                lay.alpha_composite(im, (int(p["x"] - 45 * (1 - e)), int(p["y"])))
+                lay.alpha_composite(im, (int(p["x"] - LR_SLIDE * (1 - e)), int(p["y"])))
                 continue
             k = min(1.0, (t - p["at"]) / POP); sc = 1.25 - 0.25 * ease_out(k); a = ease_out(k) * k_out
             im = p["im"]

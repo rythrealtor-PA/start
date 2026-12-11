@@ -40,3 +40,4 @@
 
 - 2026-12-10 · Nuevo "title degradado" en Bere edit (9b): título grande con degradado amarillo→blanco, rebote al entrar, y sus palabras se quitan de los subtítulos. Clash Display no se puede bajar en la nube (Fontshare bloqueado): usar Inter Display ExtraBold hasta que manden el .otf.
 - 2026-12-10 · La usuaria pidió que los subtítulos queden SIEMPRE dentro de la zona segura de Reels/TikTok (botones no deben tapar texto) y "no cometer errores": usar `"safe"` en bere.py y correr verificar.py (0 cuadros fuera) antes de entregar.
+- 2026-12-11 · Wikimedia volvió a dar 429 (y thumb.wikimedia.org está bloqueado). Las imágenes de fondo se generaron con Gemini por Composio (~$0.06 c/u, 2K, sin texto ni caras). Oscurecer la parte de arriba de la imagen para que el texto blanco/amarillo se lea. Entrada izquierda→derecha: deslizar solo 10 px (con 45 px pisaba la palabra anterior).

@@ -1,0 +1,6 @@
+{"overlays": [],
+ "backgrounds": [
+  {"video": "img/bg_firma.mp4",    "start": 0.40,  "end": 3.30,  "fade": 0.3, "fade_y": [820, 1100]},
+  {"video": "img/bg_ley.mp4",      "start": 7.24,  "end": 11.65, "fade": 0.3, "fade_y": [820, 1100]},
+  {"video": "img/bg_registro.mp4", "start": 15.82, "end": 19.65, "fade": 0.3, "fade_y": [820, 1100]}
+ ]}

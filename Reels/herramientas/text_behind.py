@@ -19,6 +19,8 @@ capas.json:
   para que la cabeza tape parte del texto.
 - "fit": la línea se agranda hasta ocupar max_width (con tope max_size).
 - "hide_captions": true quita los subtítulos mientras dura la capa (estilo 2: el texto grande ya es lo que dice).
+"backgrounds": [{"video": "fondo.mp4", "start": 1, "end": 4, "fade": 0.3, "fade_y": [800, 1080]}] → reemplaza la pared
+(fade_y: la imagen cubre hasta y0 y se desvanece al video original en y1).
 La persona se recorta en cada cuadro con MODNet (matte.py) y se pone encima del texto.
 """
 import argparse, json, os, re, subprocess, sys
@@ -320,6 +322,10 @@ def main():
             if bf is None: continue
             fi, fo = b.get("fade_in", b.get("fade", 0.25)), b.get("fade_out", b.get("fade", 0.25))
             k = min(1.0, (t - b["start"]) / fi if fi > 0 else 1.0, (b["end"] - t) / fo if fo > 0 else 1.0)
+            if b.get("fade_y"):  # la imagen solo ocupa la parte de arriba y se desvanece hacia abajo
+                y0, y1 = b["fade_y"]
+                if "wy" not in b: b["wy"] = np.clip((y1 - np.arange(H, dtype=np.float32)) / (y1 - y0), 0, 1)[:, None, None]
+                k = k * b["wy"]
             back = back * (1 - k) + bf.astype(np.float32) * k
         if layers:
             text = layers[0]

@@ -135,6 +135,8 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 - **ZONA SEGURA OBLIGATORIA (2026-12-10):** poner `"safe": [160, 270, 920, 520]` (x0, y0, x1, y1) en el spec de bere.py: el bloque se achica y se mueve solo para que las letras queden SIEMPRE dentro (contando el pop 1.25x y el deslizamiento izquierda→derecha). x ≤ 920 deja libre la columna de botones de TikTok/Reels; y ≥ 270 queda bajo la barra de arriba. Ajustar y1 al alto de la cabeza (o usar zona abajo, p. ej. [160, 1180, 920, 1480]).
 - **Verificar antes de entregar:** `python3 proyectos/2026-12-10-bere/verificar.py spec.json` revisa todos los cuadros → debe decir "cuadros fuera: 0".
 
+- **Imágenes de fondo** (2026-12-11, `proyectos/2026-12-11-bere/`): 2–3 imágenes que ilustran lo que dice (no cargar), cada una ~3–4 s, detrás de la persona en la parte de arriba (`text_behind.py` → `"backgrounds"` con `"fade_y": [820, 1100]`), zoom lento, parte de arriba oscurecida para que se lean los subtítulos.
+
 ### 9b · "Title degradado" (extra del Bere edit, guardado el 2026-12-10)
 - **Título ARRIBA de los subtítulos**, en una zona que NO tape la cara (la usuaria dice más o menos dónde: `"y"`).
 - La **palabra importante va GRANDE** (MAYÚSCULAS, ~170 px, se achica sola para caber en 900 px de ancho); el resto del título va pequeño en blanco arriba/abajo de ella.
