@@ -5,16 +5,16 @@
 
 ## Texto para grabar (teleprompter)
 [HOOK]
-Monroe County could help you with up to $20,000 to buy your first home. And most people here have never heard of it.
+Monroe County could help you with up to $20,000 to buy your first home. And most people have never heard of it.
 
 [BUENA NOTICIA]
-It's a 0% loan for your down payment and closing costs. Live here for 10 years, and it slowly goes away. You don't pay it back.
+It's a 0% loan for your down payment and closing costs. Stay 10 years, and it slowly goes away. You don't pay it back.
 
 [LA TRAMPA]
-But there's a catch. Your income has to be under the county limit, you need to put in 3% of your own money, and it has to be an existing home you'll live in.
+But there's a catch. Your income has to be under the county limit, you put in 3% of your own money, and it has to be an existing home you'll live in.
 
 [COMO EMPEZAR]
-Step 1 is a homebuyer class. Step 2 is talking to the county before you make an offer.
+Step 1: a homebuyer class. Step 2: talk to the county before you make an offer.
 
 [CTA]
 Want to know if you qualify? Comment FIRST and I'll send you the details.
