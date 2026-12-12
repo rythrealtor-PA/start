@@ -1,0 +1,614 @@
+{
+ "source": "tomas/2026-12-12b/base.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 33.552993,
+ "words": [
+  {
+   "w": "Antes",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "de",
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "w": "comprar",
+   "start": 0.24,
+   "end": 0.46
+  },
+  {
+   "w": "en",
+   "start": 0.46,
+   "end": 0.64
+  },
+  {
+   "w": "planos,",
+   "start": 0.64,
+   "end": 1.08
+  },
+  {
+   "w": "revisa",
+   "start": 1.08,
+   "end": 1.58
+  },
+  {
+   "w": "que",
+   "start": 1.58,
+   "end": 1.72
+  },
+  {
+   "w": "el",
+   "start": 1.72,
+   "end": 1.8
+  },
+  {
+   "w": "terreno",
+   "start": 1.8,
+   "end": 2.16
+  },
+  {
+   "w": "esté",
+   "start": 2.16,
+   "end": 2.5
+  },
+  {
+   "w": "a",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "w": "nombre",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "w": "de",
+   "start": 2.88,
+   "end": 2.98
+  },
+  {
+   "w": "la",
+   "start": 2.98,
+   "end": 3.06
+  },
+  {
+   "w": "inmobiliaria,",
+   "start": 3.06,
+   "end": 3.66
+  },
+  {
+   "w": "porque",
+   "start": 3.66,
+   "end": 3.8
+  },
+  {
+   "w": "no",
+   "start": 3.8,
+   "end": 4.0
+  },
+  {
+   "w": "siempre",
+   "start": 4.0,
+   "end": 4.3
+  },
+  {
+   "w": "lo",
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "w": "está.",
+   "start": 4.52,
+   "end": 4.72
+  },
+  {
+   "w": "En",
+   "start": 4.9,
+   "end": 5.04
+  },
+  {
+   "w": "un",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "w": "contrato",
+   "start": 5.16,
+   "end": 5.54
+  },
+  {
+   "w": "que",
+   "start": 5.54,
+   "end": 5.66
+  },
+  {
+   "w": "revisé,",
+   "start": 5.66,
+   "end": 6.1
+  },
+  {
+   "w": "la",
+   "start": 6.14,
+   "end": 6.3
+  },
+  {
+   "w": "inmobiliaria",
+   "start": 6.3,
+   "end": 6.88
+  },
+  {
+   "w": "vendía",
+   "start": 6.88,
+   "end": 7.2
+  },
+  {
+   "w": "departamentos",
+   "start": 7.2,
+   "end": 7.88
+  },
+  {
+   "w": "sobre",
+   "start": 7.88,
+   "end": 8.12
+  },
+  {
+   "w": "un",
+   "start": 8.12,
+   "end": 8.24
+  },
+  {
+   "w": "terreno",
+   "start": 8.24,
+   "end": 8.62
+  },
+  {
+   "w": "que",
+   "start": 8.62,
+   "end": 8.8
+  },
+  {
+   "w": "en",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "w": "parte",
+   "start": 8.88,
+   "end": 9.24
+  },
+  {
+   "w": "había",
+   "start": 9.24,
+   "end": 9.48
+  },
+  {
+   "w": "comprado",
+   "start": 9.48,
+   "end": 10.02
+  },
+  {
+   "w": "con",
+   "start": 10.02,
+   "end": 10.2
+  },
+  {
+   "w": "reserva",
+   "start": 10.2,
+   "end": 10.7
+  },
+  {
+   "w": "de",
+   "start": 10.7,
+   "end": 10.7
+  },
+  {
+   "w": "propiedad.",
+   "start": 10.7,
+   "end": 11.2
+  },
+  {
+   "w": "Esa",
+   "start": 11.26,
+   "end": 11.58
+  },
+  {
+   "w": "parte",
+   "start": 11.58,
+   "end": 11.86
+  },
+  {
+   "w": "todavía",
+   "start": 11.86,
+   "end": 12.2
+  },
+  {
+   "w": "no",
+   "start": 12.2,
+   "end": 12.56
+  },
+  {
+   "w": "estaba",
+   "start": 12.56,
+   "end": 12.74
+  },
+  {
+   "w": "inscrita",
+   "start": 12.74,
+   "end": 13.26
+  },
+  {
+   "w": "a",
+   "start": 13.26,
+   "end": 13.3
+  },
+  {
+   "w": "su",
+   "start": 13.3,
+   "end": 13.38
+  },
+  {
+   "w": "nombre.",
+   "start": 13.38,
+   "end": 13.62
+  },
+  {
+   "w": "El",
+   "start": 13.78,
+   "end": 13.94
+  },
+  {
+   "w": "código",
+   "start": 13.94,
+   "end": 14.16
+  },
+  {
+   "w": "del",
+   "start": 14.16,
+   "end": 14.34
+  },
+  {
+   "w": "consumidor",
+   "start": 14.34,
+   "end": 14.82
+  },
+  {
+   "w": "la",
+   "start": 14.82,
+   "end": 15.14
+  },
+  {
+   "w": "obliga",
+   "start": 15.14,
+   "end": 15.58
+  },
+  {
+   "w": "a",
+   "start": 15.58,
+   "end": 15.6
+  },
+  {
+   "w": "mostrarte,",
+   "start": 15.6,
+   "end": 16.1
+  },
+  {
+   "w": "antes",
+   "start": 16.26,
+   "end": 16.6
+  },
+  {
+   "w": "de",
+   "start": 16.6,
+   "end": 16.72
+  },
+  {
+   "w": "firmar,",
+   "start": 16.72,
+   "end": 17.14
+  },
+  {
+   "w": "la",
+   "start": 17.18,
+   "end": 17.4
+  },
+  {
+   "w": "partida",
+   "start": 17.4,
+   "end": 17.92
+  },
+  {
+   "w": "que",
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "w": "acredite",
+   "start": 18.08,
+   "end": 18.56
+  },
+  {
+   "w": "que",
+   "start": 18.56,
+   "end": 18.68
+  },
+  {
+   "w": "es",
+   "start": 18.68,
+   "end": 18.84
+  },
+  {
+   "w": "propietaria",
+   "start": 18.84,
+   "end": 19.4
+  },
+  {
+   "w": "del",
+   "start": 19.4,
+   "end": 19.58
+  },
+  {
+   "w": "terreno.",
+   "start": 19.58,
+   "end": 19.88
+  },
+  {
+   "w": "Y",
+   "start": 20.02,
+   "end": 20.12
+  },
+  {
+   "w": "si",
+   "start": 20.12,
+   "end": 20.16
+  },
+  {
+   "w": "te",
+   "start": 20.16,
+   "end": 20.26
+  },
+  {
+   "w": "venden",
+   "start": 20.26,
+   "end": 20.5
+  },
+  {
+   "w": "algo",
+   "start": 20.5,
+   "end": 20.7
+  },
+  {
+   "w": "ajeno",
+   "start": 20.7,
+   "end": 21.04
+  },
+  {
+   "w": "sin",
+   "start": 21.04,
+   "end": 21.2
+  },
+  {
+   "w": "que",
+   "start": 21.2,
+   "end": 21.32
+  },
+  {
+   "w": "lo",
+   "start": 21.32,
+   "end": 21.38
+  },
+  {
+   "w": "sepas,",
+   "start": 21.38,
+   "end": 21.74
+  },
+  {
+   "w": "el",
+   "start": 21.84,
+   "end": 21.98
+  },
+  {
+   "w": "código",
+   "start": 21.98,
+   "end": 22.22
+  },
+  {
+   "w": "civil",
+   "start": 22.22,
+   "end": 22.52
+  },
+  {
+   "w": "te",
+   "start": 22.52,
+   "end": 22.7
+  },
+  {
+   "w": "permite",
+   "start": 22.7,
+   "end": 23.0
+  },
+  {
+   "w": "pedir",
+   "start": 23.0,
+   "end": 23.38
+  },
+  {
+   "w": "la",
+   "start": 23.38,
+   "end": 23.54
+  },
+  {
+   "w": "rescisión,",
+   "start": 23.54,
+   "end": 24.0
+  },
+  {
+   "w": "que",
+   "start": 24.04,
+   "end": 24.1
+  },
+  {
+   "w": "te",
+   "start": 24.1,
+   "end": 24.18
+  },
+  {
+   "w": "devuelvan",
+   "start": 24.18,
+   "end": 24.56
+  },
+  {
+   "w": "el",
+   "start": 24.56,
+   "end": 24.68
+  },
+  {
+   "w": "precio",
+   "start": 24.68,
+   "end": 25.02
+  },
+  {
+   "w": "y",
+   "start": 25.02,
+   "end": 25.24
+  },
+  {
+   "w": "te",
+   "start": 25.24,
+   "end": 25.3
+  },
+  {
+   "w": "indemnicen,",
+   "start": 25.3,
+   "end": 25.96
+  },
+  {
+   "w": "salvo",
+   "start": 25.96,
+   "end": 26.2
+  },
+  {
+   "w": "que",
+   "start": 26.2,
+   "end": 26.28
+  },
+  {
+   "w": "el",
+   "start": 26.28,
+   "end": 26.4
+  },
+  {
+   "w": "vendedor",
+   "start": 26.4,
+   "end": 26.78
+  },
+  {
+   "w": "adquiera",
+   "start": 26.78,
+   "end": 27.28
+  },
+  {
+   "w": "el",
+   "start": 27.28,
+   "end": 27.44
+  },
+  {
+   "w": "bien",
+   "start": 27.44,
+   "end": 27.64
+  },
+  {
+   "w": "antes",
+   "start": 27.64,
+   "end": 28.02
+  },
+  {
+   "w": "de",
+   "start": 28.02,
+   "end": 28.18
+  },
+  {
+   "w": "que",
+   "start": 28.18,
+   "end": 28.28
+  },
+  {
+   "w": "lo",
+   "start": 28.28,
+   "end": 28.38
+  },
+  {
+   "w": "citen",
+   "start": 28.38,
+   "end": 28.7
+  },
+  {
+   "w": "con",
+   "start": 28.7,
+   "end": 28.82
+  },
+  {
+   "w": "tu",
+   "start": 28.82,
+   "end": 28.94
+  },
+  {
+   "w": "demanda.",
+   "start": 28.94,
+   "end": 29.3
+  },
+  {
+   "w": "Pide",
+   "start": 29.3,
+   "end": 29.48
+  },
+  {
+   "w": "la",
+   "start": 29.48,
+   "end": 29.62
+  },
+  {
+   "w": "partida",
+   "start": 29.62,
+   "end": 30.14
+  },
+  {
+   "w": "y",
+   "start": 30.14,
+   "end": 30.36
+  },
+  {
+   "w": "lee",
+   "start": 30.36,
+   "end": 30.52
+  },
+  {
+   "w": "quién",
+   "start": 30.52,
+   "end": 30.94
+  },
+  {
+   "w": "es",
+   "start": 30.94,
+   "end": 31.38
+  },
+  {
+   "w": "el",
+   "start": 31.38,
+   "end": 31.56
+  },
+  {
+   "w": "titular",
+   "start": 31.56,
+   "end": 31.96
+  },
+  {
+   "w": "registral.",
+   "start": 31.96,
+   "end": 32.8
+  }
+ ]
+}
