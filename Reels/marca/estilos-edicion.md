@@ -137,6 +137,8 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
 
 - **Imágenes de fondo** (2026-12-11, `proyectos/2026-12-11-bere/`): 2–3 imágenes que ilustran lo que dice (no cargar), cada una ~3–4 s, detrás de la persona en la parte de arriba (`text_behind.py` → `"backgrounds"` con `"fade_y": [820, 1100]`), zoom lento, parte de arriba oscurecida para que se lean los subtítulos.
 
+- **Posición variando** (2026-12-12, `proyectos/2026-12-12-bere/`): `"safe"` por bloque, alternando pecho `[160, 960, 920, 1190]` y abajo `[160, 1220, 920, 1440]` (ajustar a la cara). Si el video YA trae texto propio, no poner subtítulos en esos segundos (detectar con conteo de píxeles blancos/amarillos y revisar a ojo).
+
 ### 9b · "Title degradado" (extra del Bere edit, guardado el 2026-12-10)
 - **Título ARRIBA de los subtítulos**, en una zona que NO tape la cara (la usuaria dice más o menos dónde: `"y"`).
 - La **palabra importante va GRANDE** (MAYÚSCULAS, ~170 px, se achica sola para caber en 900 px de ancho); el resto del título va pequeño en blanco arriba/abajo de ella.

@@ -296,7 +296,7 @@ def main():
     if a.input == "-": return
     blocks = spec.get("blocks", [])
     for b in blocks:
-        b["placed"] = layout_block(b, spec.get("safe"))
+        b["placed"] = layout_block(b, b.get("safe", spec.get("safe")))
         st = min(p["at"] for p in b["placed"]); b["start"] = min(b["start"], st)
     header = spec.get("header")
     if header: header["img"] = header_img(header)
