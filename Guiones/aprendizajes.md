@@ -14,3 +14,4 @@
 - 2026-12-03: Todo script de 'video viral' usa el loop de dopamina: HOOK → STAKES → BIG QUESTION → HEAD FAKE → RE-HOOK → PAYOFF → CTA (guardar + comentar palabra clave). Ver references/loop-dopamina.md de la skill. Historias reales o placeholders.
 - 2026-12-04: Carruseles: máximo 5–6 slides; cada slide es una imagen con un subtítulo corto.
 - 2026-12-12: El usuario dijo que todos los guiones tenían el mismo cuerpo aburrido. Variar la estructura en cada guion (buena noticia → trampa → pasos, preguntas rápidas sí/no, cuenta regresiva, dato sorpresa, historia) y no repetir 'You'd think… Nope' en todos.
+- 2026-12-14: SIEMPRE en inglés: guiones, visuales/escenas, prompts, notas, sugerencias y la respuesta en el chat. Sin traducción al español.

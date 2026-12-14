@@ -13,7 +13,7 @@ Escribe guiones que la gente vea hasta el final. La IA sola escribe guiones gen�
 
 Si falta alguno, el guion sale flojo. Tu trabajo es reunir los tres y combinarlos.
 
-Habla con el usuario en su idioma (normalmente español). El guion va en el idioma en que se va a grabar (ver "Idioma" abajo).
+**Entrega TODO en inglés** (preferencia del usuario desde 2026-12-14): el guion, las escenas, los visuales, los prompts, el caption, las notas, las sugerencias y la respuesta en el chat. No agregues traducción al español salvo que la pida.
 
 ## Carpeta de trabajo
 Crea esta estructura la primera vez que no exista. Es el equivalente a los "tres grupos" del método:
@@ -63,9 +63,9 @@ Guarda el guion en `Guiones/guiones/AAAA-MM-DD-tema.md` usando **exactamente** l
 Las **notas de edición** usan los nombres de escena de la skill `editar-reels` (A-roll, texto protagonista, B-roll con texto, mapa, gráfico, hoja → llave, cierre de marca). Así el guion pasa directo a edición.
 
 ## Idioma
-- Por defecto, el guion se graba en el idioma de la audiencia. En los Poconos suele ser inglés. Si el usuario no lo ha dicho, pregunta una vez y anota la respuesta en `aprendizajes.md`.
-- Si el guion va en inglés y el usuario habla español, agrega la traducción al español debajo de cada línea del guion con tiempos (en cursiva). El "texto para grabar" va solo en el idioma de grabación.
-- Para la comunidad hispana, escribe el guion directamente en español natural, no traducido.
+- Todo va en inglés: guion, escenas, prompts, notas y la respuesta en el chat.
+- No agregues traducción al español, salvo que el usuario la pida.
+- Solo si el usuario pide un video para la comunidad hispana, escribe ese guion en español natural, no traducido.
 
 ## Series y lotes
 Si el usuario pide varios guiones o "contenido para el mes", propón primero una lista de ideas con su formato, hook y objetivo, y espera a que elija. Después escribe los guiones uno por uno. Varía los formatos: no hagas cinco "3 tips" seguidos.
