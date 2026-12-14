@@ -1,0 +1,45 @@
+{
+ "overlays": [],
+ "backgrounds": [
+  {
+   "video": "img/bg_obra.mp4",
+   "start": 0.0,
+   "end": 4.9,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_boveda.mp4",
+   "start": 14.2,
+   "end": 20.05,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_dinero.mp4",
+   "start": 24.25,
+   "end": 32.0,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_contrato.mp4",
+   "start": 36.0,
+   "end": 40.8,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}

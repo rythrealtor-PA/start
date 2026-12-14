@@ -1,0 +1,649 @@
+{
+ "source": "b.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 42.120998,
+ "words": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "w": "inicial",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "está",
+   "start": 0.32,
+   "end": 0.68
+  },
+  {
+   "w": "en",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "w": "el",
+   "start": 0.8,
+   "end": 0.9
+  },
+  {
+   "w": "fideicomiso.",
+   "start": 0.9,
+   "end": 1.52
+  },
+  {
+   "w": "Las",
+   "start": 1.56,
+   "end": 1.92
+  },
+  {
+   "w": "deudas",
+   "start": 1.92,
+   "end": 2.42
+  },
+  {
+   "w": "del",
+   "start": 2.42,
+   "end": 2.5
+  },
+  {
+   "w": "proyecto",
+   "start": 2.5,
+   "end": 2.82
+  },
+  {
+   "w": "también",
+   "start": 2.82,
+   "end": 3.42
+  },
+  {
+   "w": "se",
+   "start": 3.42,
+   "end": 3.86
+  },
+  {
+   "w": "pueden",
+   "start": 3.86,
+   "end": 4.08
+  },
+  {
+   "w": "pagar",
+   "start": 4.08,
+   "end": 4.38
+  },
+  {
+   "w": "desde",
+   "start": 4.38,
+   "end": 4.64
+  },
+  {
+   "w": "ahí.",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "w": "Si",
+   "start": 4.98,
+   "end": 5.14
+  },
+  {
+   "w": "pagaste",
+   "start": 5.14,
+   "end": 5.5
+  },
+  {
+   "w": "tu",
+   "start": 5.5,
+   "end": 5.68
+  },
+  {
+   "w": "inicial",
+   "start": 5.68,
+   "end": 6.02
+  },
+  {
+   "w": "a",
+   "start": 6.02,
+   "end": 6.32
+  },
+  {
+   "w": "la",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "w": "cuenta",
+   "start": 6.4,
+   "end": 6.76
+  },
+  {
+   "w": "del",
+   "start": 6.76,
+   "end": 6.94
+  },
+  {
+   "w": "fideicomiso",
+   "start": 6.94,
+   "end": 7.52
+  },
+  {
+   "w": "y",
+   "start": 7.52,
+   "end": 7.9
+  },
+  {
+   "w": "te",
+   "start": 7.9,
+   "end": 8.0
+  },
+  {
+   "w": "dijeron",
+   "start": 8.0,
+   "end": 8.6
+  },
+  {
+   "w": "que",
+   "start": 8.6,
+   "end": 8.74
+  },
+  {
+   "w": "tu",
+   "start": 8.74,
+   "end": 8.9
+  },
+  {
+   "w": "dinero",
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "w": "está",
+   "start": 9.16,
+   "end": 9.34
+  },
+  {
+   "w": "protegido,",
+   "start": 9.34,
+   "end": 9.98
+  },
+  {
+   "w": "eso",
+   "start": 10.02,
+   "end": 10.4
+  },
+  {
+   "w": "no",
+   "start": 10.4,
+   "end": 10.6
+  },
+  {
+   "w": "es",
+   "start": 10.6,
+   "end": 10.82
+  },
+  {
+   "w": "tan",
+   "start": 10.82,
+   "end": 11.02
+  },
+  {
+   "w": "cierto.",
+   "start": 11.02,
+   "end": 11.3
+  },
+  {
+   "w": "Está",
+   "start": 11.4,
+   "end": 11.56
+  },
+  {
+   "w": "protegida",
+   "start": 11.56,
+   "end": 12.16
+  },
+  {
+   "w": "de",
+   "start": 12.16,
+   "end": 12.26
+  },
+  {
+   "w": "las",
+   "start": 12.26,
+   "end": 12.4
+  },
+  {
+   "w": "deudas",
+   "start": 12.4,
+   "end": 12.86
+  },
+  {
+   "w": "personales",
+   "start": 12.86,
+   "end": 13.48
+  },
+  {
+   "w": "de",
+   "start": 13.48,
+   "end": 13.52
+  },
+  {
+   "w": "la",
+   "start": 13.52,
+   "end": 13.6
+  },
+  {
+   "w": "inmobiliaria.",
+   "start": 13.6,
+   "end": 14.18
+  },
+  {
+   "w": "Pero",
+   "start": 14.24,
+   "end": 14.4
+  },
+  {
+   "w": "la",
+   "start": 14.4,
+   "end": 14.54
+  },
+  {
+   "w": "ley",
+   "start": 14.54,
+   "end": 14.74
+  },
+  {
+   "w": "de",
+   "start": 14.74,
+   "end": 14.88
+  },
+  {
+   "w": "bancos",
+   "start": 14.88,
+   "end": 15.28
+  },
+  {
+   "w": "dice",
+   "start": 15.28,
+   "end": 15.64
+  },
+  {
+   "w": "que",
+   "start": 15.64,
+   "end": 16.02
+  },
+  {
+   "w": "los",
+   "start": 16.02,
+   "end": 16.16
+  },
+  {
+   "w": "bienes",
+   "start": 16.16,
+   "end": 16.56
+  },
+  {
+   "w": "del",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "w": "fideicomiso",
+   "start": 16.64,
+   "end": 17.2
+  },
+  {
+   "w": "responden",
+   "start": 17.2,
+   "end": 18.16
+  },
+  {
+   "w": "por",
+   "start": 18.16,
+   "end": 18.28
+  },
+  {
+   "w": "las",
+   "start": 18.28,
+   "end": 18.42
+  },
+  {
+   "w": "obligaciones",
+   "start": 18.42,
+   "end": 18.88
+  },
+  {
+   "w": "que",
+   "start": 18.88,
+   "end": 19.16
+  },
+  {
+   "w": "asume",
+   "start": 19.16,
+   "end": 19.38
+  },
+  {
+   "w": "la",
+   "start": 19.38,
+   "end": 19.54
+  },
+  {
+   "w": "fiduciaria",
+   "start": 19.54,
+   "end": 20.08
+  },
+  {
+   "w": "para",
+   "start": 20.08,
+   "end": 20.48
+  },
+  {
+   "w": "cumplir",
+   "start": 20.48,
+   "end": 21.18
+  },
+  {
+   "w": "el",
+   "start": 21.18,
+   "end": 21.38
+  },
+  {
+   "w": "objetivo",
+   "start": 21.38,
+   "end": 21.72
+  },
+  {
+   "w": "del",
+   "start": 21.72,
+   "end": 21.96
+  },
+  {
+   "w": "proyecto",
+   "start": 21.96,
+   "end": 22.3
+  },
+  {
+   "w": "y",
+   "start": 22.3,
+   "end": 22.58
+  },
+  {
+   "w": "por",
+   "start": 22.58,
+   "end": 22.72
+  },
+  {
+   "w": "lo",
+   "start": 22.72,
+   "end": 22.9
+  },
+  {
+   "w": "que",
+   "start": 22.9,
+   "end": 23.08
+  },
+  {
+   "w": "diga",
+   "start": 23.08,
+   "end": 23.42
+  },
+  {
+   "w": "el",
+   "start": 23.42,
+   "end": 23.66
+  },
+  {
+   "w": "contrato.",
+   "start": 23.66,
+   "end": 24.28
+  },
+  {
+   "w": "Es",
+   "start": 24.28,
+   "end": 24.5
+  },
+  {
+   "w": "decir,",
+   "start": 24.5,
+   "end": 24.82
+  },
+  {
+   "w": "del",
+   "start": 24.88,
+   "end": 25.16
+  },
+  {
+   "w": "mismo",
+   "start": 25.16,
+   "end": 25.5
+  },
+  {
+   "w": "fondo",
+   "start": 25.5,
+   "end": 25.92
+  },
+  {
+   "w": "donde",
+   "start": 25.92,
+   "end": 26.42
+  },
+  {
+   "w": "tú",
+   "start": 26.42,
+   "end": 26.7
+  },
+  {
+   "w": "pagas",
+   "start": 26.7,
+   "end": 27.42
+  },
+  {
+   "w": "tu",
+   "start": 27.42,
+   "end": 27.48
+  },
+  {
+   "w": "dinero,",
+   "start": 27.48,
+   "end": 27.84
+  },
+  {
+   "w": "se",
+   "start": 28.0,
+   "end": 28.44
+  },
+  {
+   "w": "pueden",
+   "start": 28.44,
+   "end": 28.72
+  },
+  {
+   "w": "pagar",
+   "start": 28.72,
+   "end": 28.98
+  },
+  {
+   "w": "las",
+   "start": 28.98,
+   "end": 29.32
+  },
+  {
+   "w": "deudas",
+   "start": 29.32,
+   "end": 29.82
+  },
+  {
+   "w": "que",
+   "start": 29.82,
+   "end": 29.9
+  },
+  {
+   "w": "se",
+   "start": 29.9,
+   "end": 29.98
+  },
+  {
+   "w": "asumen",
+   "start": 29.98,
+   "end": 30.32
+  },
+  {
+   "w": "para",
+   "start": 30.32,
+   "end": 30.62
+  },
+  {
+   "w": "sacar",
+   "start": 30.62,
+   "end": 30.94
+  },
+  {
+   "w": "adelante",
+   "start": 30.94,
+   "end": 31.48
+  },
+  {
+   "w": "la",
+   "start": 31.48,
+   "end": 31.74
+  },
+  {
+   "w": "obra.",
+   "start": 31.74,
+   "end": 31.94
+  },
+  {
+   "w": "Por",
+   "start": 32.06,
+   "end": 32.3
+  },
+  {
+   "w": "eso,",
+   "start": 32.3,
+   "end": 32.6
+  },
+  {
+   "w": "no",
+   "start": 32.6,
+   "end": 33.04
+  },
+  {
+   "w": "basta",
+   "start": 33.04,
+   "end": 33.46
+  },
+  {
+   "w": "con",
+   "start": 33.46,
+   "end": 33.94
+  },
+  {
+   "w": "ver",
+   "start": 33.94,
+   "end": 34.2
+  },
+  {
+   "w": "que",
+   "start": 34.2,
+   "end": 34.32
+  },
+  {
+   "w": "tu",
+   "start": 34.32,
+   "end": 34.46
+  },
+  {
+   "w": "dinero",
+   "start": 34.46,
+   "end": 34.76
+  },
+  {
+   "w": "entró",
+   "start": 34.76,
+   "end": 35.24
+  },
+  {
+   "w": "al",
+   "start": 35.24,
+   "end": 35.32
+  },
+  {
+   "w": "fideicomiso,",
+   "start": 35.32,
+   "end": 36.04
+  },
+  {
+   "w": "mira",
+   "start": 36.04,
+   "end": 36.42
+  },
+  {
+   "w": "el",
+   "start": 36.42,
+   "end": 36.56
+  },
+  {
+   "w": "contrato",
+   "start": 36.56,
+   "end": 37.14
+  },
+  {
+   "w": "y",
+   "start": 37.14,
+   "end": 37.28
+  },
+  {
+   "w": "mira",
+   "start": 37.28,
+   "end": 37.5
+  },
+  {
+   "w": "qué",
+   "start": 37.5,
+   "end": 37.72
+  },
+  {
+   "w": "pagos",
+   "start": 37.72,
+   "end": 38.26
+  },
+  {
+   "w": "puede",
+   "start": 38.26,
+   "end": 38.5
+  },
+  {
+   "w": "hacer",
+   "start": 38.5,
+   "end": 38.74
+  },
+  {
+   "w": "la",
+   "start": 38.74,
+   "end": 38.92
+  },
+  {
+   "w": "fiduciaria",
+   "start": 38.92,
+   "end": 39.5
+  },
+  {
+   "w": "con",
+   "start": 39.5,
+   "end": 39.9
+  },
+  {
+   "w": "ese",
+   "start": 39.9,
+   "end": 40.16
+  },
+  {
+   "w": "dinero.",
+   "start": 40.16,
+   "end": 40.42
+  }
+ ]
+}
