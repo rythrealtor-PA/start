@@ -1,0 +1,11 @@
+[00:00.0 - 00:02.5] Can you buy a house in the Poconos with 0% down?
+[00:02.6 - 00:03.8] For a lot of people, yes.
+[00:04.0 - 00:04.9] Do you need to be a farmer?
+[00:05.2 - 00:08.4] No, it's a USDA loan, but it's for regular homes.
+[00:08.6 - 00:09.9] Does it work in Monroe County?
+[00:10.1 - 00:12.6] In most of it, yes, but every address has to be checked.
+[00:12.8 - 00:13.4] Is there a limit?
+[00:13.6 - 00:15.1] Yes, and is your household income?
+[00:15.4 - 00:17.2] And that's the part that surprised people.
+[00:17.4 - 00:19.1] If you want me to check an exact address,
+[00:19.2 - 00:21.3] comment 0% and send me the address.

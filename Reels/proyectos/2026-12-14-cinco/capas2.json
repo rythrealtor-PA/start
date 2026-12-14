@@ -1,0 +1,111 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "hook-lado",
+   "start": 0.0,
+   "end": 2.55,
+   "y": 430,
+   "min_top": 250,
+   "front": true,
+   "stagger": 0.08,
+   "lines": [
+    {
+     "t": "this program",
+     "font": "serif",
+     "color": "#8C5E0E",
+     "size": 72,
+     "dx": 200
+    },
+    {
+     "t": "0%",
+     "font": "heavy",
+     "color": "#161616",
+     "size": 165,
+     "dx": 200
+    },
+    {
+     "t": "DOWN",
+     "font": "heavy",
+     "color": "#161616",
+     "size": 112,
+     "dx": 200
+    }
+   ]
+  },
+  {
+   "style": "hook-lado",
+   "start": 2.62,
+   "end": 6.05,
+   "y": 430,
+   "min_top": 250,
+   "front": true,
+   "stagger": 0.08,
+   "lines": [
+    {
+     "t": "and this one",
+     "font": "serif",
+     "color": "#8C5E0E",
+     "size": 72,
+     "dx": -150
+    },
+    {
+     "count": 20000,
+     "fmt": "${:,}",
+     "font": "heavy",
+     "color": "#161616",
+     "max_size": 112,
+     "count_delay": 1.4,
+     "count_time": 0.9,
+     "dx": -150
+    },
+    {
+     "t": "to help you close",
+     "font": "serif",
+     "color": "#8C5E0E",
+     "size": 60,
+     "dx": -150
+    }
+   ]
+  },
+  {
+   "style": "1-three-behind",
+   "layout": "row",
+   "start": 9.1,
+   "end": 11.62,
+   "overlap": 150,
+   "stagger": 0.15,
+   "in": 0.4,
+   "out": 0.3,
+   "lines": [
+    {
+     "image": "img/p3_phfa.jpg",
+     "width": 330,
+     "height": 257,
+     "border": 8,
+     "rotate": -6,
+     "x": 235,
+     "dy": 10
+    },
+    {
+     "image": "img/p2_usda.jpg",
+     "width": 330,
+     "height": 257,
+     "border": 8,
+     "rotate": 3,
+     "x": 540,
+     "dy": -90
+    },
+    {
+     "image": "img/p1_monroe.jpg",
+     "width": 330,
+     "height": 257,
+     "border": 8,
+     "rotate": 6,
+     "x": 830,
+     "dy": 20
+    }
+   ]
+  }
+ ]
+}
