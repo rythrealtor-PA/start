@@ -31,23 +31,28 @@ Sounds like a lot? Let your realtor do the work with the township, the HOA and t
 [ESCENA 9]
 Comment RENT and I'll help you check a house before you buy.
 
-## Scenes: visual + on-screen text
-Style line (paste it at the end of each prompt):
-`whiteboard animation style, black marker line drawing on a clean white board, simple cute characters, a few touches of green, a hand with a marker finishing the drawing, vertical 9:16`
+## Scenes: simple visual prompts (for a basic AI)
+Rules for every image:
+- Make the images WITHOUT text. Add all words later in CapCut, because basic AI misspells words.
+- Every prompt starts with the "BOARD" description so all scenes match.
 
-| # | Visual (what gets drawn) | On-screen text | Image prompt |
+BOARD = A simple drawing made with a black marker on a white board. Thin black lines, plain white background. Only a few small parts are colored green or red. Cute and simple, like a children's book. People are simple cartoon people with round heads and dot eyes. No text.
+
+| # | Image prompt | Simple movement | Text to add in editing |
 |---|---|---|---|
-| 1 | Cabin with an "AIRBNB?" sign and a big red X | ANY HOUSE? ❌ | Small cabin with a sign "Airbnb?" and a big red X next to it |
-| 2 | Happy person with phone "1st booking 🎉"; an envelope labeled TOWNSHIP flies in, face drops | 😬 | Happy person holding a phone with a party icon, an envelope labeled "Township" flying in |
-| 3 | Map split into zones: some ✅, some ❌ | 1. TOWNSHIP & ZONING | Simple map split into zones, some with check marks, some with X marks |
-| 4 | Person throwing confetti; neighbor shows up with a thick "HOA RULES" book | 🎉 → 📕 | Person celebrating with confetti, a neighbor holding a thick book labeled "HOA Rules" |
-| 5 | Open book, "No short-term rentals" underlined | 2. HOA | Open rule book with one line underlined |
-| 6 | Application form, inspector with clipboard, smoke detector | 3. PERMIT | Application form, inspector with a clipboard, smoke detector icon |
-| 7 | Dream bubble with $$$ crossed out; next to it real papers with a chart | 4. REAL INCOME RECORDS | Thought bubble with dollar signs crossed out, next to a stack of real papers with a small bar chart |
-| 8 | Realtor with 3 arrows to: Township, HOA, Owner | LET YOUR REALTOR DO IT | Realtor in the center with arrows to three boxes: Township, HOA, Owner |
-| 9 | Ashwood logo + "Comment RENT" | COMMENT "RENT" | Ashwood logo with a speech bubble |
+| 1 | BOARD. In the center, a small cabin: a square house with a triangle roof, one door, one window and a chimney. Next to the cabin, a blank sign on a wooden stick. On the right, a big red X. | The lines draw themselves, then the red X appears. | AIRBNB? / ANY HOUSE? ❌ |
+| 2a | BOARD. A happy person with a big smile on the left, holding a phone up. Small green confetti pieces around the phone. | Confetti pops around the phone. | 1ST BOOKING 🎉 |
+| 2b | BOARD. The same person, now with a worried face and a sweat drop on the head, holding an open letter with both hands. An empty envelope is on the floor. | An envelope flies in from the right, then the face changes to worried. | TOWNSHIP 😬 |
+| 3 | BOARD. A big square map in the center, split into 4 smaller squares with black lines. A tiny house is drawn in each square. Two squares have a green check mark. Two squares have a red X. | The check marks and X marks appear one by one. | 1. TOWNSHIP & ZONING |
+| 4 | BOARD. On the left, the happy person jumping with arms up and green confetti around. On the right, another person (the neighbor) walking in and holding a very thick book with both hands. | The neighbor walks in from the right. | 🎉 → HOA RULES 📕 |
+| 5 | BOARD. A big open book in the center. Both pages have many short gray lines that look like text. One line in the middle of the right page is underlined in red. | The red underline draws from left to right. | 2. HOA — "No short-term rentals" |
+| 6 | BOARD. Three things in a row. Left: a paper form with lines, small boxes and a pen. Middle: a person with a cap holding a clipboard. Right: a round smoke detector on a ceiling with small lines around it. | Each thing appears one by one, left to right. | 3. PERMIT |
+| 7 | BOARD. On the left, a cloud-shaped thought bubble with three green dollar signs inside and a big red X over it. On the right, a neat stack of papers; the top paper has a small bar chart with 3 bars. | The red X draws over the bubble, then the papers appear. | 4. REAL INCOME RECORDS / Not the dream numbers |
+| 8 | BOARD. In the center, a smiling person in a suit (the realtor). Three arrows go out from the realtor. Arrow 1 goes up-left to a building with columns. Arrow 2 goes up-right to a group of 3 small houses. Arrow 3 goes down to a person holding a big key. | The three arrows draw out one by one. | TOWNSHIP / HOA / OWNER — LET YOUR REALTOR DO IT |
+| 9 | BOARD. An empty white space in the center for the logo, and a simple empty speech bubble on the right. (Put the real Ashwood logo in the center during editing.) | The speech bubble pops in. | COMMENT "RENT" |
 
 ## Notes
+- If the AI adds colors everywhere, add: `only black lines on white, very little color`.
 - Rules change by township. The video never says a specific place allows it, so there's nothing to fact-check per township.
 - Don't promise income or rental numbers.
 - Caption: Thinking about buying a Poconos rental? 🏡 Check these 4 things BEFORE you buy. Comment RENT and I'll help you check a house.
