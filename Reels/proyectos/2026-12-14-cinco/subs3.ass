@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,90,140,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.30,0:00:04.42,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}They{\r} can matter a
+Dialogue: 0,0:00:04.42,0:00:04.60,Caption,,0,0,0,,{\an5\pos(540,1330)}They {\c&H004BB0E8}can{\r} matter a
+Dialogue: 0,0:00:04.60,0:00:04.84,Caption,,0,0,0,,{\an5\pos(540,1330)}They can {\c&H004BB0E8}matter{\r} a
+Dialogue: 0,0:00:04.84,0:00:04.98,Caption,,0,0,0,,{\an5\pos(540,1330)}They can matter {\c&H004BB0E8}a{\r}
+Dialogue: 0,0:00:04.98,0:00:05.20,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lot{\r} when you file
+Dialogue: 0,0:00:05.20,0:00:05.40,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lot{\r} {\c&H004BB0E8}when{\r} you file
+Dialogue: 0,0:00:05.40,0:00:05.54,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lot{\r} when {\c&H004BB0E8}you{\r} file
+Dialogue: 0,0:00:05.54,0:00:05.84,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lot{\r} when you {\c&H004BB0E8}file{\r}
+Dialogue: 0,0:00:05.84,0:00:06.10,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}your{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}taxes.{\r}
+Dialogue: 0,0:00:06.10,0:00:06.63,Caption,,0,0,0,,{\an5\pos(540,1330)}your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}taxes.{\r}
+Dialogue: 0,0:00:08.76,0:00:09.00,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}It{\r} shows what you
+Dialogue: 0,0:00:09.00,0:00:09.30,Caption,,0,0,0,,{\an5\pos(540,1330)}It {\c&H004BB0E8}shows{\r} what you
+Dialogue: 0,0:00:09.30,0:00:09.86,Caption,,0,0,0,,{\an5\pos(540,1330)}It shows {\c&H004BB0E8}what{\r} you
+Dialogue: 0,0:00:09.86,0:00:10.04,Caption,,0,0,0,,{\an5\pos(540,1330)}It shows what {\c&H004BB0E8}you{\r}
+Dialogue: 0,0:00:10.04,0:00:10.40,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}paid{\r} at closing.
+Dialogue: 0,0:00:10.40,0:00:10.62,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}paid{\r} {\c&H004BB0E8}at{\r} closing.
+Dialogue: 0,0:00:10.62,0:00:11.15,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}paid{\r} at {\c&H004BB0E8}closing.{\r}
+Dialogue: 0,0:00:13.26,0:00:13.44,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}Your{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lender{\r} usually sends
+Dialogue: 0,0:00:13.44,0:00:13.80,Caption,,0,0,0,,{\an5\pos(540,1330)}Your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lender{\r} usually sends
+Dialogue: 0,0:00:13.80,0:00:14.14,Caption,,0,0,0,,{\an5\pos(540,1330)}Your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lender{\r} {\c&H004BB0E8}usually{\r} sends
+Dialogue: 0,0:00:14.14,0:00:14.62,Caption,,0,0,0,,{\an5\pos(540,1330)}Your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}lender{\r} usually {\c&H004BB0E8}sends{\r}
+Dialogue: 0,0:00:14.62,0:00:14.86,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}it{\r} in {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}January.{\r}
+Dialogue: 0,0:00:14.86,0:00:15.14,Caption,,0,0,0,,{\an5\pos(540,1330)}it {\c&H004BB0E8}in{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}January.{\r}
+Dialogue: 0,0:00:15.14,0:00:15.67,Caption,,0,0,0,,{\an5\pos(540,1330)}it in {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}January.{\r}
+Dialogue: 0,0:00:17.64,0:00:17.80,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}I{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}always{\r} suggest my
+Dialogue: 0,0:00:17.80,0:00:18.12,Caption,,0,0,0,,{\an5\pos(540,1330)}I {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}always{\r} suggest my
+Dialogue: 0,0:00:18.12,0:00:18.46,Caption,,0,0,0,,{\an5\pos(540,1330)}I {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}always{\r} {\c&H004BB0E8}suggest{\r} my
+Dialogue: 0,0:00:18.46,0:00:18.76,Caption,,0,0,0,,{\an5\pos(540,1330)}I {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}always{\r} suggest {\c&H004BB0E8}my{\r}
+Dialogue: 0,0:00:18.76,0:00:19.12,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}clients{\r} to show these
+Dialogue: 0,0:00:19.12,0:00:19.30,Caption,,0,0,0,,{\an5\pos(540,1330)}clients {\c&H004BB0E8}to{\r} show these
+Dialogue: 0,0:00:19.30,0:00:19.52,Caption,,0,0,0,,{\an5\pos(540,1330)}clients to {\c&H004BB0E8}show{\r} these
+Dialogue: 0,0:00:19.52,0:00:19.76,Caption,,0,0,0,,{\an5\pos(540,1330)}clients to show {\c&H004BB0E8}these{\r}
+Dialogue: 0,0:00:19.76,0:00:20.16,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}papers{\r} to your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}tax{\r}
+Dialogue: 0,0:00:20.16,0:00:20.36,Caption,,0,0,0,,{\an5\pos(540,1330)}papers {\c&H004BB0E8}to{\r} your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}tax{\r}
+Dialogue: 0,0:00:20.36,0:00:20.54,Caption,,0,0,0,,{\an5\pos(540,1330)}papers to {\c&H004BB0E8}your{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}tax{\r}
+Dialogue: 0,0:00:20.54,0:00:20.82,Caption,,0,0,0,,{\an5\pos(540,1330)}papers to your {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}tax{\r}
+Dialogue: 0,0:00:20.82,0:00:21.60,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}professional.{\r}
+Dialogue: 0,0:00:21.60,0:00:21.94,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}Save{\r} this and send
+Dialogue: 0,0:00:21.94,0:00:22.12,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}Save{\r} {\c&H004BB0E8}this{\r} and send
+Dialogue: 0,0:00:22.12,0:00:22.34,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}Save{\r} this {\c&H004BB0E8}and{\r} send
+Dialogue: 0,0:00:22.34,0:00:22.64,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}Save{\r} this and {\c&H004BB0E8}send{\r}
+Dialogue: 0,0:00:22.64,0:00:22.76,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}it{\r} to a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}friend{\r}
+Dialogue: 0,0:00:22.76,0:00:22.88,Caption,,0,0,0,,{\an5\pos(540,1330)}it {\c&H004BB0E8}to{\r} a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}friend{\r}
+Dialogue: 0,0:00:22.88,0:00:22.96,Caption,,0,0,0,,{\an5\pos(540,1330)}it to {\c&H004BB0E8}a{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}friend{\r}
+Dialogue: 0,0:00:22.96,0:00:23.20,Caption,,0,0,0,,{\an5\pos(540,1330)}it to a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}friend{\r}
+Dialogue: 0,0:00:23.20,0:00:23.36,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}who{\r} just bought a
+Dialogue: 0,0:00:23.36,0:00:23.50,Caption,,0,0,0,,{\an5\pos(540,1330)}who {\c&H004BB0E8}just{\r} bought a
+Dialogue: 0,0:00:23.50,0:00:23.70,Caption,,0,0,0,,{\an5\pos(540,1330)}who just {\c&H004BB0E8}bought{\r} a
+Dialogue: 0,0:00:23.70,0:00:23.78,Caption,,0,0,0,,{\an5\pos(540,1330)}who just bought {\c&H004BB0E8}a{\r}
+Dialogue: 0,0:00:23.78,0:00:24.15,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}house.{\r}

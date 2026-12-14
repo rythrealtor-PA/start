@@ -1,0 +1,23 @@
+{
+ "blocks": [],
+ "titles": [
+  {
+   "text": "they count as a first-time homebuyer",
+   "big": "first-time",
+   "start": 0.0,
+   "end": 4.27,
+   "y": 455,
+   "size": 175,
+   "size_small": 72,
+   "max_w": 760,
+   "grad": [
+    "#D08C00",
+    "#FFE07A"
+   ],
+   "pulses": [
+    1.58
+   ],
+   "drop": 240
+  }
+ ]
+}

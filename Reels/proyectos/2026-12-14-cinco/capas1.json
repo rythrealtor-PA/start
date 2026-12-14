@@ -1,0 +1,30 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "2-texto-grande-detras",
+   "start": 7.2,
+   "end": 8.62,
+   "overlap": 60,
+   "min_top": 250,
+   "gap": -45,
+   "hide_captions": true,
+   "lines": [
+    {
+     "t": "in the last",
+     "font": "serif",
+     "color": "#8C5E0E",
+     "size": 78,
+     "dx": -60
+    },
+    {
+     "t": "3 YEARS",
+     "font": "heavy",
+     "color": "#161616",
+     "fit": true,
+     "max_size": 165
+    }
+   ]
+  }
+ ]
+}

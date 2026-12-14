@@ -36,6 +36,7 @@ REELS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F_WORD = os.path.join(REELS, "marca/fuentes/Poppins-Black.ttf")
 F_HEAD = os.path.join(REELS, "marca/fuentes/Montserrat-ExtraBold.ttf")
 WHITE, YELLOW = (255, 255, 255), (238, 203, 74)
+ACCENT = [YELLOW]     # color de las palabras clave; el spec puede cambiarlo con "accent": "#3EE0C8" (verde agua)
 # fuente del título: Clash Display si está en marca/fuentes (Fontshare), si no Inter Display (muy parecida, sin remates)
 _TCANDS = [os.path.join(REELS, "marca/fuentes", n) for n in ("ClashDisplay-Semibold.otf", "ClashDisplay-Bold.otf",
            "ClashDisplay-Semibold.ttf", "ClashDisplay-Bold.ttf")] + \
@@ -109,7 +110,7 @@ def _layout(b):
             for t, c, at in line:
                 big = c == "y"
                 sz = size_y if big else size_w
-                im, w, asc = word_img(t, sz, YELLOW if big else WHITE, -0.055 if big else -0.045)
+                im, w, asc = word_img(t, sz, ACCENT[0] if big else WHITE, -0.055 if big else -0.045)
                 items.append(dict(im=im, w=w, asc=asc, sz=sz, at=at))
             gap = size_y * 0.16
             lw = sum(i["w"] for i in items) + gap * (len(items) - 1)
@@ -151,6 +152,10 @@ def _font_title():
     return g[0] if g else F_WORD
 
 
+def hex2rgb(h):
+    h = h.lstrip("#"); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
 def _norm(w):
     w = unicodedata.normalize("NFD", w.lower()); w = "".join(c for c in w if unicodedata.category(c) != "Mn")
     return re.sub(r"[^a-z0-9$%]", "", w)
@@ -173,14 +178,15 @@ def title_img(tt):
     bi = bi[0] if bi else 0; nb = len(big.split())
     before, bigw, after = " ".join(words[:bi]), " ".join(words[bi:bi + nb]), " ".join(words[bi + nb:])
     if tt.get("upper", True): bigw = bigw.upper()
-    size = tt.get("size", 170)
-    while True:  # zona segura: máx 900 px de ancho
+    size = tt.get("size", 170); mw = tt.get("max_w", MAXW)
+    while True:  # zona segura: máx 900 px de ancho (o "max_w")
         fb = ImageFont.truetype(ff, int(size)); m = _txt(bigw, fb, None, -0.02 * size)
-        if m.size[0] <= MAXW or size < 60: break
+        if m.size[0] <= mw or size < 60: break
         size *= 0.95
     # degradado horizontal: amarillo fuerte en las puntas, casi blanco en el medio
+    edge, mid = (hex2rgb(tt["grad"][0]), hex2rgb(tt["grad"][1])) if tt.get("grad") else (GRAD_EDGE, GRAD_MID)
     w, h = m.size; xs = np.abs(np.linspace(-1, 1, w)) ** 1.5
-    cols = np.array(GRAD_MID)[None, :] * (1 - xs[:, None]) + np.array(GRAD_EDGE)[None, :] * xs[:, None]
+    cols = np.array(mid)[None, :] * (1 - xs[:, None]) + np.array(edge)[None, :] * xs[:, None]
     vy = np.linspace(1.0, 0.93, h)[:, None, None]  # un toque más cálido abajo para dar cuerpo
     rgb = np.clip(cols[None, :, :] * vy, 0, 255).astype(np.uint8)
     bigim = Image.fromarray(np.dstack([rgb, np.array(m)[:, :, None]]).astype(np.uint8), "RGBA")
@@ -245,8 +251,12 @@ def draw_titles(lay, t, titles):
         dt = t - tt["start"]; im = tt["img"]
         a = min(1.0, dt / 0.08) * min(1.0, max(0.0, (tt["end"] - t) / 0.15))
         if a < 1: im = im.copy(); im.putalpha(im.split()[3].point(lambda v: int(v * a)))
-        y = tt.get("y", 1080) - tt["img"].size[1] / 2 + bounce(dt, tt.get("drop", 240))
-        lay.alpha_composite(im, ((W - im.size[0]) // 2, int(y)))
+        sc = 1.0
+        for pt in tt.get("pulses", []):   # "pulso": crece un poco y regresa cuando se dice la palabra
+            if 0 <= t - pt < 0.4: sc = max(sc, 1 + 0.12 * math.sin(math.pi * (t - pt) / 0.4))
+        if sc != 1.0: im = im.resize((int(im.size[0] * sc), int(im.size[1] * sc)), Image.BICUBIC)
+        cy = tt.get("y", 1080) + bounce(dt, tt.get("drop", 240))
+        lay.alpha_composite(im, ((W - im.size[0]) // 2, int(cy - im.size[1] / 2)))
 
 
 def ease_out(x): return 1 - (1 - x) ** 3
@@ -287,6 +297,7 @@ def main():
     ap.add_argument("--words-out", help="escribe palabras.json sin las palabras del título (para captions.py)")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
+    if spec.get("accent"): ACCENT[0] = hex2rgb(spec["accent"])
     words = json.load(open(a.words)) if a.words else None
     titles = spec.get("titles", [])
     resolve_titles(titles, words)

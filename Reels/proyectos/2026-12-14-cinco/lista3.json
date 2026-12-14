@@ -1,0 +1,22 @@
+{
+ "x": 150,
+ "y": 290,
+ "dy": 104,
+ "end": 21.5,
+ "size": 50,
+ "badge": "#E8B04B",
+ "items": [
+  {
+   "t": "Closing disclosure",
+   "at": 6.78
+  },
+  {
+   "t": "Mortgage interest form",
+   "at": 11.26
+  },
+  {
+   "t": "Property tax bills",
+   "at": 15.74
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,90,140,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.16,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}People{\r} don't {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}understand{\r}
+Dialogue: 0,0:00:00.16,0:00:00.40,Caption,,0,0,0,,{\an5\pos(540,1330)}People {\c&H004BB0E8}don't{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}understand{\r}
+Dialogue: 0,0:00:00.40,0:00:00.87,Caption,,0,0,0,,{\an5\pos(540,1330)}People don't {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}understand{\r}
+Dialogue: 0,0:00:02.46,0:00:02.74,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}even{\r} if they own
+Dialogue: 0,0:00:02.74,0:00:02.90,Caption,,0,0,0,,{\an5\pos(540,1330)}even {\c&H004BB0E8}if{\r} they own
+Dialogue: 0,0:00:02.90,0:00:03.04,Caption,,0,0,0,,{\an5\pos(540,1330)}even if {\c&H004BB0E8}they{\r} own
+Dialogue: 0,0:00:03.04,0:00:03.34,Caption,,0,0,0,,{\an5\pos(540,1330)}even if they {\c&H004BB0E8}own{\r}
+Dialogue: 0,0:00:03.34,0:00:03.48,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}a{\r} house {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}before.{\r}
+Dialogue: 0,0:00:03.48,0:00:03.72,Caption,,0,0,0,,{\an5\pos(540,1330)}a {\c&H004BB0E8}house{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}before.{\r}
+Dialogue: 0,0:00:03.72,0:00:04.15,Caption,,0,0,0,,{\an5\pos(540,1330)}a house {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}before.{\r}
+Dialogue: 0,0:00:06.13,0:00:06.20,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}that{\r} you haven't owned
+Dialogue: 0,0:00:06.20,0:00:06.40,Caption,,0,0,0,,{\an5\pos(540,1330)}that {\c&H004BB0E8}you{\r} haven't owned
+Dialogue: 0,0:00:06.40,0:00:06.72,Caption,,0,0,0,,{\an5\pos(540,1330)}that you {\c&H004BB0E8}haven't{\r} owned
+Dialogue: 0,0:00:06.72,0:00:06.86,Caption,,0,0,0,,{\an5\pos(540,1330)}that you haven't {\c&H004BB0E8}owned{\r}
+Dialogue: 0,0:00:06.86,0:00:06.98,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}a{\r} home
+Dialogue: 0,0:00:06.98,0:00:07.39,Caption,,0,0,0,,{\an5\pos(540,1330)}a {\c&H004BB0E8}home{\r}
+Dialogue: 0,0:00:08.74,0:00:08.88,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}So{\r} if you {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}sold{\r}
+Dialogue: 0,0:00:08.88,0:00:09.00,Caption,,0,0,0,,{\an5\pos(540,1330)}So {\c&H004BB0E8}if{\r} you {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}sold{\r}
+Dialogue: 0,0:00:09.00,0:00:09.16,Caption,,0,0,0,,{\an5\pos(540,1330)}So if {\c&H004BB0E8}you{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}sold{\r}
+Dialogue: 0,0:00:09.16,0:00:09.40,Caption,,0,0,0,,{\an5\pos(540,1330)}So if you {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}sold{\r}
+Dialogue: 0,0:00:09.40,0:00:09.54,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}your{\r} house and you've
+Dialogue: 0,0:00:09.54,0:00:09.86,Caption,,0,0,0,,{\an5\pos(540,1330)}your {\c&H004BB0E8}house{\r} and you've
+Dialogue: 0,0:00:09.86,0:00:10.04,Caption,,0,0,0,,{\an5\pos(540,1330)}your house {\c&H004BB0E8}and{\r} you've
+Dialogue: 0,0:00:10.04,0:00:10.20,Caption,,0,0,0,,{\an5\pos(540,1330)}your house and {\c&H004BB0E8}you've{\r}
+Dialogue: 0,0:00:10.20,0:00:10.30,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}been{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}renting{\r} since {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}2023,{\r}
+Dialogue: 0,0:00:10.30,0:00:10.58,Caption,,0,0,0,,{\an5\pos(540,1330)}been {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}renting{\r} since {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}2023,{\r}
+Dialogue: 0,0:00:10.58,0:00:10.76,Caption,,0,0,0,,{\an5\pos(540,1330)}been {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}renting{\r} {\c&H004BB0E8}since{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}2023,{\r}
+Dialogue: 0,0:00:10.76,0:00:11.52,Caption,,0,0,0,,{\an5\pos(540,1330)}been {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}renting{\r} since {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}2023,{\r}
+Dialogue: 0,0:00:11.52,0:00:11.86,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}you{\r} might {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}qualify{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}again.{\r}
+Dialogue: 0,0:00:11.86,0:00:12.02,Caption,,0,0,0,,{\an5\pos(540,1330)}you {\c&H004BB0E8}might{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}qualify{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}again.{\r}
+Dialogue: 0,0:00:12.02,0:00:12.38,Caption,,0,0,0,,{\an5\pos(540,1330)}you might {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}qualify{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}again.{\r}
+Dialogue: 0,0:00:12.38,0:00:12.98,Caption,,0,0,0,,{\an5\pos(540,1330)}you might {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}qualify{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}again.{\r}
+Dialogue: 0,0:00:12.98,0:00:13.32,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}And{\r} that can open
+Dialogue: 0,0:00:13.32,0:00:13.56,Caption,,0,0,0,,{\an5\pos(540,1330)}And {\c&H004BB0E8}that{\r} can open
+Dialogue: 0,0:00:13.56,0:00:13.78,Caption,,0,0,0,,{\an5\pos(540,1330)}And that {\c&H004BB0E8}can{\r} open
+Dialogue: 0,0:00:13.78,0:00:13.98,Caption,,0,0,0,,{\an5\pos(540,1330)}And that can {\c&H004BB0E8}open{\r}
+Dialogue: 0,0:00:13.98,0:00:14.14,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}the{\r} door to many
+Dialogue: 0,0:00:14.14,0:00:14.38,Caption,,0,0,0,,{\an5\pos(540,1330)}the {\c&H004BB0E8}door{\r} to many
+Dialogue: 0,0:00:14.38,0:00:14.62,Caption,,0,0,0,,{\an5\pos(540,1330)}the door {\c&H004BB0E8}to{\r} many
+Dialogue: 0,0:00:14.62,0:00:14.86,Caption,,0,0,0,,{\an5\pos(540,1330)}the door to {\c&H004BB0E8}many{\r}
+Dialogue: 0,0:00:14.86,0:00:15.36,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}programs{\r} that can help
+Dialogue: 0,0:00:15.36,0:00:15.64,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}programs{\r} {\c&H004BB0E8}that{\r} can help
+Dialogue: 0,0:00:15.64,0:00:15.74,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}programs{\r} that {\c&H004BB0E8}can{\r} help
+Dialogue: 0,0:00:15.74,0:00:16.02,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}programs{\r} that can {\c&H004BB0E8}help{\r}
+Dialogue: 0,0:00:16.02,0:00:16.18,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}you{\r} with the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}down{\r}
+Dialogue: 0,0:00:16.18,0:00:16.34,Caption,,0,0,0,,{\an5\pos(540,1330)}you {\c&H004BB0E8}with{\r} the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}down{\r}
+Dialogue: 0,0:00:16.34,0:00:16.44,Caption,,0,0,0,,{\an5\pos(540,1330)}you with {\c&H004BB0E8}the{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}down{\r}
+Dialogue: 0,0:00:16.44,0:00:16.60,Caption,,0,0,0,,{\an5\pos(540,1330)}you with the {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}down{\r}
+Dialogue: 0,0:00:16.60,0:00:16.92,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}payment{\r} or {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}cost.{\r}
+Dialogue: 0,0:00:16.92,0:00:17.28,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}payment{\r} {\c&H004BB0E8}or{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}cost.{\r}
+Dialogue: 0,0:00:17.28,0:00:17.60,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}payment{\r} or {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}cost.{\r}
+Dialogue: 0,0:00:17.60,0:00:18.09,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}payment{\r} or {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}closing{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}cost.{\r}
+Dialogue: 0,0:00:18.28,0:00:18.56,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}Not{\r} sure if you
+Dialogue: 0,0:00:18.56,0:00:18.86,Caption,,0,0,0,,{\an5\pos(540,1330)}Not {\c&H004BB0E8}sure{\r} if you
+Dialogue: 0,0:00:18.86,0:00:19.08,Caption,,0,0,0,,{\an5\pos(540,1330)}Not sure {\c&H004BB0E8}if{\r} you
+Dialogue: 0,0:00:19.08,0:00:19.20,Caption,,0,0,0,,{\an5\pos(540,1330)}Not sure if {\c&H004BB0E8}you{\r}
+Dialogue: 0,0:00:19.20,0:00:19.70,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}count?{\r}
+Dialogue: 0,0:00:19.70,0:00:20.04,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}Send{\r} us a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}message{\r}
+Dialogue: 0,0:00:20.04,0:00:20.24,Caption,,0,0,0,,{\an5\pos(540,1330)}Send {\c&H004BB0E8}us{\r} a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}message{\r}
+Dialogue: 0,0:00:20.24,0:00:20.36,Caption,,0,0,0,,{\an5\pos(540,1330)}Send us {\c&H004BB0E8}a{\r} {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}message{\r}
+Dialogue: 0,0:00:20.36,0:00:20.66,Caption,,0,0,0,,{\an5\pos(540,1330)}Send us a {\fnPlayfair Display\c&H004BB0E8\fscx118\fscy118}message{\r}
+Dialogue: 0,0:00:20.66,0:00:20.92,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}so{\r} we can help
+Dialogue: 0,0:00:20.92,0:00:21.08,Caption,,0,0,0,,{\an5\pos(540,1330)}so {\c&H004BB0E8}we{\r} can help
+Dialogue: 0,0:00:21.08,0:00:21.22,Caption,,0,0,0,,{\an5\pos(540,1330)}so we {\c&H004BB0E8}can{\r} help
+Dialogue: 0,0:00:21.22,0:00:21.48,Caption,,0,0,0,,{\an5\pos(540,1330)}so we can {\c&H004BB0E8}help{\r}
+Dialogue: 0,0:00:21.48,0:00:21.83,Caption,,0,0,0,,{\an5\pos(540,1330)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H004BB0E8}you.{\r}

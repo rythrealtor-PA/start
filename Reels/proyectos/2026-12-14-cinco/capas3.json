@@ -1,0 +1,95 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "7-atras",
+   "start": 0.0,
+   "end": 1.25,
+   "overlap": 55,
+   "min_top": 250,
+   "gap": -95,
+   "in": 0.22,
+   "out": 0.15,
+   "stagger": 0.05,
+   "lines": [
+    {
+     "t": "bought a home",
+     "font": "sans_bold",
+     "color": "#161616",
+     "size": 72,
+     "shadow": 0.15,
+     "dx": -110
+    },
+    {
+     "t": "this year?",
+     "font": "didone_italic",
+     "gradient": [
+      "#6E1E3A",
+      "#E36A3F"
+     ],
+     "size": 175,
+     "opacity": 0.95,
+     "shadow": 0,
+     "dx": 30
+    }
+   ]
+  },
+  {
+   "style": "6-palabra-del-medio",
+   "start": 1.28,
+   "end": 4.2,
+   "front": true,
+   "y": 1300,
+   "gap": -45,
+   "stagger": 0.24,
+   "in": 0.28,
+   "lines": [
+    {
+     "t": "Don't",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 120,
+     "shadow": 0.45,
+     "dx": -90
+    },
+    {
+     "t": "throw away",
+     "font": "didone",
+     "gradient": [
+      "#F6C453",
+      "#E8743B"
+     ],
+     "size": 150,
+     "opacity": 0.95,
+     "shadow": 0.25
+    },
+    {
+     "t": "these papers",
+     "font": "didone",
+     "color": "#FFFFFF",
+     "size": 82,
+     "shadow": 0.45,
+     "dx": 90
+    }
+   ]
+  },
+  {
+   "style": "6b",
+   "start": 3.0,
+   "end": 4.2,
+   "front": true,
+   "y": 1530,
+   "in": 0.22,
+   "lines": [
+    {
+     "t": "before TAX TIME",
+     "font": "sans_bold",
+     "color": "#FFFFFF",
+     "size": 62,
+     "shadow": 0.5,
+     "dx": 90
+    }
+   ]
+  }
+ ]
+}

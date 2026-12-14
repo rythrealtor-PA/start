@@ -41,3 +41,10 @@
 - 2026-12-10 · Nuevo "title degradado" en Bere edit (9b): título grande con degradado amarillo→blanco, rebote al entrar, y sus palabras se quitan de los subtítulos. Clash Display no se puede bajar en la nube (Fontshare bloqueado): usar Inter Display ExtraBold hasta que manden el .otf.
 - 2026-12-10 · La usuaria pidió que los subtítulos queden SIEMPRE dentro de la zona segura de Reels/TikTok (botones no deben tapar texto) y "no cometer errores": usar `"safe"` en bere.py y correr verificar.py (0 cuadros fuera) antes de entregar.
 - 2026-12-11 · Wikimedia volvió a dar 429 (y thumb.wikimedia.org está bloqueado). Las imágenes de fondo se generaron con Gemini por Composio (~$0.06 c/u, 2K, sin texto ni caras). Oscurecer la parte de arriba de la imagen para que el texto blanco/amarillo se lea. Entrada izquierda→derecha: deslizar solo 10 px (con 45 px pisaba la palabra anterior).
+
+## 2026-12-14 · 4 videos Ashwood (USDA, wire fraud, papeles de impuestos, first-time homebuyer)
+- Variar el hook entre videos del mismo lote: title degradado (verde agua en el Bere, dorado en el normal), texto detrás de la cabeza + tarjeta "1 behind", estilo 7 atrás + estilo 6 adelante, 3 behind.
+- Tarjeta de email falsa (genérica, sin marcas) dibujada con PIL en vez de imagen con IA: el texto sale legible y no cuesta nada (`tarjeta_email.py`).
+- Degradado vino→naranja no se lee sobre el polo azul marino: adelante del pecho usar dorado→naranja.
+- Título detrás de la cabeza: `overlap` ~40 con palabras grandes; con 105 la cabeza tapaba la mitad de "HOLIDAYS?".
+- `words_without_titles` quita palabras repetidas ("they", "a") fuera de la frase del título: mejor quitar por rango de tiempo en el armar*.py.

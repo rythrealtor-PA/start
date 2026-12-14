@@ -1,0 +1,54 @@
+{
+ "max_width": 760,
+ "overlays": [
+  {
+   "style": "5-titulo-detras",
+   "start": 0.0,
+   "end": 1.7,
+   "overlap": 40,
+   "min_top": 250,
+   "gap": -40,
+   "in": 0.25,
+   "out": 0.18,
+   "lines": [
+    {
+     "t": "closing on a house before",
+     "font": "serif",
+     "color": "#0B6E63",
+     "fit": true,
+     "max_size": 70
+    },
+    {
+     "t": "HOLIDAYS?",
+     "font": "heavy",
+     "gradient": [
+      "#0B6E63",
+      "#1DBFA8"
+     ],
+     "fit": true,
+     "max_size": 165,
+     "shadow": 0.3
+    }
+   ]
+  },
+  {
+   "style": "3-one-behind",
+   "start": 2.3,
+   "end": 4.95,
+   "overlap": 150,
+   "min_top": 250,
+   "in": 0.35,
+   "out": 0.3,
+   "lines": [
+    {
+     "image": "img/email.png",
+     "width": 720,
+     "border": 0,
+     "radius": 30,
+     "rotate": -3,
+     "shadow": 0.45
+    }
+   ]
+  }
+ ]
+}

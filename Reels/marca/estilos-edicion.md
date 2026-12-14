@@ -154,3 +154,14 @@ Usa SIEMPRE estos tamaños (cuadro de 1080×1920). Los valores de los ejemplos d
   python3 <skill>/captions.py --words palabras_sin_titulo.json --keywords "..." --style marca/estilo.md --fontsdir marca/fuentes --size 62 --y 1330 --max-words 4 --output subs.ass --burn t.mp4 --burn-out final.mp4
   ```
   `titulo.json`: `{"titles":[{"text":"la legislación","big":"legislación","y":1060,"size":170,"desde":"la","hasta":"negocio"}]}`
+
+### 9c · Opciones nuevas del Bere edit (2026-12-14)
+- `"accent": "#3EE0C8"` en el spec → las palabras resaltadas salen en **verde agua** en vez de amarillo (pedido del usuario: "en vez de amarillo blanco, usa verde agua y blanco").
+- Títulos: `"grad": [color_puntas, color_centro]`, `"max_w"` (ancho máximo), `"size_small"`, `"pulses": [t, …]` (el título crece un poco y regresa cuando dice la palabra).
+- **Preguntas completas antes de que las diga** (videos de preguntas y respuestas): todas las palabras de la pregunta con el mismo tiempo (`comun.py` → `Armador.lines(..., todo_en=t)`), ~0.4 s antes de que empiece a hablar, para que la gente alcance a leer; las respuestas van palabra por palabra.
+- Sobre pared clara, el Bere va a la altura del pecho (polo azul marino = mejor contraste). Ejemplos: `proyectos/2026-12-14-cinco/armar4.py` y `armar5.py`.
+
+## 10 · Lista numerada arriba (2026-12-14)
+- Cuando enumera cosas ("one… number two… and three…"), arriba (y ≈ 290–590, x 150–910) va una lista de tarjetas blancas con número: cada punto entra deslizándose cuando lo dice y se queda; el nuevo resalta y los anteriores se atenúan un poco.
+- Mientras dice el punto de la lista, **no** van subtítulos (no duplicar).
+- Herramienta: `herramientas/lista.py --input in.mp4 --spec lista.json --output out.mp4`. Ejemplo: `proyectos/2026-12-14-cinco/armar3.py`.
