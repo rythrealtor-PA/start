@@ -1,0 +1,22 @@
+# Kokoro stresses "Poconos" on the second syllable (pəkˈoʊnoʊz, heard as "pecanos"); the local name is POH-kə-nohz.
+# In line 9 the "and" after "snow melt," is swallowed (heard as "in"); a light stress on it keeps it.
+# Re-voice the lines that contain them from phonemes. Run after core/tts/tts.py:  python tools/voice_fix.py <lib> <project>
+import sys, json, os
+import numpy as np, soundfile as sf
+LIB, HERE = sys.argv[1], sys.argv[2]
+os.chdir(os.path.join(LIB, 'core', 'tts'))
+from kokoro_onnx import Kokoro
+k = Kokoro('kokoro-v1.0.onnx', 'voices-v1.0.bin')
+FIX = {'pəkˈoʊnoʊz': 'pˈoʊkənˌoʊz', 'mˈɛlt, ænd': 'mˈɛlt, ˈænd'}
+lines = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
+vdir = os.path.join(HERE, 'voices'); dur = json.load(open(os.path.join(vdir, 'dur.json')))
+for L in lines:
+    ph = k.tokenizer.phonemize(L['text'], 'en-us')
+    if not any(a in ph for a in FIX): continue
+    for a, b in FIX.items(): ph = ph.replace(a, b)
+    a, sr = k.create(ph, voice=L['voice'], speed=L.get('speed', 1.0), lang='en-us', is_phonemes=True)
+    nz = np.where(np.abs(a) > np.abs(a).max() * .02)[0]
+    a = a[max(0, nz[0] - int(.03 * sr)): nz[-1] + int(.08 * sr)]          # same trim as tts.py
+    sf.write(os.path.join(vdir, f"{L['id']}.wav"), a, sr); dur[L['id']] = round(len(a) / sr, 3)
+    print(L['id'], dur[L['id']], ph)
+json.dump(dur, open(os.path.join(vdir, 'dur.json'), 'w', encoding='utf-8'), indent=1)

@@ -1,0 +1,12 @@
+[
+ {"id": "s1", "text": "Why do so many Poconos homes have a sump pump? Let's build one.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s2", "text": "You build a basement. Game room. Perfect.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s3", "text": "Then the snow melts, water pushes in, and your game room is now a pool.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s4", "text": "So you put pipes with tiny holes around the house to catch the water. But where does it go?", "voice": "am_michael", "speed": 1.0},
+ {"id": "s5", "text": "To a hole in the lowest corner of the basement. Now you have a hole full of water.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s6", "text": "So you add a pump. When water rises, a float goes up like a rubber duck and turns it on.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s7a", "text": "It pumps the water out. But too close to the house, it comes right back.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s7b", "text": "So you send it far, downhill.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s8", "text": "Then a storm kills the power. So you add a battery backup.", "voice": "am_michael", "speed": 1.0},
+ {"id": "s9", "text": "Why so many here? Basements, spring snow melt, and homes near lakes, streams and wet ground.", "voice": "am_michael", "speed": 1.0}
+]
