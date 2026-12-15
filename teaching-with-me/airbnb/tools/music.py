@@ -16,7 +16,7 @@ def at(i, w, k=0):
         if ''.join(c for c in x[0].lower() if c.isalnum()).startswith(w.lower()) and n == k: return ST[i] + x[1]
         if ''.join(c for c in x[0].lower() if c.isalnum()).startswith(w.lower()): n += 1
     raise KeyError(w)
-DUR = 69.6; N = int(DUR * SR)
+DUR = 75.2; N = int(DUR * SR)
 BPM = 92; BEAT = 60 / BPM; BAR = 4 * BEAT
 S.seed(19)
 ev = []

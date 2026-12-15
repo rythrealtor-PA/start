@@ -5,7 +5,7 @@ import * as W from './engine/wb.js';
 import { clamp, lerp, TAU, mulberry } from '/core/lib.js';
 
 const INK = { black: '#23262c', green: '#2e8b57', red: '#c8363a', grey: '#23262c' };
-export const END = 69.6;
+export const END = 75.2;
 const SW = 1080, SH = 1920;
 // region centres (world). The camera for a region sits 220 below its centre, so the content box (±480) lands between
 // screen y≈260 (top of the safe area) and y≈1220 (above the captions).
@@ -130,15 +130,20 @@ export async function build() {
   draw(R, bigX, aS('a1', 'No') - .02, aS('a1', 'No') + .36);
 
   // ═════════ R2A · first booking (a2a)
-  const p2 = person(-40, 330, 1, { mood: 'big', arms: 'phone' });
-  draw(K, inR('r2a', [p2.head, p2.face, p2.body, p2.legs, p2.arms, p2.props]), VO.a2a + .1, aS('a2a', 'get') - .05);
+  const p2 = person(-250, 330, 1, { mood: 'big', arms: 'phone' });
+  draw(K2, inR('r2a', [p2.head, p2.face, p2.body, p2.legs, p2.arms, p2.props]), VO.a2a + .05, aE('a2a', 'cabin') + .1);
+  const cabin2 = inR('r2a', [W.line(-420, 330, 430, 330, { w: 8 }), W.rect(80, 120, 260, 210, { w: 9 }),
+    W.line(50, 126, 210, -32, { w: 9 }), W.line(210, -32, 370, 126, { w: 9 }), W.poly([[270, 27], [270, -40], [306, -40], [306, 63]], { w: 8 }),
+    W.poly([[120, 330], [120, 220], [178, 220], [178, 330]], { w: 8 }), dot(166, 280, 14),
+    W.rect(230, 170, 70, 64, { w: 7, over: 4 }), W.line(265, 172, 265, 232, { w: 6 }), W.line(232, 202, 298, 202, { w: 6 })]);
+  draw(K, cabin2, aS('a2a', 'cute') - .25, aE('a2a', 'cabin') + .3);
   const tb = W.text('1ST BOOKING', 0, 0, { h: 84 }).width, gx = -(25 + 110) / 2, px0 = gx + tb / 2 + 25;
   write(K, 'r2a', '1ST BOOKING', gx, -380, aS('a2a', 'get'), aS('a2a', 'booking') + .02, { h: 84 });
   const pop1 = inR('r2a', [W.poly([[px0, -362], [px0 + 60, -470], [px0 + 100, -400], [px0, -362]], { w: 7 })]);
   draw(K2, pop1, aS('a2a', 'first') - .1, aS('a2a', 'booking') - .05);
   const spark1 = inR('r2a', [W.line(px0 + 82, -470, px0 + 102, -505, { w: 8 }), W.line(px0 + 110, -455, px0 + 148, -470, { w: 8 }), dot(px0 + 125, -500, 14), dot(px0 + 70, -500, 12)]);
   appear(spark1, aS('a2a', 'booking') + .02, INK.green);
-  const conf2 = inR('r2a', confettiAround(105, -110, 70, 250, 16, 21, [-420, -250, 430, 120]));
+  const conf2 = inR('r2a', confettiAround(-125, -110, 70, 210, 16, 21, [-460, -250, 30, 120]));
   conf2.forEach((s, i) => appear(s, aS('a2a', 'booking') + .02 + i * .045, INK.green));
 
   // ═════════ R2B · a letter from the township (a2b)
@@ -164,6 +169,8 @@ export async function build() {
     W.line(fx - 30, fy - 26, fx - 10, fy - 34, { w: 6 }), W.line(fx + 30, fy - 26, fx + 10, fy - 34, { w: 6 }),
     W.poly([[fx + 74, fy - 58], [fx + 63, fy - 32], [fx + 70, fy - 22], [fx + 82, fy - 24], [fx + 85, fy - 36], [fx + 74, fy - 58]], { w: 6, smooth: 2 })];
   draw(K, worried, er0 + .42, er0 + 1.0);
+  write(R, 'r2b', 'NO PERMIT = FINE', 0, -250, aS('a2c', 'That') - .1, aE('a2c', 'fined') + .05, { h: 66, color: INK.red });
+  write(R, 'r2b', 'EVERY DAY', 0, -158, aS('a2c', 'every') - .05, aE('a2c', 'day') + .2, { h: 56, color: INK.red });
 
   // ═════════ R3 · township and zoning (a3)
   write(K, 'r3', '1. TOWNSHIP', 0, -380, VO.a3 + .05, aE('a3', 'township') + .05, { h: 84 });
@@ -222,19 +229,25 @@ export async function build() {
 
   // ═════════ R6 · the permit (a6)
   write(K, 'r6', '3. PERMIT', 0, -370, aS('a6', 'Number') + .1, aE('a6', 'permit') + .05, { h: 100 });
-  const form = [W.rect(-470, -70, 230, 310, { w: 8, over: 4 }), W.line(-445, -35, -265, -35, { w: 9 }),
+  const form = place([W.rect(-470, -70, 230, 310, { w: 8, over: 4 }), W.line(-445, -35, -265, -35, { w: 9 }),
     ...[0, 1, 2].map(i => W.rect(-448, 20 + i * 56, 24, 24, { w: 5, over: 2 })), ...[0, 1, 2].map(i => W.line(-410, 34 + i * 56, -268, 34 + i * 56, { w: 5, alpha: .6 })),
     W.line(-445, 205, -330, 205, { w: 5, alpha: .6 }),
-    W.poly([[-292, 238], [-204, 140], [-190, 152], [-278, 250], [-292, 238]], { w: 6 }), W.line(-292, 238, -300, 262, { w: 6 })];
-  draw(K, inR('r6', form), aS('a6', 'want') - .1, aE('a6', 'application') - .1);
-  const insp = person(10, 330, .82, { mood: 'smile', arms: 'clip', cap: true, occ: [40, 70, 130, 185] });
-  const clip = [W.rect(40, 70, 90, 115, { w: 7, over: 3 }), W.rect(66, 60, 38, 18, { w: 6, over: 2 }), W.line(54, 108, 116, 108, { w: 4, alpha: .55 }), W.line(54, 132, 116, 132, { w: 4, alpha: .55 }), W.line(54, 156, 100, 156, { w: 4, alpha: .55 })];
-  draw(K2, inR('r6', [insp.head, insp.face, insp.body, insp.legs, insp.arms, clip]), aS('a6', 'an', 1) - .2, aE('a6', 'inspection') - .05);
+    W.poly([[-292, 238], [-204, 140], [-190, 152], [-278, 250], [-292, 238]], { w: 6 }), W.line(-292, 238, -300, 262, { w: 6 })], 20, -120);
+  draw(K, inR('r6', form), aS('a6', 'Some') - .1, aS('a6', 'application') + .3);
+  const insp = person(0, 170, .82, { mood: 'smile', arms: 'clip', cap: true, occ: [30, -50, 120, 65] });
+  const clip = place([W.rect(40, 70, 90, 115, { w: 7, over: 3 }), W.rect(66, 60, 38, 18, { w: 6, over: 2 }), W.line(54, 108, 116, 108, { w: 4, alpha: .55 }), W.line(54, 132, 116, 132, { w: 4, alpha: .55 }), W.line(54, 156, 100, 156, { w: 4, alpha: .55 })], -10, -120);
+  draw(K2, inR('r6', [insp.head, insp.face, insp.body, insp.legs, insp.arms, clip]), aS('a6', 'an', 1) - .35, aS('a6', 'inspection') + .35);
   const det = [W.line(220, -180, 480, -180, { w: 9 }), W.arc(350, -180, 72, 0, Math.PI, { w: 9, ry: 46 }), W.line(330, -148, 370, -148, { w: 5 }),
     W.arc(350, -160, 110, Math.PI * .25, Math.PI * .4, { w: 6 }), W.arc(350, -160, 110, Math.PI * .6, Math.PI * .75, { w: 6 }),
     W.arc(350, -160, 140, Math.PI * .3, Math.PI * .42, { w: 6 }), W.arc(350, -160, 140, Math.PI * .58, Math.PI * .7, { w: 6 })];
-  draw(K, inR('r6', det), aS('a6', 'smoke') - .15, aE('a6', 'detectors') - .05);
-  draw(R, inR('r6', [dot(392, -160, 16)]), aE('a6', 'detectors') - .02, aE('a6', 'detectors') + .1);
+  // the names under the drawings, one size for all three
+  const LH = Math.min(...['APPLICATION', 'INSPECTION', 'DETECTORS'].map(w => 50 * Math.min(1, 300 / W.text(w, 0, 0, { h: 50 }).width)));
+  write(K, 'r6', 'APPLICATION', -330, 262, aS('a6', 'application') + .32, aE('a6', 'application') + .3, { h: LH });
+  draw(K, inR('r6', det), aE('a6', 'application') + .35, aS('a6', 'smoke') + .25);
+  write(K2, 'r6', 'INSPECTION', 10, 262, aS('a6', 'inspection') + .38, aE('a6', 'inspection') + .1, { h: LH });
+  draw(R, inR('r6', [dot(392, -160, 16)]), aS('a6', 'smoke') + .27, aS('a6', 'smoke') + .35);
+  write(K2, 'r6', 'SMOKE', 345, 262, aS('a6', 'smoke') - .05, aS('a6', 'detectors') + .05, { h: LH });
+  write(K2, 'r6', 'DETECTORS', 345, 330, aS('a6', 'detectors') + .08, aE('a6', 'detectors') + .1, { h: LH });
 
   // ═════════ R7 · real income records (a7)
   write(K, 'r7', '4. REAL INCOME', 0, -415, aS('a7', 'Number') + .05, aE('a7', 'income') - .05, { h: 70 });
@@ -286,7 +299,7 @@ export async function build() {
     [VO.a4 - .4, ...C('r3'), 1, 0, 'l'], [VO.a4 + .15, ...C('r4'), 1, 0, 'io'],
     [VO.a5 - .25, ...C('r4'), 1, 0, 'l'], [VO.a5 + .3, ...C('r5'), 1, 0, 'io'],
     [VO.a6 - .2, ...C('r5'), 1, 0, 'l'], [VO.a6 + .45, ...C('r6'), 1, 0, 'io'],
-    [VO.a7 - .4, ...C('r6'), 1, 0, 'l'], [VO.a7 + .15, ...C('r7'), 1, 0, 'io'],
+    [VO.a7 - .2, ...C('r6'), 1, 0, 'l'], [VO.a7 + .35, ...C('r7'), 1, 0, 'io'],
     [VO.a8 - .2, ...C('r7'), 1, 0, 'l'], [VO.a8 + .5, 1800, 4500, .2, 0, 'io'],
     [aS('a8', 'Let') - .7, 1800, 4500, .2, 0, 'l'], [aS('a8', 'Let') - .05, ...C('r8'), 1, 0, 'io'],
     [VO.a9 - .28, ...C('r8'), 1, 0, 'l'], [VO.a9 + .3, ...C('r9'), 1, 0, 'io'],

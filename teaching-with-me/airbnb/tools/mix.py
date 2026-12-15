@@ -7,7 +7,7 @@ from scipy.signal import resample_poly
 sys.path.insert(0, '.')
 from core.audio.sfx import SR, hp, compress, limit
 P = sys.argv[1]
-DUR = 69.6; N = int(DUR * SR)
+DUR = 75.2; N = int(DUR * SR)
 ST = json.load(open(os.path.join(P, 'starts.json')))
 voice = np.zeros(N, np.float32)
 for vid, st in ST.items():

@@ -2,6 +2,7 @@
  {"id": "a1", "text": "Can you Airbnb any house in the Poconos? No. Check these 4 things before you buy.", "voice": "elevenlabs:Roger"},
  {"id": "a2a", "text": "You buy a cute cabin, list it, get your first booking...", "voice": "elevenlabs:Roger"},
  {"id": "a2b", "text": "and a letter from the township.", "voice": "elevenlabs:Roger"},
+ {"id": "a2c", "text": "No permit? That's a violation. You get fined, and every day you keep renting can mean a new fine.", "voice": "elevenlabs:Roger"},
  {"id": "a3", "text": "Number 1: township and zoning. Each township has its own rules, and some areas don't allow short-term rentals.", "voice": "elevenlabs:Roger"},
  {"id": "a4", "text": "The township says yes. You celebrate. Then your neighbor shows you the HOA rules.", "voice": "elevenlabs:Roger"},
  {"id": "a5", "text": "Number 2: the HOA. Your community can ban or limit rentals, even if the township says yes.", "voice": "elevenlabs:Roger"},
