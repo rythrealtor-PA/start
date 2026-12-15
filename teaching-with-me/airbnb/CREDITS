@@ -1,0 +1,18 @@
+Teaching with me · Can You Airbnb Any House? — credits for third-party material
+
+Script and scene descriptions: the creator's own.
+Logo: the Ashwood Real Estate Firm emblem, provided by the creator (used as provided).
+Voice: ElevenLabs text-to-speech, premade voice "Roger – Laid-Back, Casual, Resonant", model eleven_multilingual_v2, generated on the
+  creator's own ElevenLabs account (free plan at the time of making). AI-generated. Note: ElevenLabs' free plan does not include a
+  commercial licence and asks for attribution; a paid plan (Starter or above) covers commercial use without attribution.
+
+Fonts:
+  EMS Tech (board handwriting) — SIL Open Font License 1.1, single-line font by Sheldon B. Michaels, via the npm package
+    "hersheytext" (MIT, James T / techninja); converted to JSON by the Lemo-Opuscar library.
+  Architects Daughter (captions) — Kimberly Geswein, SIL Open Font License 1.1 (fonts/OFL-ArchitectsDaughter.txt).
+
+Music: original bed written for this film (tools/music.py), played with sampled instruments from the Lemo-Opuscar library's
+  sample sets (CC0 / free licences: VSCO 2 Community Edition, VCSL, Salamander Grand Piano). No sound effects.
+
+Drawings and animation: made in code for this film in the Whiteboard Explainer style (engine adapted from the Lemo-Opuscar demo).
+Speech check: faster-whisper (MIT).

@@ -1,0 +1,12 @@
+[
+ {"id": "a1", "text": "Can you Airbnb any house in the Poconos? No. Check these 4 things before you buy.", "voice": "elevenlabs:Roger"},
+ {"id": "a2a", "text": "You buy a cute cabin, list it, get your first booking...", "voice": "elevenlabs:Roger"},
+ {"id": "a2b", "text": "and a letter from the township.", "voice": "elevenlabs:Roger"},
+ {"id": "a3", "text": "Number 1: township and zoning. Each township has its own rules, and some areas don't allow short-term rentals.", "voice": "elevenlabs:Roger"},
+ {"id": "a4", "text": "The township says yes. You celebrate. Then your neighbor shows you the HOA rules.", "voice": "elevenlabs:Roger"},
+ {"id": "a5", "text": "Number 2: the HOA. Your community can ban or limit rentals, even if the township says yes.", "voice": "elevenlabs:Roger"},
+ {"id": "a6", "text": "Number 3: the permit. Some townships want an application, an inspection, and smoke detectors before your first guest.", "voice": "elevenlabs:Roger"},
+ {"id": "a7", "text": "Number 4: if it was already a rental, ask for the real income records. Not the dream numbers. The real ones.", "voice": "elevenlabs:Roger"},
+ {"id": "a8", "text": "Sounds like a lot? Let your realtor do the work with the township, the HOA and the owner.", "voice": "elevenlabs:Roger"},
+ {"id": "a9", "text": "Comment RENT and I'll help you check a house before you buy.", "voice": "elevenlabs:Roger"}
+]
