@@ -1,0 +1,469 @@
+{
+ "source": "b.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 31.44,
+ "words": [
+  {
+   "w": "Te",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "prometieron",
+   "start": 0.08,
+   "end": 0.52
+  },
+  {
+   "w": "porcelanato",
+   "start": 0.52,
+   "end": 1.26
+  },
+  {
+   "w": "y",
+   "start": 1.26,
+   "end": 1.5
+  },
+  {
+   "w": "te",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "w": "entregaron",
+   "start": 1.6,
+   "end": 2.2
+  },
+  {
+   "w": "cerámico.",
+   "start": 2.2,
+   "end": 2.84
+  },
+  {
+   "w": "¿Puedes",
+   "start": 2.94,
+   "end": 3.32
+  },
+  {
+   "w": "pedir",
+   "start": 3.32,
+   "end": 3.58
+  },
+  {
+   "w": "que",
+   "start": 3.58,
+   "end": 3.82
+  },
+  {
+   "w": "te",
+   "start": 3.82,
+   "end": 3.94
+  },
+  {
+   "w": "rebajen",
+   "start": 3.94,
+   "end": 4.3
+  },
+  {
+   "w": "el",
+   "start": 4.3,
+   "end": 4.42
+  },
+  {
+   "w": "precio?",
+   "start": 4.42,
+   "end": 4.68
+  },
+  {
+   "w": "Cuando",
+   "start": 4.86,
+   "end": 5.24
+  },
+  {
+   "w": "firmas",
+   "start": 5.24,
+   "end": 5.62
+  },
+  {
+   "w": "en",
+   "start": 5.62,
+   "end": 5.72
+  },
+  {
+   "w": "planos,",
+   "start": 5.72,
+   "end": 6.22
+  },
+  {
+   "w": "la",
+   "start": 6.22,
+   "end": 6.4
+  },
+  {
+   "w": "inmobiliaria",
+   "start": 6.4,
+   "end": 7.14
+  },
+  {
+   "w": "tiene",
+   "start": 7.14,
+   "end": 7.34
+  },
+  {
+   "w": "que",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "w": "darte",
+   "start": 7.46,
+   "end": 7.82
+  },
+  {
+   "w": "el",
+   "start": 7.82,
+   "end": 8.14
+  },
+  {
+   "w": "plano",
+   "start": 8.14,
+   "end": 8.44
+  },
+  {
+   "w": "de",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "w": "distribución",
+   "start": 8.56,
+   "end": 9.02
+  },
+  {
+   "w": "y",
+   "start": 9.02,
+   "end": 9.4
+  },
+  {
+   "w": "la",
+   "start": 9.4,
+   "end": 9.54
+  },
+  {
+   "w": "descripción",
+   "start": 9.54,
+   "end": 10.3
+  },
+  {
+   "w": "de",
+   "start": 10.3,
+   "end": 10.58
+  },
+  {
+   "w": "los",
+   "start": 10.58,
+   "end": 10.68
+  },
+  {
+   "w": "acabados.",
+   "start": 10.68,
+   "end": 11.2
+  },
+  {
+   "w": "Guárdalos",
+   "start": 11.56,
+   "end": 12.08
+  },
+  {
+   "w": "porque",
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "w": "son",
+   "start": 12.44,
+   "end": 12.64
+  },
+  {
+   "w": "tu",
+   "start": 12.64,
+   "end": 12.78
+  },
+  {
+   "w": "prueba.",
+   "start": 12.78,
+   "end": 13.02
+  },
+  {
+   "w": "El",
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "w": "día",
+   "start": 13.52,
+   "end": 13.7
+  },
+  {
+   "w": "de",
+   "start": 13.7,
+   "end": 13.84
+  },
+  {
+   "w": "la",
+   "start": 13.84,
+   "end": 13.94
+  },
+  {
+   "w": "entrega,",
+   "start": 13.94,
+   "end": 14.36
+  },
+  {
+   "w": "compara.",
+   "start": 14.36,
+   "end": 14.94
+  },
+  {
+   "w": "Si",
+   "start": 15.02,
+   "end": 15.26
+  },
+  {
+   "w": "lo",
+   "start": 15.26,
+   "end": 15.38
+  },
+  {
+   "w": "que",
+   "start": 15.38,
+   "end": 15.5
+  },
+  {
+   "w": "recibes",
+   "start": 15.5,
+   "end": 15.98
+  },
+  {
+   "w": "no",
+   "start": 15.98,
+   "end": 16.3
+  },
+  {
+   "w": "es",
+   "start": 16.3,
+   "end": 16.58
+  },
+  {
+   "w": "lo",
+   "start": 16.58,
+   "end": 16.84
+  },
+  {
+   "w": "que",
+   "start": 16.84,
+   "end": 17.0
+  },
+  {
+   "w": "dice",
+   "start": 17.0,
+   "end": 17.2
+  },
+  {
+   "w": "el",
+   "start": 17.2,
+   "end": 17.32
+  },
+  {
+   "w": "contrato,",
+   "start": 17.32,
+   "end": 17.88
+  },
+  {
+   "w": "déjalo",
+   "start": 17.92,
+   "end": 18.42
+  },
+  {
+   "w": "por",
+   "start": 18.42,
+   "end": 18.62
+  },
+  {
+   "w": "escrito",
+   "start": 18.62,
+   "end": 18.94
+  },
+  {
+   "w": "ahí",
+   "start": 18.94,
+   "end": 19.44
+  },
+  {
+   "w": "mismo.",
+   "start": 19.44,
+   "end": 19.76
+  },
+  {
+   "w": "El",
+   "start": 19.94,
+   "end": 20.1
+  },
+  {
+   "w": "código",
+   "start": 20.1,
+   "end": 20.38
+  },
+  {
+   "w": "del",
+   "start": 20.38,
+   "end": 20.54
+  },
+  {
+   "w": "consumidor",
+   "start": 20.54,
+   "end": 21.02
+  },
+  {
+   "w": "te",
+   "start": 21.02,
+   "end": 21.32
+  },
+  {
+   "w": "permite",
+   "start": 21.32,
+   "end": 21.64
+  },
+  {
+   "w": "exigir",
+   "start": 21.64,
+   "end": 22.3
+  },
+  {
+   "w": "que",
+   "start": 22.3,
+   "end": 22.42
+  },
+  {
+   "w": "lo",
+   "start": 22.42,
+   "end": 22.48
+  },
+  {
+   "w": "reparen,",
+   "start": 22.48,
+   "end": 22.9
+  },
+  {
+   "w": "que",
+   "start": 22.98,
+   "end": 23.06
+  },
+  {
+   "w": "te",
+   "start": 23.06,
+   "end": 23.18
+  },
+  {
+   "w": "rebajen",
+   "start": 23.18,
+   "end": 23.52
+  },
+  {
+   "w": "el",
+   "start": 23.52,
+   "end": 23.62
+  },
+  {
+   "w": "precio",
+   "start": 23.62,
+   "end": 23.94
+  },
+  {
+   "w": "o,",
+   "start": 23.94,
+   "end": 24.32
+  },
+  {
+   "w": "según",
+   "start": 24.34,
+   "end": 24.62
+  },
+  {
+   "w": "el",
+   "start": 24.62,
+   "end": 24.72
+  },
+  {
+   "w": "caso,",
+   "start": 24.72,
+   "end": 25.0
+  },
+  {
+   "w": "resolver",
+   "start": 25.16,
+   "end": 25.62
+  },
+  {
+   "w": "el",
+   "start": 25.62,
+   "end": 25.88
+  },
+  {
+   "w": "contrato.",
+   "start": 25.88,
+   "end": 26.36
+  },
+  {
+   "w": "Ingresos",
+   "start": 26.36,
+   "end": 26.94
+  },
+  {
+   "w": "papeles",
+   "start": 26.94,
+   "end": 27.46
+  },
+  {
+   "w": "es",
+   "start": 27.46,
+   "end": 27.86
+  },
+  {
+   "w": "tu",
+   "start": 27.86,
+   "end": 28.02
+  },
+  {
+   "w": "palabra",
+   "start": 28.02,
+   "end": 28.34
+  },
+  {
+   "w": "contra",
+   "start": 28.34,
+   "end": 29.32
+  },
+  {
+   "w": "la",
+   "start": 29.32,
+   "end": 29.88
+  },
+  {
+   "w": "de",
+   "start": 29.88,
+   "end": 29.96
+  },
+  {
+   "w": "la",
+   "start": 29.96,
+   "end": 30.06
+  },
+  {
+   "w": "inmobiliaria.",
+   "start": 30.06,
+   "end": 30.6
+  }
+ ]
+}

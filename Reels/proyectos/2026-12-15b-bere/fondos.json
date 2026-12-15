@@ -1,0 +1,45 @@
+{
+ "overlays": [],
+ "backgrounds": [
+  {
+   "video": "img/bg_porcelanato.mp4",
+   "start": 0.0,
+   "end": 4.83,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_acabados.mp4",
+   "start": 4.84,
+   "end": 11.53,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_entrega.mp4",
+   "start": 13.26,
+   "end": 19.91,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_papeles.mp4",
+   "start": 26.34,
+   "end": 31.0,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}
