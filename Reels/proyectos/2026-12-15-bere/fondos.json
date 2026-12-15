@@ -1,0 +1,45 @@
+{
+ "overlays": [],
+ "backgrounds": [
+  {
+   "video": "img/bg_planos.mp4",
+   "start": 0.0,
+   "end": 5.45,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_maqueta.mp4",
+   "start": 5.48,
+   "end": 10.74,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_estructura.mp4",
+   "start": 14.24,
+   "end": 19.12,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg_documento.mp4",
+   "start": 22.15,
+   "end": 25.15,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}
