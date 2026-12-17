@@ -1,0 +1,504 @@
+{
+ "source": "raw/v3.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 33.166667,
+ "words": [
+  {
+   "w": "Su",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "vecino",
+   "start": 0.08,
+   "end": 0.44
+  },
+  {
+   "w": "compró",
+   "start": 0.44,
+   "end": 0.78
+  },
+  {
+   "w": "hace",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "w": "un",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "w": "año",
+   "start": 1.22,
+   "end": 1.5
+  },
+  {
+   "w": "con",
+   "start": 1.5,
+   "end": 1.64
+  },
+  {
+   "w": "una",
+   "start": 1.64,
+   "end": 1.82
+  },
+  {
+   "w": "minuta,",
+   "start": 1.82,
+   "end": 2.28
+  },
+  {
+   "w": "pero",
+   "start": 2.28,
+   "end": 2.48
+  },
+  {
+   "w": "nunca",
+   "start": 2.48,
+   "end": 2.9
+  },
+  {
+   "w": "inscribió",
+   "start": 2.9,
+   "end": 3.58
+  },
+  {
+   "w": "su",
+   "start": 3.58,
+   "end": 3.68
+  },
+  {
+   "w": "compra.",
+   "start": 3.68,
+   "end": 4.02
+  },
+  {
+   "w": "Para",
+   "start": 4.18,
+   "end": 4.48
+  },
+  {
+   "w": "el",
+   "start": 4.48,
+   "end": 4.62
+  },
+  {
+   "w": "quórum",
+   "start": 4.62,
+   "end": 4.96
+  },
+  {
+   "w": "de",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "w": "la",
+   "start": 5.12,
+   "end": 5.16
+  },
+  {
+   "w": "Junta,",
+   "start": 5.16,
+   "end": 5.62
+  },
+  {
+   "w": "no",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "w": "cuenta.",
+   "start": 5.92,
+   "end": 6.28
+  },
+  {
+   "w": "El",
+   "start": 6.4,
+   "end": 6.5
+  },
+  {
+   "w": "Tribunal",
+   "start": 6.5,
+   "end": 6.8
+  },
+  {
+   "w": "Registral",
+   "start": 6.8,
+   "end": 7.4
+  },
+  {
+   "w": "lo",
+   "start": 7.4,
+   "end": 7.66
+  },
+  {
+   "w": "fijó",
+   "start": 7.66,
+   "end": 8.04
+  },
+  {
+   "w": "en",
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "w": "un",
+   "start": 8.22,
+   "end": 8.36
+  },
+  {
+   "w": "precedente",
+   "start": 8.36,
+   "end": 8.88
+  },
+  {
+   "w": "de",
+   "start": 8.88,
+   "end": 8.94
+  },
+  {
+   "w": "observanza",
+   "start": 8.94,
+   "end": 9.34
+  },
+  {
+   "w": "obligatoria.",
+   "start": 9.34,
+   "end": 9.94
+  },
+  {
+   "w": "Para",
+   "start": 10.28,
+   "end": 10.56
+  },
+  {
+   "w": "el",
+   "start": 10.56,
+   "end": 10.68
+  },
+  {
+   "w": "quórum,",
+   "start": 10.68,
+   "end": 11.08
+  },
+  {
+   "w": "solo",
+   "start": 11.2,
+   "end": 11.46
+  },
+  {
+   "w": "se",
+   "start": 11.46,
+   "end": 11.62
+  },
+  {
+   "w": "cuentan",
+   "start": 11.62,
+   "end": 12.0
+  },
+  {
+   "w": "los",
+   "start": 12.0,
+   "end": 12.1
+  },
+  {
+   "w": "propietarios",
+   "start": 12.1,
+   "end": 12.62
+  },
+  {
+   "w": "que",
+   "start": 12.62,
+   "end": 12.86
+  },
+  {
+   "w": "tienen",
+   "start": 12.86,
+   "end": 13.2
+  },
+  {
+   "w": "dominio",
+   "start": 13.2,
+   "end": 13.74
+  },
+  {
+   "w": "inscrito.",
+   "start": 13.74,
+   "end": 14.12
+  },
+  {
+   "w": "Registros",
+   "start": 14.5,
+   "end": 15.06
+  },
+  {
+   "w": "Públicos",
+   "start": 15.06,
+   "end": 15.52
+  },
+  {
+   "w": "califica",
+   "start": 15.52,
+   "end": 16.08
+  },
+  {
+   "w": "el",
+   "start": 16.08,
+   "end": 16.2
+  },
+  {
+   "w": "acta",
+   "start": 16.2,
+   "end": 16.54
+  },
+  {
+   "w": "con",
+   "start": 16.54,
+   "end": 16.68
+  },
+  {
+   "w": "lo",
+   "start": 16.68,
+   "end": 16.84
+  },
+  {
+   "w": "que",
+   "start": 16.84,
+   "end": 17.0
+  },
+  {
+   "w": "dice",
+   "start": 17.0,
+   "end": 17.26
+  },
+  {
+   "w": "la",
+   "start": 17.26,
+   "end": 17.42
+  },
+  {
+   "w": "partida.",
+   "start": 17.42,
+   "end": 17.94
+  },
+  {
+   "w": "Si",
+   "start": 18.08,
+   "end": 18.46
+  },
+  {
+   "w": "ahí",
+   "start": 18.46,
+   "end": 18.72
+  },
+  {
+   "w": "sigue",
+   "start": 18.72,
+   "end": 19.0
+  },
+  {
+   "w": "figurando",
+   "start": 19.0,
+   "end": 19.56
+  },
+  {
+   "w": "el",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "w": "vendedor,",
+   "start": 19.68,
+   "end": 20.24
+  },
+  {
+   "w": "el",
+   "start": 20.26,
+   "end": 20.72
+  },
+  {
+   "w": "comprador",
+   "start": 20.72,
+   "end": 21.28
+  },
+  {
+   "w": "no",
+   "start": 21.28,
+   "end": 21.6
+  },
+  {
+   "w": "aparece.",
+   "start": 21.6,
+   "end": 21.9
+  },
+  {
+   "w": "Lo",
+   "start": 22.26,
+   "end": 22.64
+  },
+  {
+   "w": "mismo",
+   "start": 22.64,
+   "end": 22.9
+  },
+  {
+   "w": "pasa",
+   "start": 22.9,
+   "end": 23.2
+  },
+  {
+   "w": "con",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "w": "el",
+   "start": 23.44,
+   "end": 23.58
+  },
+  {
+   "w": "propietario",
+   "start": 23.58,
+   "end": 23.9
+  },
+  {
+   "w": "que",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "w": "falleció",
+   "start": 24.06,
+   "end": 24.56
+  },
+  {
+   "w": "y",
+   "start": 24.56,
+   "end": 24.84
+  },
+  {
+   "w": "su",
+   "start": 24.84,
+   "end": 25.0
+  },
+  {
+   "w": "sucesión,",
+   "start": 25.0,
+   "end": 25.62
+  },
+  {
+   "w": "si",
+   "start": 25.62,
+   "end": 25.98
+  },
+  {
+   "w": "no",
+   "start": 25.98,
+   "end": 26.12
+  },
+  {
+   "w": "está",
+   "start": 26.12,
+   "end": 26.28
+  },
+  {
+   "w": "inscrita.",
+   "start": 26.28,
+   "end": 26.78
+  },
+  {
+   "w": "Un",
+   "start": 26.78,
+   "end": 26.88
+  },
+  {
+   "w": "titular",
+   "start": 26.88,
+   "end": 27.22
+  },
+  {
+   "w": "inscrito",
+   "start": 27.22,
+   "end": 27.74
+  },
+  {
+   "w": "que",
+   "start": 27.74,
+   "end": 27.84
+  },
+  {
+   "w": "vote.",
+   "start": 27.84,
+   "end": 28.02
+  },
+  {
+   "w": "El",
+   "start": 28.22,
+   "end": 28.68
+  },
+  {
+   "w": "padrón",
+   "start": 28.68,
+   "end": 29.06
+  },
+  {
+   "w": "de",
+   "start": 29.06,
+   "end": 29.12
+  },
+  {
+   "w": "la",
+   "start": 29.12,
+   "end": 29.2
+  },
+  {
+   "w": "Junta",
+   "start": 29.2,
+   "end": 29.62
+  },
+  {
+   "w": "se",
+   "start": 29.62,
+   "end": 29.7
+  },
+  {
+   "w": "arma",
+   "start": 29.7,
+   "end": 29.96
+  },
+  {
+   "w": "por",
+   "start": 29.96,
+   "end": 30.24
+  },
+  {
+   "w": "titularidad",
+   "start": 30.24,
+   "end": 30.94
+  },
+  {
+   "w": "registral",
+   "start": 30.94,
+   "end": 31.8
+  },
+  {
+   "w": "partida",
+   "start": 31.8,
+   "end": 32.56
+  },
+  {
+   "w": "por",
+   "start": 32.56,
+   "end": 32.7
+  },
+  {
+   "w": "partida.",
+   "start": 32.7,
+   "end": 33.14
+  }
+ ]
+}

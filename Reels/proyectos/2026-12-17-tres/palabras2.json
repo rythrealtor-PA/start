@@ -1,0 +1,474 @@
+{
+ "source": "raw/v2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 37.4,
+ "words": [
+  {
+   "w": "Convertir",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "w": "el",
+   "start": 0.82,
+   "end": 0.92
+  },
+  {
+   "w": "jardín",
+   "start": 0.92,
+   "end": 1.26
+  },
+  {
+   "w": "del",
+   "start": 1.26,
+   "end": 1.34
+  },
+  {
+   "w": "edificio",
+   "start": 1.34,
+   "end": 1.88
+  },
+  {
+   "w": "en",
+   "start": 1.88,
+   "end": 1.94
+  },
+  {
+   "w": "estacionamiento",
+   "start": 1.94,
+   "end": 2.52
+  },
+  {
+   "w": "no",
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "w": "se",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "w": "aprueba",
+   "start": 3.1,
+   "end": 3.48
+  },
+  {
+   "w": "con",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "w": "mayoría",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "w": "simple.",
+   "start": 3.84,
+   "end": 4.28
+  },
+  {
+   "w": "Necesita",
+   "start": 4.56,
+   "end": 5.08
+  },
+  {
+   "w": "mayoría",
+   "start": 5.08,
+   "end": 5.6
+  },
+  {
+   "w": "calificada.",
+   "start": 5.6,
+   "end": 6.38
+  },
+  {
+   "w": "El",
+   "start": 6.5,
+   "end": 6.68
+  },
+  {
+   "w": "reglamento",
+   "start": 6.68,
+   "end": 7.12
+  },
+  {
+   "w": "de",
+   "start": 7.12,
+   "end": 7.24
+  },
+  {
+   "w": "la",
+   "start": 7.24,
+   "end": 7.3
+  },
+  {
+   "w": "ley",
+   "start": 7.3,
+   "end": 7.52
+  },
+  {
+   "w": "distingue",
+   "start": 7.52,
+   "end": 8.04
+  },
+  {
+   "w": "dos",
+   "start": 8.04,
+   "end": 8.38
+  },
+  {
+   "w": "tipos",
+   "start": 8.38,
+   "end": 8.66
+  },
+  {
+   "w": "de",
+   "start": 8.66,
+   "end": 8.88
+  },
+  {
+   "w": "obras",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "w": "en",
+   "start": 9.12,
+   "end": 9.44
+  },
+  {
+   "w": "áreas",
+   "start": 9.44,
+   "end": 9.6
+  },
+  {
+   "w": "comunes.",
+   "start": 9.6,
+   "end": 10.2
+  },
+  {
+   "w": "Las",
+   "start": 10.22,
+   "end": 10.6
+  },
+  {
+   "w": "de",
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "w": "conservación",
+   "start": 10.72,
+   "end": 11.38
+  },
+  {
+   "w": "o",
+   "start": 11.38,
+   "end": 11.52
+  },
+  {
+   "w": "mantenimiento,",
+   "start": 11.52,
+   "end": 12.2
+  },
+  {
+   "w": "como",
+   "start": 12.32,
+   "end": 12.56
+  },
+  {
+   "w": "por",
+   "start": 12.56,
+   "end": 12.7
+  },
+  {
+   "w": "ejemplo",
+   "start": 12.7,
+   "end": 13.04
+  },
+  {
+   "w": "reparar,",
+   "start": 13.04,
+   "end": 13.94
+  },
+  {
+   "w": "pintar,",
+   "start": 13.96,
+   "end": 14.8
+  },
+  {
+   "w": "eso",
+   "start": 14.82,
+   "end": 15.28
+  },
+  {
+   "w": "se",
+   "start": 15.28,
+   "end": 15.44
+  },
+  {
+   "w": "aprueba",
+   "start": 15.44,
+   "end": 15.8
+  },
+  {
+   "w": "con",
+   "start": 15.8,
+   "end": 16.06
+  },
+  {
+   "w": "mayoría",
+   "start": 16.06,
+   "end": 16.28
+  },
+  {
+   "w": "simple.",
+   "start": 16.28,
+   "end": 16.68
+  },
+  {
+   "w": "Que",
+   "start": 16.92,
+   "end": 17.12
+  },
+  {
+   "w": "modifican",
+   "start": 17.12,
+   "end": 17.74
+  },
+  {
+   "w": "o",
+   "start": 17.74,
+   "end": 17.92
+  },
+  {
+   "w": "limitan",
+   "start": 17.92,
+   "end": 18.48
+  },
+  {
+   "w": "el",
+   "start": 18.48,
+   "end": 18.7
+  },
+  {
+   "w": "uso",
+   "start": 18.7,
+   "end": 19.02
+  },
+  {
+   "w": "de",
+   "start": 19.02,
+   "end": 19.18
+  },
+  {
+   "w": "un",
+   "start": 19.18,
+   "end": 19.24
+  },
+  {
+   "w": "área",
+   "start": 19.24,
+   "end": 19.36
+  },
+  {
+   "w": "común",
+   "start": 19.36,
+   "end": 19.68
+  },
+  {
+   "w": "necesitan",
+   "start": 19.68,
+   "end": 20.5
+  },
+  {
+   "w": "mayoría",
+   "start": 20.5,
+   "end": 20.82
+  },
+  {
+   "w": "calificada.",
+   "start": 20.82,
+   "end": 21.5
+  },
+  {
+   "w": "Tu",
+   "start": 21.58,
+   "end": 21.62
+  },
+  {
+   "w": "reglamento",
+   "start": 21.62,
+   "end": 21.94
+  },
+  {
+   "w": "interno",
+   "start": 21.94,
+   "end": 22.44
+  },
+  {
+   "w": "no",
+   "start": 22.44,
+   "end": 22.74
+  },
+  {
+   "w": "fija",
+   "start": 22.74,
+   "end": 23.12
+  },
+  {
+   "w": "esa",
+   "start": 23.12,
+   "end": 23.24
+  },
+  {
+   "w": "mayoría,",
+   "start": 23.24,
+   "end": 23.48
+  },
+  {
+   "w": "son",
+   "start": 23.76,
+   "end": 24.04
+  },
+  {
+   "w": "dos",
+   "start": 24.04,
+   "end": 24.3
+  },
+  {
+   "w": "tercios",
+   "start": 24.3,
+   "end": 24.76
+  },
+  {
+   "w": "de",
+   "start": 24.76,
+   "end": 24.88
+  },
+  {
+   "w": "las",
+   "start": 24.88,
+   "end": 25.0
+  },
+  {
+   "w": "participaciones.",
+   "start": 25.0,
+   "end": 25.76
+  },
+  {
+   "w": "Convertir",
+   "start": 25.98,
+   "end": 26.5
+  },
+  {
+   "w": "un",
+   "start": 26.5,
+   "end": 26.72
+  },
+  {
+   "w": "jardín",
+   "start": 26.72,
+   "end": 27.3
+  },
+  {
+   "w": "en",
+   "start": 27.3,
+   "end": 27.44
+  },
+  {
+   "w": "estacionamiento",
+   "start": 27.44,
+   "end": 28.1
+  },
+  {
+   "w": "cambia",
+   "start": 28.1,
+   "end": 28.78
+  },
+  {
+   "w": "su",
+   "start": 28.78,
+   "end": 28.88
+  },
+  {
+   "w": "uso,",
+   "start": 28.88,
+   "end": 29.14
+  },
+  {
+   "w": "por",
+   "start": 29.24,
+   "end": 29.68
+  },
+  {
+   "w": "eso",
+   "start": 29.68,
+   "end": 30.0
+  },
+  {
+   "w": "va",
+   "start": 30.0,
+   "end": 30.44
+  },
+  {
+   "w": "con",
+   "start": 30.44,
+   "end": 30.68
+  },
+  {
+   "w": "mayoría",
+   "start": 30.68,
+   "end": 30.92
+  },
+  {
+   "w": "calificada",
+   "start": 30.92,
+   "end": 31.68
+  },
+  {
+   "w": "y",
+   "start": 31.68,
+   "end": 32.18
+  },
+  {
+   "w": "la",
+   "start": 32.18,
+   "end": 32.34
+  },
+  {
+   "w": "obra",
+   "start": 32.34,
+   "end": 32.62
+  },
+  {
+   "w": "necesita",
+   "start": 32.62,
+   "end": 33.02
+  },
+  {
+   "w": "licencia",
+   "start": 33.02,
+   "end": 34.08
+  },
+  {
+   "w": "antes",
+   "start": 34.08,
+   "end": 34.68
+  },
+  {
+   "w": "de",
+   "start": 34.68,
+   "end": 34.86
+  },
+  {
+   "w": "empezar.",
+   "start": 34.86,
+   "end": 35.06
+  }
+ ]
+}

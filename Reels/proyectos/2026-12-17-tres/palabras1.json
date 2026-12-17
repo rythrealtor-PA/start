@@ -1,0 +1,614 @@
+{
+ "source": "raw/v1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 36.766667,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "tu",
+   "start": 0.26,
+   "end": 0.42
+  },
+  {
+   "w": "reglamento",
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "w": "interno",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "w": "no",
+   "start": 1.14,
+   "end": 1.28
+  },
+  {
+   "w": "regula",
+   "start": 1.28,
+   "end": 1.68
+  },
+  {
+   "w": "la",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "w": "convocatoria,",
+   "start": 1.84,
+   "end": 2.52
+  },
+  {
+   "w": "la",
+   "start": 2.56,
+   "end": 2.78
+  },
+  {
+   "w": "Junta",
+   "start": 2.78,
+   "end": 3.2
+  },
+  {
+   "w": "se",
+   "start": 3.2,
+   "end": 3.32
+  },
+  {
+   "w": "convoca",
+   "start": 3.32,
+   "end": 3.72
+  },
+  {
+   "w": "con",
+   "start": 3.72,
+   "end": 3.86
+  },
+  {
+   "w": "al",
+   "start": 3.86,
+   "end": 4.0
+  },
+  {
+   "w": "menos",
+   "start": 4.0,
+   "end": 4.3
+  },
+  {
+   "w": "5",
+   "start": 4.3,
+   "end": 4.68
+  },
+  {
+   "w": "días",
+   "start": 4.68,
+   "end": 4.92
+  },
+  {
+   "w": "naturales",
+   "start": 4.92,
+   "end": 5.46
+  },
+  {
+   "w": "de",
+   "start": 5.46,
+   "end": 5.5
+  },
+  {
+   "w": "anticipación,",
+   "start": 5.5,
+   "end": 6.16
+  },
+  {
+   "w": "con",
+   "start": 6.18,
+   "end": 6.3
+  },
+  {
+   "w": "aviso",
+   "start": 6.3,
+   "end": 6.72
+  },
+  {
+   "w": "y",
+   "start": 6.72,
+   "end": 6.9
+  },
+  {
+   "w": "con",
+   "start": 6.9,
+   "end": 7.06
+  },
+  {
+   "w": "carteles",
+   "start": 7.06,
+   "end": 7.54
+  },
+  {
+   "w": "pegados",
+   "start": 7.54,
+   "end": 8.04
+  },
+  {
+   "w": "en",
+   "start": 8.04,
+   "end": 8.32
+  },
+  {
+   "w": "todo",
+   "start": 8.32,
+   "end": 8.52
+  },
+  {
+   "w": "el",
+   "start": 8.52,
+   "end": 8.66
+  },
+  {
+   "w": "edificio.",
+   "start": 8.66,
+   "end": 9.16
+  },
+  {
+   "w": "Lo",
+   "start": 9.18,
+   "end": 9.46
+  },
+  {
+   "w": "dice",
+   "start": 9.46,
+   "end": 9.66
+  },
+  {
+   "w": "el",
+   "start": 9.66,
+   "end": 9.8
+  },
+  {
+   "w": "reglamento",
+   "start": 9.8,
+   "end": 10.14
+  },
+  {
+   "w": "de",
+   "start": 10.14,
+   "end": 10.28
+  },
+  {
+   "w": "la",
+   "start": 10.28,
+   "end": 10.34
+  },
+  {
+   "w": "Ley",
+   "start": 10.34,
+   "end": 10.58
+  },
+  {
+   "w": "de",
+   "start": 10.58,
+   "end": 10.84
+  },
+  {
+   "w": "Propiedad",
+   "start": 10.84,
+   "end": 11.18
+  },
+  {
+   "w": "Horizontal.",
+   "start": 11.18,
+   "end": 11.72
+  },
+  {
+   "w": "Convoca",
+   "start": 11.74,
+   "end": 12.16
+  },
+  {
+   "w": "al",
+   "start": 12.16,
+   "end": 12.22
+  },
+  {
+   "w": "presidente.",
+   "start": 12.22,
+   "end": 12.48
+  },
+  {
+   "w": "El",
+   "start": 12.92,
+   "end": 13.14
+  },
+  {
+   "w": "aviso",
+   "start": 13.14,
+   "end": 13.52
+  },
+  {
+   "w": "va",
+   "start": 13.52,
+   "end": 13.72
+  },
+  {
+   "w": "por",
+   "start": 13.72,
+   "end": 14.16
+  },
+  {
+   "w": "carta,",
+   "start": 14.16,
+   "end": 14.62
+  },
+  {
+   "w": "correo",
+   "start": 14.76,
+   "end": 15.06
+  },
+  {
+   "w": "electrónico",
+   "start": 15.06,
+   "end": 15.6
+  },
+  {
+   "w": "u",
+   "start": 15.6,
+   "end": 15.76
+  },
+  {
+   "w": "otro",
+   "start": 15.76,
+   "end": 16.04
+  },
+  {
+   "w": "medio",
+   "start": 16.04,
+   "end": 16.26
+  },
+  {
+   "w": "que",
+   "start": 16.26,
+   "end": 16.46
+  },
+  {
+   "w": "deje",
+   "start": 16.46,
+   "end": 16.58
+  },
+  {
+   "w": "constancia",
+   "start": 16.58,
+   "end": 17.18
+  },
+  {
+   "w": "de",
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "w": "que",
+   "start": 17.3,
+   "end": 17.38
+  },
+  {
+   "w": "se",
+   "start": 17.38,
+   "end": 17.54
+  },
+  {
+   "w": "entregó",
+   "start": 17.54,
+   "end": 18.02
+  },
+  {
+   "w": "y",
+   "start": 18.02,
+   "end": 18.22
+  },
+  {
+   "w": "se",
+   "start": 18.22,
+   "end": 18.32
+  },
+  {
+   "w": "recibió.",
+   "start": 18.32,
+   "end": 18.8
+  },
+  {
+   "w": "Además,",
+   "start": 18.9,
+   "end": 19.26
+  },
+  {
+   "w": "se",
+   "start": 19.4,
+   "end": 19.58
+  },
+  {
+   "w": "ponen",
+   "start": 19.58,
+   "end": 19.86
+  },
+  {
+   "w": "carteles",
+   "start": 19.86,
+   "end": 20.42
+  },
+  {
+   "w": "en",
+   "start": 20.42,
+   "end": 20.56
+  },
+  {
+   "w": "los",
+   "start": 20.56,
+   "end": 20.62
+  },
+  {
+   "w": "sitios",
+   "start": 20.62,
+   "end": 20.86
+  },
+  {
+   "w": "visibles",
+   "start": 20.86,
+   "end": 21.32
+  },
+  {
+   "w": "del",
+   "start": 21.32,
+   "end": 21.44
+  },
+  {
+   "w": "edificio.",
+   "start": 21.44,
+   "end": 21.98
+  },
+  {
+   "w": "Y",
+   "start": 22.0,
+   "end": 22.08
+  },
+  {
+   "w": "la",
+   "start": 22.08,
+   "end": 22.14
+  },
+  {
+   "w": "convocatoria",
+   "start": 22.14,
+   "end": 22.66
+  },
+  {
+   "w": "tiene",
+   "start": 22.66,
+   "end": 22.82
+  },
+  {
+   "w": "que",
+   "start": 22.82,
+   "end": 22.96
+  },
+  {
+   "w": "tener",
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "w": "día,",
+   "start": 23.16,
+   "end": 23.4
+  },
+  {
+   "w": "hora,",
+   "start": 23.6,
+   "end": 24.0
+  },
+  {
+   "w": "lugar",
+   "start": 24.1,
+   "end": 24.36
+  },
+  {
+   "w": "y",
+   "start": 24.36,
+   "end": 24.68
+  },
+  {
+   "w": "los",
+   "start": 24.68,
+   "end": 24.78
+  },
+  {
+   "w": "temas",
+   "start": 24.78,
+   "end": 25.14
+  },
+  {
+   "w": "a",
+   "start": 25.14,
+   "end": 25.28
+  },
+  {
+   "w": "tratar.",
+   "start": 25.28,
+   "end": 25.42
+  },
+  {
+   "w": "Si",
+   "start": 25.42,
+   "end": 25.78
+  },
+  {
+   "w": "la",
+   "start": 25.78,
+   "end": 25.98
+  },
+  {
+   "w": "sesión",
+   "start": 25.98,
+   "end": 26.4
+  },
+  {
+   "w": "no",
+   "start": 26.4,
+   "end": 26.52
+  },
+  {
+   "w": "se",
+   "start": 26.52,
+   "end": 26.66
+  },
+  {
+   "w": "celebra",
+   "start": 26.66,
+   "end": 27.14
+  },
+  {
+   "w": "en",
+   "start": 27.14,
+   "end": 27.22
+  },
+  {
+   "w": "la",
+   "start": 27.22,
+   "end": 27.24
+  },
+  {
+   "w": "fecha",
+   "start": 27.24,
+   "end": 27.52
+  },
+  {
+   "w": "prevista,",
+   "start": 27.52,
+   "end": 28.04
+  },
+  {
+   "w": "se",
+   "start": 28.06,
+   "end": 28.46
+  },
+  {
+   "w": "convoca",
+   "start": 28.46,
+   "end": 28.9
+  },
+  {
+   "w": "de",
+   "start": 28.9,
+   "end": 28.98
+  },
+  {
+   "w": "nuevo",
+   "start": 28.98,
+   "end": 29.24
+  },
+  {
+   "w": "de",
+   "start": 29.24,
+   "end": 29.46
+  },
+  {
+   "w": "la",
+   "start": 29.46,
+   "end": 29.52
+  },
+  {
+   "w": "misma",
+   "start": 29.52,
+   "end": 29.82
+  },
+  {
+   "w": "forma",
+   "start": 29.82,
+   "end": 30.26
+  },
+  {
+   "w": "dentro",
+   "start": 30.26,
+   "end": 30.98
+  },
+  {
+   "w": "de",
+   "start": 30.98,
+   "end": 31.28
+  },
+  {
+   "w": "los",
+   "start": 31.28,
+   "end": 31.42
+  },
+  {
+   "w": "3",
+   "start": 31.42,
+   "end": 31.66
+  },
+  {
+   "w": "días",
+   "start": 31.66,
+   "end": 31.92
+  },
+  {
+   "w": "naturales",
+   "start": 31.92,
+   "end": 32.5
+  },
+  {
+   "w": "siguientes.",
+   "start": 32.5,
+   "end": 33.08
+  },
+  {
+   "w": "Y",
+   "start": 33.08,
+   "end": 33.34
+  },
+  {
+   "w": "la",
+   "start": 33.34,
+   "end": 33.44
+  },
+  {
+   "w": "sesión",
+   "start": 33.44,
+   "end": 33.96
+  },
+  {
+   "w": "se",
+   "start": 33.96,
+   "end": 34.14
+  },
+  {
+   "w": "hace",
+   "start": 34.14,
+   "end": 34.4
+  },
+  {
+   "w": "en",
+   "start": 34.4,
+   "end": 35.06
+  },
+  {
+   "w": "el",
+   "start": 35.06,
+   "end": 35.24
+  },
+  {
+   "w": "mismo",
+   "start": 35.24,
+   "end": 35.54
+  },
+  {
+   "w": "edificio.",
+   "start": 35.54,
+   "end": 36.12
+  }
+ ]
+}

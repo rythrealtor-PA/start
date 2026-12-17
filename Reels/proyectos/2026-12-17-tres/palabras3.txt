@@ -1,0 +1,8 @@
+[00:00.0 - 00:04.0] Su vecino compró hace un año con una minuta, pero nunca inscribió su compra.
+[00:04.2 - 00:06.3] Para el quórum de la Junta, no cuenta.
+[00:06.4 - 00:09.9] El Tribunal Registral lo fijó en un precedente de observanza obligatoria.
+[00:10.5 - 00:14.1] Para el quórum, solo se cuentan los propietarios que tienen dominio inscrito.
+[00:14.5 - 00:17.9] Registros Públicos califica el acta con lo que dice la partida.
+[00:18.1 - 00:21.9] Si ahí sigue figurando el vendedor, el comprador no aparece.
+[00:22.3 - 00:26.8] Lo mismo pasa con el propietario que falleció y su sucesión, si no está inscrita.
+[00:26.8 - 00:33.1] Un titular inscrito que vote. El padrón de la Junta se arma por titularidad registral partida por partida.
