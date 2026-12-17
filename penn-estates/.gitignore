@@ -5,3 +5,4 @@ voices/
 *.mp4
 *.wav
 __pycache__/
+voice_samples/

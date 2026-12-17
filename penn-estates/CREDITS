@@ -6,5 +6,5 @@ Map data: © OpenStreetMap contributors, available under the Open Database Licen
   The credit "© OpenStreetMap contributors" stays visible in every video frame that shows the map.
 Routes: OSRM (Open Source Routing Machine) demo server on the OpenStreetMap road network, fastest car route (tools/routes.py -> routes.json).
 Addresses: US Census Bureau Geocoder (public domain) and OpenStreetMap Nominatim.
-Place icons (assets/icon_*.png) and the boundary reference screenshot: provided by the creator.
+Place icons (assets/icon_*.png, cut out as assets/cut_*.png) and the boundary reference screenshot: provided by the creator.
 No Google Maps or Google Earth imagery or data is used in the picture.
