@@ -65,7 +65,7 @@ function card(lines, k, y = 300) { if (k <= 0) return; g.save(); g.globalAlpha =
   g.fillStyle = C.ink; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach((l, i) => g.fillText(l, 0, 66 + i * 72)); g.restore(); }
 function credit() { g.font = '22px sans-serif'; g.fillStyle = 'rgba(32,33,36,.55)'; g.textAlign = 'right'; g.fillText('© OpenStreetMap contributors', W - 24, H - 28); }
 // ───────── scenes
-const DUR = SCENE === 'routes' ? 9 : 4;
+const DUR = SCENE === 'video1' ? 5 : SCENE === 'routes' ? 9 : 4;
 const ORDER = ['s1', 's2', 's3'];
 function sceneRoutes(t) {
   const all = [...Object.values(G.points).filter((_, i) => true), ...ORDER.flatMap(k => RT[k].pts)];
@@ -114,6 +114,36 @@ function scene3d(t) {
   base({ boundary: true, roadScale: 2.1, minPx: { minor: 4 } }); hlLakes(); streetNames(30, 700);
   billboard('welcome', CUT.welcome, 1, 700); credit();
 }
+// ───────── VIDEO 1 (5 s): Penn Estates centred and highlighted (0-2 s), then the camera pulls back while the three routes
+// draw from the starting points to the back gate (2-4 s), then the X and the message (4-5 s). No amenities, no lake highlight.
+const ease = u => { u = Math.min(1, Math.max(0, u)); return u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+const lerp = (a, b, u) => a + (b - a) * u, clamp01 = u => Math.min(1, Math.max(0, u));
+function camLerp(A, B, u) { const e = ease(u); return { s: Math.exp(lerp(Math.log(A.s), Math.log(B.s), e)), cx: lerp(A.cx, B.cx, e), cy: lerp(A.cy, B.cy, e), sx: lerp(A.sx, B.sx, e), sy: lerp(A.sy, B.sy, e) }; }
+function veil(k) {                                          // dims everything outside Penn Estates
+  if (k <= 0) return; g.save(); g.beginPath(); g.rect(0, 0, W, H);
+  G.boundary.forEach(([x, y], i) => { const [X, Y] = S(x, y); i ? g.lineTo(X, Y) : g.moveTo(X, Y); }); g.closePath();
+  g.fillStyle = `rgba(241,243,244,${.62 * k})`; g.fill('evenodd'); g.restore(); }
+function sceneVideo1(t) {
+  const camA = fit(bboxOf(G.boundary), 70, 330, 420);
+  const camB = fit(bboxOf([...ORDER.map(k => G.points[k]), G.points.dest, ...ORDER.flatMap(k => RT[k].pts)]), 90, 600, 380);
+  CAM = camLerp(camA, camB, (t - 2.0) / .7);
+  const zoomK = clamp01((t - 2.0) / .7);                   // 0 = Penn Estates close, 1 = the whole area
+  base({ boundary: false, roadScale: lerp(2.1, 1, zoomK), minPx: { minor: lerp(5, .9, zoomK), tertiary: lerp(5, 1.6, zoomK), secondary: lerp(5, 2.2, zoomK), primary: lerp(5, 3, zoomK), trunk: lerp(5, 3.6, zoomK), motorway: lerp(5, 4, zoomK) } });
+  // Penn Estates highlighted: the outline draws itself, the inside tints, the surroundings dim, then everything relaxes as the camera pulls back
+  const hk = ease((t - .15) / .7) * (1 - .55 * zoomK);
+  veil(hk); path(G.boundary, true); g.fillStyle = `rgba(66,133,244,${.07 * hk})`; g.fill();
+  stroke(upto(G.boundary, ease(t / .9)), lerp(6, 4, zoomK), C.bound, { dash: [16, 11] });
+  g.save(); g.globalAlpha = 1 - clamp01((t - 1.9) / .3); streetNames(32, 700); g.restore();
+  // the three routes, one after another, from the starting points to the back gate
+  const r0 = 2.15;
+  ORDER.forEach((k, i) => route(RT[k].pts, ease((t - r0 - i * .35) / 1.2), 9));
+  ORDER.forEach((k, i) => { const kk = clamp01((t - r0 - i * .35) / .2); if (kk > 0) startDot(...G.points[k], .6 + .4 * kk); });
+  const kp = clamp01((t - 2.0) / .25); if (kp > 0) pin(...G.points.dest, 1.1 * (.7 + .3 * kp));
+  // the X on the back gate and the message
+  const kx = clamp01((t - 4.0) / .18); if (kx > 0) xBadge(...G.points.dest, kx < 1 ? .4 + .9 * kx : 1);
+  credit();                                                // silent, no text: the creator adds voice and captions in the edit
+}
 function render(t) {
+  if (SCENE === 'video1') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo1(t); return; }
   if (SCENE === 'hoa3d') { g.setTransform(1, 0, 0, 1, 0, 0); scene3d(t); return; } g.setTransform(1, 0, 0, 1, 0, 0); if (SCENE === 'hoa') sceneHoa(t); else if (SCENE === 'check') sceneCheck(t); else sceneRoutes(t); }
 window.DUR = DUR; window.EV = []; window.TEXTS = () => []; window.render = render; window.READY = true;
