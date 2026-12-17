@@ -1,0 +1,56 @@
+{
+ "overlays": [
+  {
+   "style": "3-one-behind",
+   "start": 14.5,
+   "end": 18.02,
+   "overlap": 100,
+   "min_top": 245,
+   "in": 0.35,
+   "out": 0.3,
+   "lines": [
+    {
+     "image": "img/v3_registro.jpg",
+     "width": 720,
+     "height": 330,
+     "border": 0,
+     "radius": 30,
+     "rotate": -3,
+     "shadow": 0.45
+    }
+   ]
+  }
+ ],
+ "backgrounds": [
+  {
+   "video": "img/bg3_0.mp4",
+   "start": 0.0,
+   "end": 4.14,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg3_1.mp4",
+   "start": 6.4,
+   "end": 10.24,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg3_2.mp4",
+   "start": 28.22,
+   "end": 33.15,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}
