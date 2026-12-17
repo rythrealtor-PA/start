@@ -1,0 +1,10 @@
+Penn Estates map videos — data and credits
+
+Map data: © OpenStreetMap contributors, available under the Open Database License (ODbL 1.0), https://www.openstreetmap.org/copyright.
+  Roads, lakes, rivers, building and amenity locations, and the Penn Estates census-designated-place boundary (OSM relation 8178091)
+  were downloaded from api.openstreetmap.org (map calls, December 2026) and redrawn in our own flat style (tools/prep.py -> geo.json).
+  The credit "© OpenStreetMap contributors" stays visible in every video frame that shows the map.
+Routes: OSRM (Open Source Routing Machine) demo server on the OpenStreetMap road network, fastest car route (tools/routes.py -> routes.json).
+Addresses: US Census Bureau Geocoder (public domain) and OpenStreetMap Nominatim.
+Place icons (assets/icon_*.png) and the boundary reference screenshot: provided by the creator.
+No Google Maps or Google Earth imagery or data is used in the picture.

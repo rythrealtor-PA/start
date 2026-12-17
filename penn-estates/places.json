@@ -1,0 +1,11 @@
+{
+ "_note": "lat/lon (WGS84). Sources: OpenStreetMap objects (welcome center building 575387112 with addr 525 Penn Estates Drive; pools 575378103/817648030 by Somerset Drive; pitches by Mill Drive & Penn Estates Drive; lakes 575380849-51), US Census geocoder (1004 Main St, 2274 Storm Rd), OSM Dunkin' with addr 28 Alger Ave. dest = 87 Penn Estates Dr: NOT CONFIRMED (no public geocoder has it) - placeholder at the welcome-center gate until the creator sends its pin.",
+ "starts": {"s1": [40.983793, -75.200124], "s2": [41.036370, -75.304181], "s3": [40.968357, -75.278448]},
+ "dest": [41.042456, -75.232999],
+ "dest_confirmed": false,
+ "welcome": [41.042456, -75.232999],
+ "pool": [41.04006, -75.23794],
+ "sports": [41.0387, -75.2392],
+ "lakes": {"highland": [41.036119, -75.230637], "upper_twin": [41.032513, -75.232602], "lower_twin": [41.031138, -75.236774]},
+ "gates": {"ne": [41.04242, -75.23277], "sw": [41.02131, -75.25392]}
+}
