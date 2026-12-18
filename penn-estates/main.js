@@ -66,7 +66,7 @@ function card(lines, k, y = 300) { if (k <= 0) return; g.save(); g.globalAlpha =
   g.fillStyle = C.ink; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach((l, i) => g.fillText(l, 0, 66 + i * 72)); g.restore(); }
 function credit() { g.font = '22px sans-serif'; g.fillStyle = 'rgba(32,33,36,.55)'; g.textAlign = 'right'; g.fillText('© OpenStreetMap contributors', W - 24, H - 28); }
 // ───────── scenes
-const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'video3' ? 10 : SCENE === 'video4' ? 7 : SCENE === 'routes' ? 9 : 4;
+const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'video3' ? 10 : SCENE === 'video4' ? 7 : SCENE === 'video5' ? 7 : SCENE === 'routes' ? 9 : 4;
 const ORDER = ['s1', 's2', 's3'];
 function sceneRoutes(t) {
   const all = [...Object.values(G.points).filter((_, i) => true), ...ORDER.flatMap(k => RT[k].pts)];
@@ -549,7 +549,43 @@ function sceneVideo4(t) {
   peLabel(Z4(40, -1.8), Z4(8, -1.8), 'Crestwood Drive'); peLabel(Z4(-2.4, 22), Z4(-6, 50), 'Lakeside Drive');
   credit();
 }
+// ───────── VIDEO 5 (7 s): from the Highland Lake beach lot (where video 4 ends) to Upper Twin Lake at Lake Drive & Blue Beech Drive.
+// The car backs out, turns through the lot onto Crestwood Drive, takes Lakeside Drive and Lake Drive, and drives down a short
+// lake-access spur to the water (6 s door to door); the last second holds on the arrival. North-up camera, as at the end of video 4,
+// so the arrival reads like the creator's reference (Lake Drive through the junction, Blue Beech Drive to the right, the lake bottom-left).
+// No sand around the lake, as asked. The spur is drawn after the reference image; everything else is OpenStreetMap's.
+const RT5 = await (await fetch('routes5.json')).json();
+const Z5 = frameFn(RT5.z5.frame);
+const SPUR5 = [Z5(22, 1.4), ...bez(Z5, [22, 1.4], [19, 14], [15.5, 24], [14.6, 34.5], 12)];
+const FWD5 = mkPath([Z4(29, 9.8), Z4(36, 9.6), ...bez(Z4, [36, 9.6], [60, 9.4], [60, -1.2], [40, -1.2], 16), ...RT5.route.slice(1), ...SPUR5.slice(1)]);
+function car5Pose(t) {                                       // 0-0.8 s backing out (nose swings to face along the lot), 0.8-6 s driving, then parked at the water
+  if (t < .8) { const ph = Math.PI / 2 * ease2(t / .8), R = 6, a = 35 - R + R * Math.cos(ph), b = 15.8 - R * Math.sin(ph), P0 = Z4(a, b), P1 = Z4(a + Math.sin(ph), b + Math.cos(ph)); return [P0[0], P0[1], P1[0] - P0[0], P1[1] - P0[1]]; }
+  const d = FWD5.T * easeSine((t - .8) / 5.2), [x, y] = FWD5.at(d), [ax, ay] = FWD5.at(d + 4), [bx2, by2] = FWD5.at(d - 4); return [x, y, ax - bx2, ay - by2]; }
+const ZC5 = Z5(-4, 6);
+function camV5(t) {
+  const s = Math.exp(mono([[0, 10.9], [1.5, 4.6], [4.3, 4.6], [5.6, 6.8], [6.3, 7.6], [7, 7.8]].map(([a, b]) => [a, Math.log(b)]), t));
+  let cx = 0, cy = 0; for (let k = -6; k <= 6; k++) { const [x, y] = car5Pose(Math.min(7, Math.max(0, t + k * .05))); cx += x / 13; cy += y / 13; }
+  const w4 = mono([[0, .55], [1.1, 0], [7, 0]], t), w5 = mono([[0, 0], [4.8, 0], [6.1, .55], [7, .6]], t);
+  cx += (ZC4[0] - cx) * w4 + (ZC5[0] - cx) * w5; cy += (ZC4[1] - cy) * w4 + (ZC5[1] - cy) * w5;
+  const Dm = 2400 / s; return { ...tilt({ s, cx, cy, sx: W / 2, sy: mono([[0, 880], [1.4, 760], [4.6, 760], [6.3, 900], [7, 900]], t) }, 48, Dm, Dm * 5), rot: 0 };
+}
+function spur5() {                                           // the lake-access spur: road casing and surface, a rounded end at the water
+  const end = SPUR5[SPUR5.length - 1], ring = r => Array.from({ length: 24 }, (_, i) => [end[0] + Math.cos(i / 24 * Math.PI * 2) * r, end[1] + Math.sin(i / 24 * Math.PI * 2) * r, 0]);
+  strokeW(SPUR5, 8.6, 2.9, C.minorCase); poly3(ring(5.3), C.minorCase); strokeW(SPUR5, 7, .9, C.minor); poly3(ring(4.5), C.minor);
+  strokeW(RT5.z5.lakedr.slice(0, 4), 7, .9, C.minor);       // re-lay Lake Drive's surface over the spur's casing at the mouth
+}
+function sceneVideo5(t) {
+  const [x, y, hx, hy] = car5Pose(t); CARNOW = [x, y]; CAM = camV5(t);
+  baseV2(1, () => { for (const nm of ['Highland Lake', 'Upper Twin Lake']) if (path(G.lakes[nm], true)) { g.fillStyle = '#3E8FC6'; g.fill(); } });
+  spur5(); zone2Flat(); zone3Flat(); zone4Flat();
+  const objs = [...(welcomeCenter(1) || []), ...zone2Objs(), ...zone3Objs(), ...zone4Objs(), carAt(x, y, hx, hy, t)];
+  objs.sort((a, b) => a.d - b.d).forEach(o => o.draw());
+  peLabel(Z4(40, -1.8), Z4(8, -1.8), 'Crestwood Drive'); peLabel(Z4(-2.4, 22), Z4(-6, 50), 'Lakeside Drive'); peLabel(FWD5.at(230), FWD5.at(262), 'Lakeside Drive');
+  peLabel(Z5(62, .4), Z5(30, 1.7), 'Lake Drive'); peLabel(Z5(-16, 8.8), Z5(-46, 25.3), 'Lake Drive'); peLabel(Z5(-2.6, -7), Z5(-14.6, -39), 'Blue Beech Drive');
+  credit();
+}
 function render(t) {
+  if (SCENE === 'video5') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo5(t); return; }
   if (SCENE === 'video4') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo4(t); return; }
   if (SCENE === 'video3') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo3(t); return; }
   if (SCENE === 'video2') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo2(t); return; }
