@@ -66,7 +66,7 @@ function card(lines, k, y = 300) { if (k <= 0) return; g.save(); g.globalAlpha =
   g.fillStyle = C.ink; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach((l, i) => g.fillText(l, 0, 66 + i * 72)); g.restore(); }
 function credit() { g.font = '22px sans-serif'; g.fillStyle = 'rgba(32,33,36,.55)'; g.textAlign = 'right'; g.fillText('© OpenStreetMap contributors', W - 24, H - 28); }
 // ───────── scenes
-const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'routes' ? 9 : 4;
+const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'video3' ? 10 : SCENE === 'routes' ? 9 : 4;
 const ORDER = ['s1', 's2', 's3'];
 function sceneRoutes(t) {
   const all = [...Object.values(G.points).filter((_, i) => true), ...ORDER.flatMap(k => RT[k].pts)];
@@ -285,7 +285,212 @@ function nameOn(nm, J, off, line) {                        // a street name laid
   g.save(); g.translate((A[0] + B[0]) / 2, (A[1] + B[1]) / 2); g.rotate(a); g.font = '600 36px Jost'; g.textAlign = 'center'; g.textBaseline = 'middle';
   g.lineWidth = 9; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.strokeText(nm, 0, 0); g.fillStyle = '#3C4043'; g.fillText(nm, 0, 0); g.restore(); }
 function stopDot(x, y, k = 1) { const P0 = S(x, y); if (!P0) return; const [X, Y] = P0; g.beginPath(); g.arc(X, Y, 15 * k, 0, 7); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 6 * k; g.strokeStyle = C.ink; g.stroke(); g.beginPath(); g.arc(X, Y, 5.5 * k, 0, 7); g.fillStyle = C.ink; g.fill(); }
+// ───────── VIDEO 3 (10 s): the car leaves the Welcome Center (zone 1) and drives Penn Estates Drive to the pool, playground and
+// clubhouse (zone 2, a 1 s stop in the lot), then on to the sports courts (zone 3), where it parks for the last 2 s. The camera follows
+// the car the whole time; zones 2 and 3 are part of the 3D base and come into view as the car approaches. Footprints of the pools,
+// the pool lot aisle, the courts, the field and the ball diamond are OpenStreetMap's; the clubhouse, playground, deck and the small
+// lot at the courts are laid out after the creator's reference images.
+const RT3 = await (await fetch('routes3.json')).json();
+const frameFn = F => (a, b, z) => { const q = [F.o[0] + F.a[0] * a + F.b[0] * b, F.o[1] + F.a[1] * a + F.b[1] * b]; return z === undefined ? q : [q[0], q[1], z]; };
+const Z2 = frameFn(RT3.z2.frame), Z3 = frameFn(RT3.z3.frame);
+const rectF = (F, a0, a1, b0, b1) => [F(a0, b0), F(a1, b0), F(a1, b1), F(a0, b1)];
+function flat(pts, fill, edge, lw = 1.4) { if (!poly3(pts.map(p => [p[0], p[1], 0]), fill)) return; if (edge) { g.lineWidth = lw; g.strokeStyle = edge; g.stroke(); } }
+const gl = (pts, col = 'rgba(255,255,255,.95)', wm = .12, minPx = 1.2) => strokeW(pts, wm, minPx, col);
+function seg3(p, q, wm, minPx, col) { const A = S(...p), B = S(...q); if (!A || !B) return; g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.lineWidth = Math.max(minPx, wm * CAM.s * (A[2] + B[2]) / 2); g.strokeStyle = col; g.lineCap = 'round'; g.stroke(); }
+function outline3(pts3, col, wPx) { g.beginPath(); for (let i = 0; i < pts3.length; i++) { const q2 = S(...pts3[i]); if (!q2) return; i ? g.lineTo(q2[0], q2[1]) : g.moveTo(q2[0], q2[1]); } g.lineWidth = wPx; g.strokeStyle = col; g.stroke(); }
+const circF = (F, x, y, r, a0 = 0, a1 = Math.PI * 2, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * i / n; return F(x + Math.cos(a) * r, y + Math.sin(a) * r); });
+function courtF(P) {                                         // a court's own frame from its OSM footprint: x along the long side, y across
+  const p = P.slice(0, 4), c = [p.reduce((s2, q) => s2 + q[0], 0) / 4, p.reduce((s2, q) => s2 + q[1], 0) / 4];
+  const e1 = [p[1][0] - p[0][0], p[1][1] - p[0][1]], e2 = [p[2][0] - p[1][0], p[2][1] - p[1][1]], l1 = Math.hypot(...e1), l2 = Math.hypot(...e2);
+  const [ax, L, Wd] = l1 >= l2 ? [[e1[0] / l1, e1[1] / l1], l1, l2] : [[e2[0] / l2, e2[1] / l2], l2, l1], ay = [-ax[1], ax[0]];
+  return { c, ax, L, Wd, F: (x, y, z) => { const q = [c[0] + ax[0] * x + ay[0] * y, c[1] + ax[1] * x + ay[1] * y]; return z === undefined ? q : [q[0], q[1], z]; } }; }
+const facing = (a, b, ctr) => { const mx = (a[0] + b[0]) / 2 - ctr[0], my = (a[1] + b[1]) / 2 - ctr[1]; return mx * Math.sin(CAM.rot || 0) + my * Math.cos(CAM.rot || 0) > 0; };
+function wallQuad(a, b, u0, u1, z0, z1, col, edge) { const P = u => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]; const p0 = P(u0), p1 = P(u1);
+  poly3([[p0[0], p0[1], z0], [p1[0], p1[1], z0], [p1[0], p1[1], z1], [p0[0], p0[1], z1]], col, edge); }
+// a cabin with a gable roof: walls, a stone footing, windows and a door on the walls that face the camera, then the roof
+function house(F, a0, a1, b0, b1, H, rise, o) {
+  const foot = rectF(F, a0, a1, b0, b1), ctr = F((a0 + a1) / 2, (b0 + b1) / 2);
+  return { d: depthOf(...ctr), draw: () => prism(foot, 0, H, o.wall, () => {
+    for (let i = 0; i < 4; i++) { const a = foot[i], b = foot[(i + 1) % 4]; if (!facing(a, b, ctr)) continue; const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (o.stone) wallQuad(a, b, 0, 1, 0, .8, o.stone, 'rgba(0,0,0,.15)');
+      const nW = Math.max(1, Math.floor(L / 4.2)); for (let k = 0; k < nW; k++) { const uc = (k + .5) / nW, hw = .55 / L;
+        if (o.door && i % 2 === 0 && k === Math.floor(nW / 2)) wallQuad(a, b, uc - .5 / L, uc + .5 / L, 0, 2.1, '#5A3B26', 'rgba(0,0,0,.3)');
+        else wallQuad(a, b, uc - hw, uc + hw, 1.3, 2.4, '#2F3A45', 'rgba(255,255,255,.55)'); } }
+    const ov = .6, m = (b0 + b1) / 2, e = [F(a0 - ov, b0 - ov, H), F(a1 + ov, b0 - ov, H), F(a1 + ov, b1 + ov, H), F(a0 - ov, b1 + ov, H)], r0 = F(a0 - ov, m, H + rise), r1 = F(a1 + ov, m, H + rise);
+    for (const tri of [[F(a0, b0, H), F(a0, b1, H), F(a0, m, H + rise)], [F(a1, b0, H), F(a1, b1, H), F(a1, m, H + rise)]]) poly3(tri, shadeCol(o.wall, faceShade(...tri) * .92), 'rgba(0,0,0,.18)');
+    const faces = [[e[0], e[1], r1, r0], [e[2], e[3], r0, r1]].map(q => ({ q, d: depthOf((q[0][0] + q[1][0]) / 2, (q[0][1] + q[1][1]) / 2) })).sort((p1, p2) => p1.d - p2.d);
+    for (const f of faces) poly3(f.q, shadeCol(o.roof, faceShade(...f.q.slice(0, 3))), 'rgba(40,25,15,.4)');
+    seg3(r0, r1, .15, 1.2, shadeCol(o.roof, .7)); }) }; }
+function box3(F, a0, a1, b0, b1, z0, z1, rgb, top) { const foot = rectF(F, a0, a1, b0, b1), ctr = F((a0 + a1) / 2, (b0 + b1) / 2);
+  return { d: depthOf(...ctr), draw: () => prism(foot, z0, z1, rgb, (pts, zz) => poly3(pts.map(([x, y]) => [x, y, zz]), top || shadeCol(rgb, 1.08), 'rgba(0,0,0,.2)')) }; }
+function tree(p, r, h) { return { d: depthOf(...p), draw: () => {
+  const sh = S(p[0] + r * .45, p[1] + r * .25, 0), top = S(p[0], p[1], h * .72); if (!sh || !top) return;
+  g.beginPath(); g.ellipse(sh[0], sh[1], r * CAM.s * sh[2], r * CAM.s * sh[2] * .6, 0, 0, 7); g.fillStyle = 'rgba(0,0,0,.10)'; g.fill();
+  seg3([p[0], p[1], 0], [p[0], p[1], h * .5], .35, 1.5, '#7A5A3C');
+  const R = r * CAM.s * top[2], grd = g.createRadialGradient(top[0] - R * .35, top[1] - R * .45, R * .1, top[0], top[1], R);
+  grd.addColorStop(0, '#9BCB78'); grd.addColorStop(1, '#4E8A3B'); g.beginPath(); g.arc(top[0], top[1], R, 0, 7); g.fillStyle = grd; g.fill(); } }; }
+// ── zone 2: the pool lot (OSM aisle 930560236), clubhouse, playground, pool deck with the two OSM pools, a pool house
+const Z2A = RT3.z2.aisle;
+function stalls(A, off, skip0, skip1) { for (const side of [-1, 1]) { const ln = offsetLine(A, side * off); let acc = 0;
+  for (let i = 1; i < ln.length; i++) { const a = ln[i - 1], b = ln[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]), dx = (b[0] - a[0]) / L, dy = (b[1] - a[1]) / L;
+    for (let s2 = 1.4; s2 < L; s2 += 2.8) { const dd = acc + s2; if (dd < skip0 || dd > skip1) continue; const x = a[0] + dx * s2, y = a[1] + dy * s2;
+      gl([[x + dy * side * 1.6, y - dx * side * 1.6], [x - dy * side * 2.4, y + dx * side * 2.4]], 'rgba(255,255,255,.85)', .12, 1.2); } acc += L; } } }
+function zone2Flat() {
+  flat(rectF(Z2, -15, 21, -9, -.5), '#CFE2C0', '#BAC3CA', 2);                                   // the grass island inside the loop
+  const lo = offsetLine(Z2A, -7.5), li = offsetLine(Z2A, 7.5); flat([...lo, ...li.slice().reverse()], '#6B7076');
+  stalls(Z2A, 6.6, 9, 52);
+  for (const r of [[-34, -24, 16, 22], [-62, -24, 21, 24.5], [-36, -33, 8, 21], [-63, -60, 8, 21]]) flat(rectF(Z2, ...r), '#E4DFD4', '#D2CBBE');   // walks
+  const oct = [[-59, -6], [-37, -6], [-34, -3], [-34, 5], [-37, 8], [-59, 8], [-62, 5], [-62, -3]].map(([a, b]) => Z2(a, b));
+  flat(oct, '#C99F69'); gl([...oct, oct[0]], '#8B6A47', .5, 2);                                  // playground mulch
+  const deck = [[-61, 20], [-61, 48], [-108, 48], [-108, 29], [-85, 29], [-85, 20]].map(([a, b]) => Z2(a, b));
+  flat(deck, '#E6E1D6', '#CFC8BA', 2);
+  for (let a = -106; a < -61; a += 3) gl([Z2(a, 29.5), Z2(a, 47.5)], 'rgba(0,0,0,.05)', .06, .8);
+  for (const P of RT3.z2.pools) { if (!poly3(P.map(([x, y]) => [x, y, 0]), '#3FA9E6')) continue; g.save(); g.clip();
+    const K = courtF(P); for (let k = -K.Wd; k <= K.Wd; k += 1.6) { const pts = []; for (let x = -K.L / 2 - 1; x <= K.L / 2 + 1; x += .8) pts.push(K.F(x, k + Math.sin(x * 1.3 + k * 2) * .35)); gl(pts, 'rgba(190,232,252,.55)', .12, 1); }
+    g.restore(); gl([...P], '#FFFFFF', .45, 2); }
+}
+function zone2Objs() {
+  const o = [];
+  o.push(house(Z2, -46, -32, 10, 20, 3.4, 2.6, { wall: [150, 100, 62], roof: [112, 74, 48], stone: '#8E8A84', door: true }));
+  o.push(house(Z2, -58, -52, 38, 44, 2.6, 1.6, { wall: [226, 214, 190], roof: [120, 80, 55] }));
+  // playground: two towers with a bridge, three slides, a swing set, a climbing net, monkey bars, a bench
+  const tower = (a, b, roof) => { const P = [[-1.1, -1.1], [1.1, -1.1], [1.1, 1.1], [-1.1, 1.1]].map(([x, y]) => [a + x, b + y]);
+    return { d: depthOf(...Z2(a, b)), draw: () => { for (const [x, y] of P) seg3(Z2(x, y, 0), Z2(x, y, 2.7), .16, 1.4, '#D9C27A');
+      poly3(P.map(([x, y]) => Z2(x, y, 1.5)), '#A87A4E', 'rgba(0,0,0,.25)');
+      const apex = Z2(a, b, 3.9), E = P.map(([x, y]) => Z2(x + Math.sign(x - a) * .25, y + Math.sign(y - b) * .25, 2.7));
+      E.map((p, i) => ({ q: [p, E[(i + 1) % 4], apex], d: depthOf((p[0] + E[(i + 1) % 4][0]) / 2, (p[1] + E[(i + 1) % 4][1]) / 2) })).sort((p1, p2) => p1.d - p2.d).forEach(f => poly3(f.q, shadeCol(roof, faceShade(...f.q)), 'rgba(0,0,0,.25)')); } }; };
+  o.push(tower(-52, 2.5, [214, 64, 52]), tower(-45, 3, [52, 110, 210]));
+  const slide = (p0, p1, w, col) => ({ d: depthOf((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2), draw: () => { const A = Z2(...p0.slice(0, 2)), B = Z2(...p1.slice(0, 2)), dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy), nx = -dy / L * w / 2, ny = dx / L * w / 2;
+    poly3([[A[0] + nx, A[1] + ny, p0[2]], [B[0] + nx, B[1] + ny, p1[2]], [B[0] - nx, B[1] - ny, p1[2]], [A[0] - nx, A[1] - ny, p0[2]]], col, 'rgba(0,0,0,.3)'); } });
+  o.push({ d: depthOf(...Z2(-48.5, 2.7)), draw: () => poly3([Z2(-50.9, 2.0, 1.5), Z2(-46.1, 2.4, 1.5), Z2(-46.1, 3.4, 1.5), Z2(-50.9, 3.0, 1.5)], '#B98A5C', 'rgba(0,0,0,.3)') });
+  o.push(slide([-53.1, 1.2, 1.5], [-56, -3, .2], .9, '#F2C230'), slide([-44.5, 1.9, 1.5], [-41.5, -2.5, .2], .9, '#E04A3A'), slide([-43.9, 4, 1.5], [-40.8, 6.8, .2], .9, '#3B82D6'));
+  o.push({ d: depthOf(...Z2(-38, 2.5)), draw: () => { const top = [Z2(-38, -.8, 2.4), Z2(-38, 5.8, 2.4)];
+    for (const [bb, tz] of [[-.8, 0], [5.8, 1]]) { seg3(Z2(-39.3, bb, 0), top[tz], .14, 1.3, '#3A6FB5'); seg3(Z2(-36.7, bb, 0), top[tz], .14, 1.3, '#3A6FB5'); }
+    seg3(top[0], top[1], .16, 1.4, '#3A6FB5');
+    for (const bb of [1.2, 3.8]) { seg3(Z2(-38, bb - .3, 2.4), Z2(-38, bb - .3, .6), .05, 1, '#555'); seg3(Z2(-38, bb + .3, 2.4), Z2(-38, bb + .3, .6), .05, 1, '#555'); poly3([Z2(-38.2, bb - .35, .6), Z2(-37.8, bb - .35, .6), Z2(-37.8, bb + .35, .6), Z2(-38.2, bb + .35, .6)], '#222'); } } });
+  o.push({ d: depthOf(...Z2(-58, 4.5)), draw: () => { const C0 = [[-59.6, 3], [-56.4, 3], [-56.4, 6.2], [-59.6, 6.2]], apex = Z2(-58, 4.6, 3.3);
+    for (const z of [1.1, 2.2]) { const k = 1 - z / 3.3; outline3([...C0, C0[0]].map(([a, b]) => Z2(-58 + (a + 58) * k, 4.6 + (b - 4.6) * k, z)), '#C8442F', 1.4); }
+    for (const [a, b] of C0) seg3(Z2(a, b, 0), apex, .1, 1.3, '#C8442F'); } });
+  o.push({ d: depthOf(...Z2(-57.5, -2.5)), draw: () => { for (const bb of [-3.1, -1.9]) { seg3(Z2(-60.5, bb, 2.0), Z2(-54.5, bb, 2.0), .1, 1.3, '#E0A21E'); seg3(Z2(-60.5, bb, 0), Z2(-60.5, bb, 2.0), .1, 1.3, '#E0A21E'); seg3(Z2(-54.5, bb, 0), Z2(-54.5, bb, 2.0), .1, 1.3, '#E0A21E'); }
+    for (let a = -60; a <= -55; a += .8) seg3(Z2(a, -3.1, 2.0), Z2(a, -1.9, 2.0), .06, 1, '#E0A21E'); } });
+  o.push(box3(Z2, -42, -40.2, -5.2, -4.6, 0, .45, [140, 98, 60]));
+  for (const [a0, a1, b0, b1] of [[-101, -100.3, 44.3, 46.5], [-97, -96.3, 44.3, 46.5], [-93, -92.3, 44.3, 46.5], [-64, -61.8, 27, 27.7], [-64, -61.8, 31, 31.7], [-64, -61.8, 35, 35.7]]) o.push(box3(Z2, a0, a1, b0, b1, 0, .35, [245, 245, 240]));
+  for (const [a, b] of [[-67.5, 24.6], [-87.5, 38]]) o.push({ d: depthOf(...Z2(a, b)), draw: () => { for (const db of [-.4, .4]) { seg3(Z2(a, b + db, 0), Z2(a, b + db, .9), .06, 1.2, '#C9CED4'); seg3(Z2(a, b + db, .9), Z2(a + (a < -80 ? -.5 : .5), b + db, .6), .06, 1.2, '#C9CED4'); } } });
+  for (const [a, b, r] of [[-5, -4.5, 3.2], [10, -4.5, 3], [-12, 22, 3.6], [5, 23, 3.4], [20, 21, 3.2], [-66, 12, 3.4], [-112, 38, 3.8], [-104, 53, 3.6], [-80, 53, 3.4], [-48, 30, 3.2], [-30, 28, 3.4], [-70, -6, 3]]) o.push(tree(Z2(a, b), r, r * 2.4));
+  return o;
+}
+// ── zone 3: the courts (OSM pitches), the field and ball diamond on the recreation ground, and a small lot off Penn Estates Drive
+const PIT = RT3.z3.pitches, BB = PIT.filter(p => p.sport === 'basketball'), TN = PIT.filter(p => p.sport === 'tennis'), VB = PIT.find(p => p.sport === 'beachvolleyball'), BS = PIT.find(p => p.sport === 'baseball');
+function zone3Flat() {
+  flat(RT3.z3.ground, '#E7E2CB'); gl([...RT3.z3.ground], 'rgba(255,255,255,.9)', .25, 1.5);
+  // the lot by the courts, its driveway and a walk to the courts
+  flat(rectF(Z3, 8, 20, 1.5, 9), '#6B7076'); flat(rectF(Z3, -6, 32, 8, 22), '#6B7076');
+  for (let a = -4.6; a <= 30.6; a += 2.8) gl([Z3(a, 16.2), Z3(a, 21.6)], 'rgba(255,255,255,.85)', .12, 1.2);
+  flat(rectF(Z3, 3, 7, 22, 30), '#E4DFD4', '#D2CBBE');
+  // the field with its lines and the ball diamond (home plate at the OSM apex)
+  const fl = rectF(Z3, 54, 96, 36, 68); gl([...fl, fl[0]], '#fff', .14, 1.3); gl([Z3(75, 36), Z3(75, 68)], '#fff', .14, 1.3); gl(circF(Z3, 75, 52, 6), '#fff', .14, 1.3);
+  for (const [a0, a1] of [[54, 61], [96, 89]]) gl([Z3(a0, 44), Z3(a1, 44), Z3(a1, 60), Z3(a0, 60)], '#fff', .14, 1.3);
+  const P = BS.pts, H = P[0], arc = P.slice(1, -1), m = arc.reduce((a, q) => [a[0] + q[0] / arc.length, a[1] + q[1] / arc.length], [0, 0]);
+  const dl = Math.hypot(m[0] - H[0], m[1] - H[1]), dir = [(m[0] - H[0]) / dl, (m[1] - H[1]) / dl], R = (v, th) => [v[0] * Math.cos(th) - v[1] * Math.sin(th), v[0] * Math.sin(th) + v[1] * Math.cos(th)];
+  const at = (v, d) => [H[0] + v[0] * d, H[1] + v[1] * d];
+  flat(P, '#DCDDB9');
+  const dirt = [H]; for (let i = 0; i <= 16; i++) dirt.push(at(R(dir, -Math.PI / 4 - .05 + (Math.PI / 2 + .1) * i / 16), 20)); flat(dirt, '#DDA36D');
+  const B1 = at(R(dir, -Math.PI / 4), 13.5), B2 = at(dir, 19.1), B3 = at(R(dir, Math.PI / 4), 13.5);
+  const inset = q => [H[0] + (q[0] - H[0]) * .82 + dir[0] * 1.6, H[1] + (q[1] - H[1]) * .82 + dir[1] * 1.6];
+  flat([inset(H), inset(B1), inset(B2), inset(B3)], '#DCDDB9'); flat(circF((x, y) => [x, y], H[0], H[1], 2.6, 0, Math.PI * 2, 18), '#DDA36D');
+  flat(circF((x, y) => [x, y], ...at(dir, 9.5), 1.6, 0, Math.PI * 2, 16), '#D4975F');
+  for (const s2 of [-1, 1]) gl([H, at(R(dir, s2 * Math.PI / 4), 30)], '#fff', .12, 1.2);
+  for (const b of [B1, B2, B3, H]) flat(circF((x, y) => [x, y], b[0], b[1], .45, Math.PI / 4, Math.PI * 2 + Math.PI / 4, 4), '#fff');
+  // courts: surrounds, surfaces, lines
+  for (const p of TN) { const K = courtF(p.pts); flat(rectF(K.F, -K.L / 2 - 5.2, K.L / 2 + 5.2, -K.Wd / 2 - 2.4, K.Wd / 2 + 2.4), '#93A6BA'); }
+  for (const p of BB) { const K = courtF(p.pts); flat(rectF(K.F, -K.L / 2 - 1.4, K.L / 2 + 1.4, -K.Wd / 2 - 1.4, K.Wd / 2 + 1.4), '#93A6BA'); }
+  for (const p of TN) { const K = courtF(p.pts), F = K.F, hl = K.L / 2, hw = K.Wd / 2; flat(rectF(F, -hl, hl, -hw, hw), '#3E6BAA');
+    const o = rectF(F, -hl, hl, -hw, hw); gl([...o, o[0]]); for (const s2 of [-1, 1]) gl([F(-hl, s2 * (hw - 1.37)), F(hl, s2 * (hw - 1.37))]);
+    for (const s2 of [-1, 1]) gl([F(s2 * 6.4, -(hw - 1.37)), F(s2 * 6.4, hw - 1.37)]); gl([F(-6.4, 0), F(6.4, 0)]); }
+  for (const p of BB) { const K = courtF(p.pts), F = K.F, hl = K.L / 2, hw = K.Wd / 2, full = p.hoops >= 2; flat(rectF(F, -hl, hl, -hw, hw), '#4573B0');
+    const o = rectF(F, -hl, hl, -hw, hw); gl([...o, o[0]]);
+    if (full) { gl([F(0, -hw), F(0, hw)]); gl(circF(F, 0, 0, 1.8)); }
+    for (const s2 of full ? [-1, 1] : [1]) { const xb = s2 * hl, kd = Math.min(5.8, K.L * .42), r3 = Math.min(6.75, hw - .5), xh = s2 * (hl - 1.6);
+      flat(rectF(F, xb, xb - s2 * kd, -2.45, 2.45), '#2F5D9A'); gl([F(xb, -2.45), F(xb - s2 * kd, -2.45), F(xb - s2 * kd, 2.45), F(xb, 2.45)]); gl(circF(F, xb - s2 * kd, 0, 1.8));
+      const arcP = []; for (let i = 0; i <= 24; i++) { const th = -Math.PI / 2 + Math.PI * i / 24; arcP.push(F(xh - s2 * r3 * Math.cos(th), r3 * Math.sin(th))); }
+      gl([F(xb, -r3), ...arcP, F(xb, r3)]); } }
+  { const K = courtF(VB.pts), F = K.F, hl = K.L / 2, hw = K.Wd / 2; flat(rectF(F, -hl, hl, -hw, hw), '#EAD5A8'); gl([...rectF(F, -hl, hl, -hw, hw), F(-hl, -hw)], '#B88A5A', .4, 2);
+    gl([F(-8, -4), F(8, -4), F(8, 4), F(-8, 4), F(-8, -4)], 'rgba(150,110,70,.6)', .1, 1.1); }
+}
+function zone3Objs() {
+  const o = [];
+  for (const p of BB) { const K = courtF(p.pts), F = K.F, hl = K.L / 2;
+    for (const s2 of p.hoops >= 2 ? [-1, 1] : [1]) { const xbb = s2 * (hl - 1.2);
+      o.push({ d: depthOf(...F(s2 * (hl + .6), 0)), draw: () => { seg3(F(s2 * (hl + .6), 0, 0), F(s2 * (hl + .6), 0, 3.6), .14, 1.5, '#5F6368'); seg3(F(s2 * (hl + .6), 0, 3.6), F(xbb, 0, 3.5), .1, 1.2, '#5F6368');
+        poly3([F(xbb, -.9, 2.9), F(xbb, .9, 2.9), F(xbb, .9, 4.0), F(xbb, -.9, 4.0)], '#FFFFFF', 'rgba(0,0,0,.4)');
+        outline3(circF((x, y) => F(x, y, 3.05), s2 * (hl - 1.6), 0, .25, 0, Math.PI * 2, 12), '#E8710A', 1.6); } }); } }
+  for (const p of TN) { const K = courtF(p.pts), F = K.F, hw = K.Wd / 2 + .9;
+    o.push({ d: depthOf(...F(0, 0)), draw: () => { poly3([F(0, -hw, .05), F(0, hw, .05), F(0, hw, 1.0), F(0, -hw, .95)], 'rgba(25,30,35,.45)'); seg3(F(0, -hw, .95), F(0, hw, 1.0), .07, 1.4, '#FFFFFF');
+      for (const s2 of [-1, 1]) seg3(F(0, s2 * hw, 0), F(0, s2 * hw, 1.07), .1, 1.4, '#3C4043'); } }); }
+  { const K = courtF(VB.pts), F = K.F; o.push({ d: depthOf(...F(0, 0)), draw: () => { for (const s2 of [-1, 1]) seg3(F(0, s2 * 5, 0), F(0, s2 * 5, 2.55), .12, 1.4, '#6B4E33');
+    poly3([F(0, -5, 1.55), F(0, 5, 1.55), F(0, 5, 2.43), F(0, -5, 2.43)], 'rgba(25,25,25,.35)'); seg3(F(0, -5, 2.43), F(0, 5, 2.43), .07, 1.3, '#FFFFFF'); } }); }
+  for (const a of [54.3, 95.7]) o.push({ d: depthOf(...Z3(a, 52)), draw: () => { const back = a < 75 ? -1.2 : 1.2; for (const b of [49.5, 54.5]) { seg3(Z3(a, b, 0), Z3(a, b, 2), .1, 1.3, '#FFFFFF'); seg3(Z3(a, b, 2), Z3(a + back, b, 0), .05, 1, 'rgba(255,255,255,.7)'); }
+    seg3(Z3(a, 49.5, 2), Z3(a, 54.5, 2), .1, 1.3, '#FFFFFF'); seg3(Z3(a + back, 49.5, 0), Z3(a + back, 54.5, 0), .05, 1, 'rgba(255,255,255,.7)'); } });
+  { const P = BS.pts, H = P[0], arc = P.slice(1, -1), m = arc.reduce((a, q) => [a[0] + q[0] / arc.length, a[1] + q[1] / arc.length], [0, 0]), dl = Math.hypot(m[0] - H[0], m[1] - H[1]), dir = [(m[0] - H[0]) / dl, (m[1] - H[1]) / dl];
+    for (const s2 of [-1, 1]) { const th = s2 * 1.15, v = [dir[0] * Math.cos(th) - dir[1] * Math.sin(th), dir[0] * Math.sin(th) + dir[1] * Math.cos(th)], c = [H[0] + v[0] * 11, H[1] + v[1] * 11], K = { o: c, a: dir, b: [-dir[1], dir[0]] };
+      o.push(box3(frameFn(K), -2.2, 2.2, -.7, .7, 0, 1.9, [170, 176, 182], '#8B949C')); } }
+  o.push(box3(Z3, -9.5, -8, 36, 44, 0, .9, [160, 120, 80]), box3(Z3, -9.5, -8, 46, 54, 0, .9, [160, 120, 80]), box3(Z3, 33.5, 34.3, 30, 33, 0, .45, [140, 98, 60]));
+  for (const [a, b, r] of [[-38, 18, 3.6], [-20, 20, 3.2], [40, 22, 3.4], [52, 24, 3.6], [70, 26, 3.4], [88, 25, 3.6], [104, 22, 3.4], [-42, 66, 3.8], [20, 74, 3.6], [60, 78, 3.8], [100, 90, 3.6], [140, 100, 3.8], [36, 14, 3]]) o.push(tree(Z3(a, b), r, r * 2.4));
+  return o;
+}
+// ── the car: Welcome Center lot -> pool lot (stop 3-4 s) -> the lot by the courts (parked 8-10 s)
+const P3 = (() => { const p = [...RT3.leg1]; for (const q of RT3.leg2) { const l = p[p.length - 1]; if (Math.hypot(q[0] - l[0], q[1] - l[1]) > .05) p.push(q); }
+  for (let i = 1; i <= 14; i++) { const u = i / 14; p.push(Z3(2 * (1 - u) * u * 13 + u * u * 14, u * u * 9)); } p.push(Z3(14, 12.5), Z3(14, 16.5)); return p; })();
+const CUM3 = P3.reduce((a, p, i) => (a.push(i ? a[i - 1] + Math.hypot(p[0] - P3[i - 1][0], p[1] - P3[i - 1][1]) : 0), a), []);
+const DA3 = CUM3[RT3.leg1.length - 1], DT3 = CUM3[CUM3.length - 1];
+function along3(dist) { const d = Math.min(DT3, Math.max(0, dist)); let i = 1; while (i < CUM3.length - 1 && CUM3[i] < d) i++; const u = (d - CUM3[i - 1]) / ((CUM3[i] - CUM3[i - 1]) || 1);
+  return [P3[i - 1][0] + (P3[i][0] - P3[i - 1][0]) * u, P3[i - 1][1] + (P3[i][1] - P3[i - 1][1]) * u]; }
+const ease2 = u => { u = clamp01(u); return u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; };
+const carDist3 = t => t < 3 ? DA3 * ease2(t / 3) : t < 4 ? DA3 : t < 8 ? DA3 + (DT3 - DA3) * ease2((t - 4) / 4) : DT3;
+function car3(t) {
+  const d = carDist3(t), [x, y] = along3(d), [ax, ay] = along3(d + 4), [bx2, by2] = along3(d - 4), K2 = Math.min(2.6, Math.max(1.6, 12 / CAM.s));
+  let hx = ax - bx2, hy = ay - by2; const L = Math.hypot(hx, hy) || 1; hx /= L; hy /= L; const nx = -hy, ny = hx;
+  const box = (l0, l1, w) => [[l0, -w], [l1, -w], [l1, w], [l0, w]].map(([a, b]) => [x + hx * a + nx * b, y + hy * a + ny * b]);
+  return { d: depthOf(x, y) + 3, draw: () => {
+    const pulse = .5 + .5 * Math.sin(t * 7), kk = K2 / 1.6, glow = [], ring = []; for (let i = 0; i < 32; i++) { const a = i / 32 * Math.PI * 2; glow.push([x + Math.cos(a) * (7.5 + pulse) * kk, y + Math.sin(a) * (7.5 + pulse) * kk, 0]); ring.push([x + Math.cos(a) * (9 + 2 * pulse) * kk, y + Math.sin(a) * (9 + 2 * pulse) * kk, 0]); }
+    poly3(glow, 'rgba(26,115,232,.30)'); g.save(); g.globalAlpha *= .8 - .5 * pulse; poly3(ring, null); g.lineWidth = 3; g.strokeStyle = '#1A73E8'; g.stroke(); g.restore();
+    prism(box(-2.3 * K2, 2.3 * K2, .95 * K2), .25, 1.0 * K2, [26, 115, 232], (pts, z1) => poly3(pts.map(([px, py]) => [px, py, z1]), '#2B7DF0', 'rgba(0,0,0,.25)'));
+    prism(box(-1.4 * K2, .9 * K2, .8 * K2), 1.0 * K2, 1.5 * K2, [44, 58, 85], (pts, z1) => poly3(pts.map(([px, py]) => [px, py, z1]), '#E8EEF8', 'rgba(0,0,0,.25)')); } };
+}
+// ── the camera: follows the car (smoothed), zooms out on the open road, in at each zone, and leans toward the zone while parked
+function mono(keys, t) {                                     // monotone cubic through (time, value) keys: no overshoot
+  const n = keys.length; if (t <= keys[0][0]) return keys[0][1]; if (t >= keys[n - 1][0]) return keys[n - 1][1];
+  const d = [], m = []; for (let i = 0; i < n - 1; i++) d.push((keys[i + 1][1] - keys[i][1]) / (keys[i + 1][0] - keys[i][0]));
+  for (let i = 0; i < n; i++) m.push(i === 0 ? d[0] : i === n - 1 ? d[n - 2] : d[i - 1] * d[i] <= 0 ? 0 : (d[i - 1] + d[i]) / 2);
+  for (let i = 0; i < n - 1; i++) { if (d[i] === 0) { m[i] = m[i + 1] = 0; continue; } const a = m[i] / d[i], b = m[i + 1] / d[i], h = a * a + b * b; if (h > 9) { const tt = 3 / Math.sqrt(h); m[i] = tt * a * d[i]; m[i + 1] = tt * b * d[i]; } }
+  let i = 0; while (t > keys[i + 1][0]) i++; const h = keys[i + 1][0] - keys[i][0], u = (t - keys[i][0]) / h, u2 = u * u, u3 = u2 * u;
+  return (2 * u3 - 3 * u2 + 1) * keys[i][1] + (u3 - 2 * u2 + u) * h * m[i] + (-2 * u3 + 3 * u2) * keys[i + 1][1] + (u3 - u2) * h * m[i + 1]; }
+const ZC2 = Z2(-52, 16), ZC3 = Z3(52, 68);
+function camV3(t) {
+  const s = Math.exp(mono([[0, 11], [.9, 5.4], [2.0, 5.4], [3.0, 9.0], [4.0, 9.4], [4.9, 7.4], [7.0, 7.2], [8.1, 8.2], [10, 7.9]].map(([a, b]) => [a, Math.log(b)]), t));
+  let cx = 0, cy = 0; for (let k = -6; k <= 6; k++) { const [x, y] = along3(carDist3(t + k * .05)); cx += x / 13; cy += y / 13; }
+  const w2 = mono([[0, 0], [2.2, 0], [3.0, .42], [4.0, .42], [5.0, 0], [10, 0]], t), w3 = mono([[0, 0], [6.6, 0], [8.2, .56], [10, .6]], t);
+  cx += (ZC2[0] - cx) * w2 + (ZC3[0] - cx) * w3; cy += (ZC2[1] - cy) * w2 + (ZC3[1] - cy) * w3;
+  const Dm = 2400 / s; return { ...tilt({ s, cx, cy, sx: W / 2, sy: 1150 }, lerp(52, 48, clamp01(t / 10)), Dm, Dm * 5), rot: 3 * Math.PI / 4 };
+}
+function peLabel(p, q) { const A = S(...p), B = S(...q); if (!A || !B) return; const vis = clamp01((Math.min(A[2], B[2]) - .72) / .2); if (vis <= 0) return; let a = Math.atan2(B[1] - A[1], B[0] - A[0]); if (a > Math.PI / 2) a -= Math.PI; if (a < -Math.PI / 2) a += Math.PI;
+  const X = (A[0] + B[0]) / 2, Y = (A[1] + B[1]) / 2, ca = Math.abs(Math.cos(a)), sa = Math.abs(Math.sin(a)), ex = ca * 170 + sa * 22, ey = sa * 170 + ca * 22;
+  const CS = S(...along3(carDist3(TNOW))); let near = 1;
+  if (CS) { const dx = CS[0] - X, dy = CS[1] - Y, lx = dx * Math.cos(a) + dy * Math.sin(a), ly = -dx * Math.sin(a) + dy * Math.cos(a); near = clamp01((Math.max(Math.abs(lx) - 170, Math.abs(ly) - 22) - 90) / 50); }
+  const edge = clamp01(Math.min(Y - ey - 40, H - 70 - ey - Y, X - ex - 16, W - 16 - ex - X) / 50) * near; if (edge <= 0) return;
+  g.save(); g.globalAlpha = vis * edge; g.translate(X, Y); g.rotate(a); g.font = '600 36px Jost'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.strokeText('Penn Estates Drive', 0, 0); g.fillStyle = '#3C4043'; g.fillText('Penn Estates Drive', 0, 0); g.restore(); }
+let TNOW = 0;
+function sceneVideo3(t) {
+  TNOW = t; CAM = camV3(t);
+  baseV2(1);
+  zone2Flat(); zone3Flat();
+  const objs = [...(welcomeCenter(1) || []), ...zone2Objs(), ...zone3Objs(), car3(t)];
+  objs.sort((a, b) => a.d - b.d).forEach(o => o.draw());
+  const DE = CUM3[RT3.leg1.length + RT3.leg2.length - 2]; peLabel(along3(230), along3(262)); peLabel(along3(DE - 50), along3(DE - 18)); peLabel(Z3(16, -1.4), Z3(48, -2.3));
+  credit();
+}
 function render(t) {
+  if (SCENE === 'video3') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo3(t); return; }
   if (SCENE === 'video2') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo2(t); return; }
   if (SCENE === 'video1') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo1(t); return; }
   if (SCENE === 'hoa3d') { g.setTransform(1, 0, 0, 1, 0, 0); scene3d(t); return; } g.setTransform(1, 0, 0, 1, 0, 0); if (SCENE === 'hoa') sceneHoa(t); else if (SCENE === 'check') sceneCheck(t); else sceneRoutes(t); }
