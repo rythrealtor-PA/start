@@ -1,0 +1,1019 @@
+{
+ "source": "raw/crudo.mov",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 68.533333,
+ "words": [
+  {
+   "w": "Casi",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "todos",
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "w": "los",
+   "start": 0.5,
+   "end": 0.72
+  },
+  {
+   "w": "conflictos",
+   "start": 0.72,
+   "end": 1.48
+  },
+  {
+   "w": "de",
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "w": "un",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "w": "edificio",
+   "start": 1.68,
+   "end": 2.26
+  },
+  {
+   "w": "que",
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "w": "llegan",
+   "start": 2.44,
+   "end": 2.8
+  },
+  {
+   "w": "a",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "w": "mí",
+   "start": 2.88,
+   "end": 3.06
+  },
+  {
+   "w": "empiezan",
+   "start": 3.06,
+   "end": 3.82
+  },
+  {
+   "w": "igual.",
+   "start": 3.82,
+   "end": 4.2
+  },
+  {
+   "w": "No",
+   "start": 4.46,
+   "end": 5.0
+  },
+  {
+   "w": "empiezan",
+   "start": 5.0,
+   "end": 5.52
+  },
+  {
+   "w": "por",
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "w": "una",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "w": "pared",
+   "start": 5.86,
+   "end": 6.2
+  },
+  {
+   "w": "rajada",
+   "start": 6.2,
+   "end": 6.78
+  },
+  {
+   "w": "ni",
+   "start": 6.78,
+   "end": 6.94
+  },
+  {
+   "w": "por",
+   "start": 6.94,
+   "end": 7.1
+  },
+  {
+   "w": "un",
+   "start": 7.1,
+   "end": 7.28
+  },
+  {
+   "w": "vecino",
+   "start": 7.28,
+   "end": 7.58
+  },
+  {
+   "w": "ruidoso.",
+   "start": 7.58,
+   "end": 8.1
+  },
+  {
+   "w": "Empiezan",
+   "start": 8.28,
+   "end": 8.86
+  },
+  {
+   "w": "por",
+   "start": 8.86,
+   "end": 8.98
+  },
+  {
+   "w": "una",
+   "start": 8.98,
+   "end": 9.16
+  },
+  {
+   "w": "cuenta",
+   "start": 9.16,
+   "end": 9.52
+  },
+  {
+   "w": "que",
+   "start": 9.52,
+   "end": 9.8
+  },
+  {
+   "w": "nadie",
+   "start": 9.8,
+   "end": 10.1
+  },
+  {
+   "w": "sabe",
+   "start": 10.1,
+   "end": 10.52
+  },
+  {
+   "w": "explicar.",
+   "start": 10.52,
+   "end": 10.9
+  },
+  {
+   "w": "Se",
+   "start": 11.16,
+   "end": 11.58
+  },
+  {
+   "w": "cobró",
+   "start": 11.58,
+   "end": 11.84
+  },
+  {
+   "w": "la",
+   "start": 11.84,
+   "end": 11.94
+  },
+  {
+   "w": "cuota",
+   "start": 11.94,
+   "end": 12.34
+  },
+  {
+   "w": "y",
+   "start": 12.34,
+   "end": 12.56
+  },
+  {
+   "w": "se",
+   "start": 12.56,
+   "end": 12.66
+  },
+  {
+   "w": "le",
+   "start": 12.66,
+   "end": 12.8
+  },
+  {
+   "w": "pagó",
+   "start": 12.8,
+   "end": 13.02
+  },
+  {
+   "w": "un",
+   "start": 13.02,
+   "end": 13.12
+  },
+  {
+   "w": "proveedor",
+   "start": 13.12,
+   "end": 13.54
+  },
+  {
+   "w": "y",
+   "start": 13.54,
+   "end": 13.72
+  },
+  {
+   "w": "en",
+   "start": 13.72,
+   "end": 13.84
+  },
+  {
+   "w": "la",
+   "start": 13.84,
+   "end": 13.96
+  },
+  {
+   "w": "asamblea",
+   "start": 13.96,
+   "end": 14.48
+  },
+  {
+   "w": "nadie",
+   "start": 14.48,
+   "end": 14.88
+  },
+  {
+   "w": "rinde",
+   "start": 14.88,
+   "end": 15.26
+  },
+  {
+   "w": "cuentas.",
+   "start": 15.26,
+   "end": 15.74
+  },
+  {
+   "w": "Ahí",
+   "start": 15.8,
+   "end": 16.22
+  },
+  {
+   "w": "nace",
+   "start": 16.22,
+   "end": 16.66
+  },
+  {
+   "w": "la",
+   "start": 16.66,
+   "end": 16.8
+  },
+  {
+   "w": "desconfianza.",
+   "start": 16.8,
+   "end": 17.5
+  },
+  {
+   "w": "La",
+   "start": 17.58,
+   "end": 17.92
+  },
+  {
+   "w": "junta",
+   "start": 17.92,
+   "end": 18.28
+  },
+  {
+   "w": "pide",
+   "start": 18.28,
+   "end": 18.5
+  },
+  {
+   "w": "cuentas,",
+   "start": 18.5,
+   "end": 19.06
+  },
+  {
+   "w": "el",
+   "start": 19.06,
+   "end": 19.2
+  },
+  {
+   "w": "administrador",
+   "start": 19.2,
+   "end": 19.88
+  },
+  {
+   "w": "se",
+   "start": 19.88,
+   "end": 20.06
+  },
+  {
+   "w": "defiende",
+   "start": 20.06,
+   "end": 20.58
+  },
+  {
+   "w": "y",
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "w": "muchas",
+   "start": 20.76,
+   "end": 20.98
+  },
+  {
+   "w": "veces",
+   "start": 20.98,
+   "end": 21.3
+  },
+  {
+   "w": "termina",
+   "start": 21.3,
+   "end": 21.76
+  },
+  {
+   "w": "cambiando",
+   "start": 21.76,
+   "end": 22.26
+  },
+  {
+   "w": "de",
+   "start": 22.26,
+   "end": 22.32
+  },
+  {
+   "w": "administración",
+   "start": 22.32,
+   "end": 22.88
+  },
+  {
+   "w": "o",
+   "start": 22.88,
+   "end": 23.44
+  },
+  {
+   "w": "termina",
+   "start": 23.44,
+   "end": 24.0
+  },
+  {
+   "w": "en",
+   "start": 24.0,
+   "end": 24.02
+  },
+  {
+   "w": "una",
+   "start": 24.02,
+   "end": 24.18
+  },
+  {
+   "w": "demanda.",
+   "start": 24.18,
+   "end": 24.7
+  },
+  {
+   "w": "Y",
+   "start": 24.7,
+   "end": 25.08
+  },
+  {
+   "w": "casi",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "w": "siempre",
+   "start": 25.24,
+   "end": 25.62
+  },
+  {
+   "w": "es",
+   "start": 25.62,
+   "end": 25.92
+  },
+  {
+   "w": "debido",
+   "start": 25.92,
+   "end": 26.16
+  },
+  {
+   "w": "a",
+   "start": 26.16,
+   "end": 26.36
+  },
+  {
+   "w": "un",
+   "start": 26.36,
+   "end": 26.48
+  },
+  {
+   "w": "desorden,",
+   "start": 26.48,
+   "end": 27.0
+  },
+  {
+   "w": "por",
+   "start": 27.1,
+   "end": 27.42
+  },
+  {
+   "w": "desconocimiento",
+   "start": 27.42,
+   "end": 28.28
+  },
+  {
+   "w": "o",
+   "start": 28.28,
+   "end": 28.46
+  },
+  {
+   "w": "falta",
+   "start": 28.46,
+   "end": 28.82
+  },
+  {
+   "w": "de",
+   "start": 28.82,
+   "end": 29.16
+  },
+  {
+   "w": "herramientas.",
+   "start": 29.16,
+   "end": 29.86
+  },
+  {
+   "w": "Por",
+   "start": 29.94,
+   "end": 30.12
+  },
+  {
+   "w": "eso",
+   "start": 30.12,
+   "end": 30.36
+  },
+  {
+   "w": "te",
+   "start": 30.36,
+   "end": 30.66
+  },
+  {
+   "w": "recomiendo",
+   "start": 30.66,
+   "end": 31.26
+  },
+  {
+   "w": "ARCA.",
+   "start": 31.26,
+   "end": 31.66
+  },
+  {
+   "w": "Es",
+   "start": 31.84,
+   "end": 32.16
+  },
+  {
+   "w": "una",
+   "start": 32.16,
+   "end": 32.34
+  },
+  {
+   "w": "plataforma",
+   "start": 32.34,
+   "end": 32.74
+  },
+  {
+   "w": "para",
+   "start": 32.74,
+   "end": 33.4
+  },
+  {
+   "w": "administrar",
+   "start": 33.4,
+   "end": 33.96
+  },
+  {
+   "w": "edificios",
+   "start": 33.96,
+   "end": 34.52
+  },
+  {
+   "w": "donde",
+   "start": 34.52,
+   "end": 34.72
+  },
+  {
+   "w": "todo",
+   "start": 34.72,
+   "end": 35.04
+  },
+  {
+   "w": "queda",
+   "start": 35.04,
+   "end": 35.3
+  },
+  {
+   "w": "registrado.",
+   "start": 35.3,
+   "end": 35.96
+  },
+  {
+   "w": "Recibos,",
+   "start": 36.42,
+   "end": 36.94
+  },
+  {
+   "w": "pagos,",
+   "start": 36.94,
+   "end": 37.7
+  },
+  {
+   "w": "morosidad,",
+   "start": 37.72,
+   "end": 38.3
+  },
+  {
+   "w": "proveedores",
+   "start": 38.48,
+   "end": 39.12
+  },
+  {
+   "w": "y",
+   "start": 39.12,
+   "end": 39.28
+  },
+  {
+   "w": "mantenimiento.",
+   "start": 39.28,
+   "end": 39.92
+  },
+  {
+   "w": "La",
+   "start": 40.12,
+   "end": 40.48
+  },
+  {
+   "w": "junta",
+   "start": 40.48,
+   "end": 40.84
+  },
+  {
+   "w": "ve",
+   "start": 40.84,
+   "end": 40.94
+  },
+  {
+   "w": "cuánto",
+   "start": 40.94,
+   "end": 41.52
+  },
+  {
+   "w": "se",
+   "start": 41.52,
+   "end": 41.58
+  },
+  {
+   "w": "cobró",
+   "start": 41.58,
+   "end": 41.84
+  },
+  {
+   "w": "cada",
+   "start": 41.84,
+   "end": 42.02
+  },
+  {
+   "w": "mes,",
+   "start": 42.02,
+   "end": 42.3
+  },
+  {
+   "w": "en",
+   "start": 42.46,
+   "end": 42.8
+  },
+  {
+   "w": "qué",
+   "start": 42.8,
+   "end": 42.94
+  },
+  {
+   "w": "se",
+   "start": 42.94,
+   "end": 43.08
+  },
+  {
+   "w": "gastó",
+   "start": 43.08,
+   "end": 43.4
+  },
+  {
+   "w": "el",
+   "start": 43.4,
+   "end": 43.44
+  },
+  {
+   "w": "dinero,",
+   "start": 43.44,
+   "end": 43.7
+  },
+  {
+   "w": "cómo",
+   "start": 43.92,
+   "end": 44.2
+  },
+  {
+   "w": "va",
+   "start": 44.2,
+   "end": 44.42
+  },
+  {
+   "w": "el",
+   "start": 44.42,
+   "end": 44.56
+  },
+  {
+   "w": "fondo",
+   "start": 44.56,
+   "end": 44.72
+  },
+  {
+   "w": "de",
+   "start": 44.72,
+   "end": 44.84
+  },
+  {
+   "w": "contingencia",
+   "start": 44.84,
+   "end": 45.52
+  },
+  {
+   "w": "y",
+   "start": 45.52,
+   "end": 45.78
+  },
+  {
+   "w": "tiene",
+   "start": 45.78,
+   "end": 46.06
+  },
+  {
+   "w": "un",
+   "start": 46.06,
+   "end": 46.28
+  },
+  {
+   "w": "solo",
+   "start": 46.28,
+   "end": 46.48
+  },
+  {
+   "w": "lugar",
+   "start": 46.48,
+   "end": 46.74
+  },
+  {
+   "w": "para",
+   "start": 46.74,
+   "end": 46.98
+  },
+  {
+   "w": "sus",
+   "start": 46.98,
+   "end": 47.16
+  },
+  {
+   "w": "reclamos.",
+   "start": 47.16,
+   "end": 47.56
+  },
+  {
+   "w": "Y",
+   "start": 47.78,
+   "end": 48.16
+  },
+  {
+   "w": "el",
+   "start": 48.16,
+   "end": 48.22
+  },
+  {
+   "w": "administrador",
+   "start": 48.22,
+   "end": 48.92
+  },
+  {
+   "w": "trabaja",
+   "start": 48.92,
+   "end": 49.42
+  },
+  {
+   "w": "con",
+   "start": 49.42,
+   "end": 49.54
+  },
+  {
+   "w": "menos",
+   "start": 49.54,
+   "end": 49.86
+  },
+  {
+   "w": "Excel",
+   "start": 49.86,
+   "end": 50.2
+  },
+  {
+   "w": "sueltos",
+   "start": 50.2,
+   "end": 50.88
+  },
+  {
+   "w": "y",
+   "start": 50.88,
+   "end": 51.22
+  },
+  {
+   "w": "menos",
+   "start": 51.22,
+   "end": 51.64
+  },
+  {
+   "w": "cadenas",
+   "start": 51.64,
+   "end": 52.18
+  },
+  {
+   "w": "de",
+   "start": 52.18,
+   "end": 52.36
+  },
+  {
+   "w": "WhatsApp.",
+   "start": 52.36,
+   "end": 52.6
+  },
+  {
+   "w": "ARCA",
+   "start": 52.88,
+   "end": 53.24
+  },
+  {
+   "w": "se",
+   "start": 53.24,
+   "end": 53.4
+  },
+  {
+   "w": "construyó",
+   "start": 53.4,
+   "end": 53.84
+  },
+  {
+   "w": "a",
+   "start": 53.84,
+   "end": 53.9
+  },
+  {
+   "w": "partir",
+   "start": 53.9,
+   "end": 54.14
+  },
+  {
+   "w": "de",
+   "start": 54.14,
+   "end": 54.32
+  },
+  {
+   "w": "lo",
+   "start": 54.32,
+   "end": 54.44
+  },
+  {
+   "w": "que",
+   "start": 54.44,
+   "end": 54.54
+  },
+  {
+   "w": "vemos.",
+   "start": 54.54,
+   "end": 54.68
+  },
+  {
+   "w": "Y",
+   "start": 54.7,
+   "end": 54.82
+  },
+  {
+   "w": "lo",
+   "start": 54.82,
+   "end": 54.82
+  },
+  {
+   "w": "veo",
+   "start": 54.82,
+   "end": 54.82
+  },
+  {
+   "w": "todos",
+   "start": 54.82,
+   "end": 55.02
+  },
+  {
+   "w": "los",
+   "start": 55.02,
+   "end": 55.24
+  },
+  {
+   "w": "días",
+   "start": 55.24,
+   "end": 55.48
+  },
+  {
+   "w": "como",
+   "start": 55.48,
+   "end": 55.68
+  },
+  {
+   "w": "abogado",
+   "start": 55.68,
+   "end": 56.06
+  },
+  {
+   "w": "de",
+   "start": 56.06,
+   "end": 56.16
+  },
+  {
+   "w": "juntas.",
+   "start": 56.16,
+   "end": 56.6
+  },
+  {
+   "w": "Un",
+   "start": 56.6,
+   "end": 56.94
+  },
+  {
+   "w": "edificio",
+   "start": 56.94,
+   "end": 57.46
+  },
+  {
+   "w": "con",
+   "start": 57.46,
+   "end": 57.56
+  },
+  {
+   "w": "las",
+   "start": 57.56,
+   "end": 57.68
+  },
+  {
+   "w": "cuentas",
+   "start": 57.68,
+   "end": 58.12
+  },
+  {
+   "w": "claras",
+   "start": 58.12,
+   "end": 58.58
+  },
+  {
+   "w": "tiene",
+   "start": 58.58,
+   "end": 58.86
+  },
+  {
+   "w": "menos",
+   "start": 58.86,
+   "end": 59.18
+  },
+  {
+   "w": "problemas.",
+   "start": 59.18,
+   "end": 59.56
+  },
+  {
+   "w": "Si",
+   "start": 59.86,
+   "end": 60.26
+  },
+  {
+   "w": "eres",
+   "start": 60.26,
+   "end": 60.44
+  },
+  {
+   "w": "administrador",
+   "start": 60.44,
+   "end": 61.16
+  },
+  {
+   "w": "o",
+   "start": 61.16,
+   "end": 61.38
+  },
+  {
+   "w": "quieres",
+   "start": 61.38,
+   "end": 61.56
+  },
+  {
+   "w": "implementarlo",
+   "start": 61.56,
+   "end": 62.3
+  },
+  {
+   "w": "en",
+   "start": 62.3,
+   "end": 62.4
+  },
+  {
+   "w": "tu",
+   "start": 62.4,
+   "end": 62.42
+  },
+  {
+   "w": "edificio,",
+   "start": 62.42,
+   "end": 62.98
+  },
+  {
+   "w": "escribe",
+   "start": 63.44,
+   "end": 63.72
+  },
+  {
+   "w": "al",
+   "start": 63.72,
+   "end": 64.02
+  },
+  {
+   "w": "WhatsApp",
+   "start": 64.02,
+   "end": 64.38
+  },
+  {
+   "w": "que",
+   "start": 64.38,
+   "end": 64.66
+  },
+  {
+   "w": "aparece",
+   "start": 64.66,
+   "end": 64.9
+  },
+  {
+   "w": "aquí",
+   "start": 64.9,
+   "end": 65.18
+  },
+  {
+   "w": "y",
+   "start": 65.18,
+   "end": 65.56
+  },
+  {
+   "w": "podrás",
+   "start": 65.56,
+   "end": 65.9
+  },
+  {
+   "w": "ver",
+   "start": 65.9,
+   "end": 66.04
+  },
+  {
+   "w": "cómo",
+   "start": 66.04,
+   "end": 66.28
+  },
+  {
+   "w": "funciona",
+   "start": 66.28,
+   "end": 66.72
+  },
+  {
+   "w": "ARCA",
+   "start": 66.72,
+   "end": 67.14
+  },
+  {
+   "w": "en",
+   "start": 67.14,
+   "end": 67.42
+  },
+  {
+   "w": "una",
+   "start": 67.42,
+   "end": 67.62
+  },
+  {
+   "w": "demo",
+   "start": 67.62,
+   "end": 67.82
+  },
+  {
+   "w": "corta.",
+   "start": 67.82,
+   "end": 68.52
+  }
+ ]
+}
