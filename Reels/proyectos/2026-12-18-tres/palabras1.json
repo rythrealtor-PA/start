@@ -1,0 +1,709 @@
+{
+ "source": "raw/v1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 52.8,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "el",
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "w": "reglamento",
+   "start": 0.44,
+   "end": 0.7
+  },
+  {
+   "w": "interno",
+   "start": 0.7,
+   "end": 1.16
+  },
+  {
+   "w": "del",
+   "start": 1.16,
+   "end": 1.24
+  },
+  {
+   "w": "edificio",
+   "start": 1.24,
+   "end": 1.84
+  },
+  {
+   "w": "no",
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "w": "tiene",
+   "start": 2.24,
+   "end": 2.6
+  },
+  {
+   "w": "el",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "w": "cargo",
+   "start": 2.9,
+   "end": 3.3
+  },
+  {
+   "w": "de",
+   "start": 3.3,
+   "end": 3.58
+  },
+  {
+   "w": "tesorero",
+   "start": 3.58,
+   "end": 4.26
+  },
+  {
+   "w": "ni",
+   "start": 4.26,
+   "end": 4.52
+  },
+  {
+   "w": "de",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "w": "vocal,",
+   "start": 4.7,
+   "end": 4.98
+  },
+  {
+   "w": "elegir",
+   "start": 5.28,
+   "end": 5.84
+  },
+  {
+   "w": "un",
+   "start": 5.84,
+   "end": 5.98
+  },
+  {
+   "w": "tesorero",
+   "start": 5.98,
+   "end": 6.58
+  },
+  {
+   "w": "o",
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "w": "un",
+   "start": 6.74,
+   "end": 6.88
+  },
+  {
+   "w": "vocal",
+   "start": 6.88,
+   "end": 7.2
+  },
+  {
+   "w": "le",
+   "start": 7.2,
+   "end": 7.58
+  },
+  {
+   "w": "cuesta",
+   "start": 7.58,
+   "end": 8.18
+  },
+  {
+   "w": "a",
+   "start": 8.18,
+   "end": 8.5
+  },
+  {
+   "w": "tu",
+   "start": 8.5,
+   "end": 8.7
+  },
+  {
+   "w": "acta",
+   "start": 8.7,
+   "end": 9.14
+  },
+  {
+   "w": "una",
+   "start": 9.14,
+   "end": 9.44
+  },
+  {
+   "w": "observación",
+   "start": 9.44,
+   "end": 10.1
+  },
+  {
+   "w": "en",
+   "start": 10.1,
+   "end": 10.28
+  },
+  {
+   "w": "registros.",
+   "start": 10.28,
+   "end": 10.82
+  },
+  {
+   "w": "El",
+   "start": 10.88,
+   "end": 11.1
+  },
+  {
+   "w": "reglamento",
+   "start": 11.1,
+   "end": 11.54
+  },
+  {
+   "w": "de",
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "w": "la",
+   "start": 11.7,
+   "end": 11.78
+  },
+  {
+   "w": "ley",
+   "start": 11.78,
+   "end": 11.98
+  },
+  {
+   "w": "de",
+   "start": 11.98,
+   "end": 12.1
+  },
+  {
+   "w": "propiedad",
+   "start": 12.1,
+   "end": 12.42
+  },
+  {
+   "w": "horizontal",
+   "start": 12.42,
+   "end": 12.56
+  },
+  {
+   "w": "dice",
+   "start": 12.56,
+   "end": 13.38
+  },
+  {
+   "w": "que",
+   "start": 13.38,
+   "end": 13.74
+  },
+  {
+   "w": "la",
+   "start": 13.74,
+   "end": 13.88
+  },
+  {
+   "w": "directiva",
+   "start": 13.88,
+   "end": 14.32
+  },
+  {
+   "w": "existe",
+   "start": 14.32,
+   "end": 14.56
+  },
+  {
+   "w": "cuando",
+   "start": 14.56,
+   "end": 15.02
+  },
+  {
+   "w": "el",
+   "start": 15.02,
+   "end": 15.16
+  },
+  {
+   "w": "reglamento",
+   "start": 15.16,
+   "end": 15.54
+  },
+  {
+   "w": "interno",
+   "start": 15.54,
+   "end": 16.08
+  },
+  {
+   "w": "la",
+   "start": 16.08,
+   "end": 16.22
+  },
+  {
+   "w": "crea",
+   "start": 16.22,
+   "end": 16.76
+  },
+  {
+   "w": "y",
+   "start": 16.76,
+   "end": 17.14
+  },
+  {
+   "w": "que",
+   "start": 17.14,
+   "end": 17.32
+  },
+  {
+   "w": "el",
+   "start": 17.32,
+   "end": 17.48
+  },
+  {
+   "w": "reglamento",
+   "start": 17.48,
+   "end": 17.82
+  },
+  {
+   "w": "interno",
+   "start": 17.82,
+   "end": 18.38
+  },
+  {
+   "w": "fija",
+   "start": 18.38,
+   "end": 18.9
+  },
+  {
+   "w": "su",
+   "start": 18.9,
+   "end": 19.0
+  },
+  {
+   "w": "composición",
+   "start": 19.0,
+   "end": 19.7
+  },
+  {
+   "w": "y",
+   "start": 19.7,
+   "end": 20.12
+  },
+  {
+   "w": "sus",
+   "start": 20.12,
+   "end": 20.22
+  },
+  {
+   "w": "funciones.",
+   "start": 20.22,
+   "end": 20.86
+  },
+  {
+   "w": "Un",
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "w": "caso",
+   "start": 21.32,
+   "end": 21.52
+  },
+  {
+   "w": "real,",
+   "start": 21.52,
+   "end": 21.8
+  },
+  {
+   "w": "el",
+   "start": 21.96,
+   "end": 22.28
+  },
+  {
+   "w": "reglamento",
+   "start": 22.28,
+   "end": 22.66
+  },
+  {
+   "w": "interno",
+   "start": 22.66,
+   "end": 23.08
+  },
+  {
+   "w": "decía",
+   "start": 23.08,
+   "end": 23.3
+  },
+  {
+   "w": "presidente,",
+   "start": 23.3,
+   "end": 23.86
+  },
+  {
+   "w": "secretario",
+   "start": 23.9,
+   "end": 24.52
+  },
+  {
+   "w": "y",
+   "start": 24.52,
+   "end": 24.62
+  },
+  {
+   "w": "tesorero.",
+   "start": 24.62,
+   "end": 25.0
+  },
+  {
+   "w": "El",
+   "start": 25.0,
+   "end": 25.52
+  },
+  {
+   "w": "acta",
+   "start": 25.52,
+   "end": 25.92
+  },
+  {
+   "w": "eligió",
+   "start": 25.92,
+   "end": 26.22
+  },
+  {
+   "w": "presidente,",
+   "start": 26.22,
+   "end": 26.64
+  },
+  {
+   "w": "vicepresidente,",
+   "start": 26.94,
+   "end": 27.96
+  },
+  {
+   "w": "secretario,",
+   "start": 28.1,
+   "end": 29.0
+  },
+  {
+   "w": "tesorero,",
+   "start": 29.0,
+   "end": 29.48
+  },
+  {
+   "w": "fiscal",
+   "start": 29.5,
+   "end": 29.76
+  },
+  {
+   "w": "y",
+   "start": 29.76,
+   "end": 30.16
+  },
+  {
+   "w": "dos",
+   "start": 30.16,
+   "end": 30.32
+  },
+  {
+   "w": "vocales.",
+   "start": 30.32,
+   "end": 30.74
+  },
+  {
+   "w": "Registros",
+   "start": 30.82,
+   "end": 31.26
+  },
+  {
+   "w": "públicos",
+   "start": 31.26,
+   "end": 31.7
+  },
+  {
+   "w": "observó",
+   "start": 31.7,
+   "end": 32.32
+  },
+  {
+   "w": "el",
+   "start": 32.32,
+   "end": 32.42
+  },
+  {
+   "w": "acta.",
+   "start": 32.42,
+   "end": 32.8
+  },
+  {
+   "w": "La",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "w": "elección",
+   "start": 33.04,
+   "end": 33.54
+  },
+  {
+   "w": "se",
+   "start": 33.54,
+   "end": 33.76
+  },
+  {
+   "w": "hace",
+   "start": 33.76,
+   "end": 33.96
+  },
+  {
+   "w": "con",
+   "start": 33.96,
+   "end": 34.16
+  },
+  {
+   "w": "los",
+   "start": 34.16,
+   "end": 34.3
+  },
+  {
+   "w": "cargos",
+   "start": 34.3,
+   "end": 34.82
+  },
+  {
+   "w": "que",
+   "start": 34.82,
+   "end": 35.04
+  },
+  {
+   "w": "tiene",
+   "start": 35.04,
+   "end": 35.4
+  },
+  {
+   "w": "el",
+   "start": 35.4,
+   "end": 35.54
+  },
+  {
+   "w": "reglamento",
+   "start": 35.54,
+   "end": 35.82
+  },
+  {
+   "w": "interno.",
+   "start": 35.82,
+   "end": 36.32
+  },
+  {
+   "w": "Para",
+   "start": 36.34,
+   "end": 36.42
+  },
+  {
+   "w": "agregar",
+   "start": 36.42,
+   "end": 36.72
+  },
+  {
+   "w": "un",
+   "start": 36.72,
+   "end": 36.84
+  },
+  {
+   "w": "cargo,",
+   "start": 36.84,
+   "end": 37.14
+  },
+  {
+   "w": "primero",
+   "start": 37.26,
+   "end": 37.74
+  },
+  {
+   "w": "se",
+   "start": 37.74,
+   "end": 38.06
+  },
+  {
+   "w": "tiene",
+   "start": 38.06,
+   "end": 38.28
+  },
+  {
+   "w": "que",
+   "start": 38.28,
+   "end": 38.48
+  },
+  {
+   "w": "elegir",
+   "start": 38.48,
+   "end": 38.92
+  },
+  {
+   "w": "a",
+   "start": 38.92,
+   "end": 39.04
+  },
+  {
+   "w": "la",
+   "start": 39.04,
+   "end": 39.1
+  },
+  {
+   "w": "directiva,",
+   "start": 39.1,
+   "end": 39.68
+  },
+  {
+   "w": "modificar",
+   "start": 39.68,
+   "end": 40.6
+  },
+  {
+   "w": "el",
+   "start": 40.6,
+   "end": 40.76
+  },
+  {
+   "w": "reglamento",
+   "start": 40.76,
+   "end": 41.1
+  },
+  {
+   "w": "interno,",
+   "start": 41.1,
+   "end": 41.6
+  },
+  {
+   "w": "agregar",
+   "start": 41.64,
+   "end": 42.46
+  },
+  {
+   "w": "el",
+   "start": 42.46,
+   "end": 42.62
+  },
+  {
+   "w": "cargo,",
+   "start": 42.62,
+   "end": 42.88
+  },
+  {
+   "w": "el",
+   "start": 42.96,
+   "end": 43.06
+  },
+  {
+   "w": "procedimiento",
+   "start": 43.06,
+   "end": 43.6
+  },
+  {
+   "w": "de",
+   "start": 43.6,
+   "end": 43.72
+  },
+  {
+   "w": "elección,",
+   "start": 43.72,
+   "end": 44.02
+  },
+  {
+   "w": "las",
+   "start": 44.04,
+   "end": 44.14
+  },
+  {
+   "w": "funciones",
+   "start": 44.14,
+   "end": 44.64
+  },
+  {
+   "w": "y",
+   "start": 44.64,
+   "end": 44.98
+  },
+  {
+   "w": "recién",
+   "start": 44.98,
+   "end": 45.46
+  },
+  {
+   "w": "ahí,",
+   "start": 45.46,
+   "end": 45.64
+  },
+  {
+   "w": "en",
+   "start": 45.72,
+   "end": 46.32
+  },
+  {
+   "w": "otra",
+   "start": 46.32,
+   "end": 46.64
+  },
+  {
+   "w": "convocatoria,",
+   "start": 46.64,
+   "end": 47.44
+  },
+  {
+   "w": "se",
+   "start": 47.44,
+   "end": 47.64
+  },
+  {
+   "w": "podría",
+   "start": 47.64,
+   "end": 48.02
+  },
+  {
+   "w": "elegir",
+   "start": 48.02,
+   "end": 48.98
+  },
+  {
+   "w": "a",
+   "start": 48.98,
+   "end": 49.12
+  },
+  {
+   "w": "una",
+   "start": 49.12,
+   "end": 49.32
+  },
+  {
+   "w": "nueva",
+   "start": 49.32,
+   "end": 49.52
+  },
+  {
+   "w": "directiva",
+   "start": 49.52,
+   "end": 50.1
+  },
+  {
+   "w": "bajo",
+   "start": 50.1,
+   "end": 50.48
+  },
+  {
+   "w": "esta",
+   "start": 50.48,
+   "end": 50.7
+  },
+  {
+   "w": "composición.",
+   "start": 50.7,
+   "end": 51.28
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "source": "raw/v2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 21.966667,
+ "words": [
+  {
+   "w": "Puedes",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "renunciar",
+   "start": 0.28,
+   "end": 0.7
+  },
+  {
+   "w": "a",
+   "start": 0.7,
+   "end": 0.7
+  },
+  {
+   "w": "la",
+   "start": 0.7,
+   "end": 0.8
+  },
+  {
+   "w": "junta",
+   "start": 0.8,
+   "end": 1.0
+  },
+  {
+   "w": "de",
+   "start": 1.0,
+   "end": 1.04
+  },
+  {
+   "w": "propietarios,",
+   "start": 1.04,
+   "end": 1.54
+  },
+  {
+   "w": "pero",
+   "start": 1.58,
+   "end": 1.76
+  },
+  {
+   "w": "sigues",
+   "start": 1.76,
+   "end": 2.14
+  },
+  {
+   "w": "obligado",
+   "start": 2.14,
+   "end": 2.6
+  },
+  {
+   "w": "a",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "w": "pagar",
+   "start": 2.66,
+   "end": 2.82
+  },
+  {
+   "w": "las",
+   "start": 2.82,
+   "end": 3.04
+  },
+  {
+   "w": "cuotas",
+   "start": 3.04,
+   "end": 3.52
+  },
+  {
+   "w": "y",
+   "start": 3.52,
+   "end": 3.66
+  },
+  {
+   "w": "a",
+   "start": 3.66,
+   "end": 3.76
+  },
+  {
+   "w": "cumplir",
+   "start": 3.76,
+   "end": 4.18
+  },
+  {
+   "w": "sus",
+   "start": 4.18,
+   "end": 4.26
+  },
+  {
+   "w": "acuerdos.",
+   "start": 4.26,
+   "end": 4.78
+  },
+  {
+   "w": "Hay",
+   "start": 4.84,
+   "end": 5.14
+  },
+  {
+   "w": "propietarios",
+   "start": 5.14,
+   "end": 5.8
+  },
+  {
+   "w": "que",
+   "start": 5.8,
+   "end": 6.0
+  },
+  {
+   "w": "molestos",
+   "start": 6.0,
+   "end": 6.5
+  },
+  {
+   "w": "mandan",
+   "start": 6.5,
+   "end": 6.98
+  },
+  {
+   "w": "una",
+   "start": 6.98,
+   "end": 7.08
+  },
+  {
+   "w": "carta",
+   "start": 7.08,
+   "end": 7.38
+  },
+  {
+   "w": "renunciando",
+   "start": 7.38,
+   "end": 8.12
+  },
+  {
+   "w": "a",
+   "start": 8.12,
+   "end": 8.2
+  },
+  {
+   "w": "la",
+   "start": 8.2,
+   "end": 8.28
+  },
+  {
+   "w": "junta",
+   "start": 8.28,
+   "end": 8.68
+  },
+  {
+   "w": "y",
+   "start": 8.68,
+   "end": 8.84
+  },
+  {
+   "w": "dejan",
+   "start": 8.84,
+   "end": 9.16
+  },
+  {
+   "w": "de",
+   "start": 9.16,
+   "end": 9.26
+  },
+  {
+   "w": "pagar.",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "w": "El",
+   "start": 9.62,
+   "end": 9.78
+  },
+  {
+   "w": "reglamento",
+   "start": 9.78,
+   "end": 10.24
+  },
+  {
+   "w": "de",
+   "start": 10.24,
+   "end": 10.32
+  },
+  {
+   "w": "la",
+   "start": 10.32,
+   "end": 10.4
+  },
+  {
+   "w": "ley",
+   "start": 10.4,
+   "end": 10.6
+  },
+  {
+   "w": "permite",
+   "start": 10.6,
+   "end": 10.94
+  },
+  {
+   "w": "la",
+   "start": 10.94,
+   "end": 11.12
+  },
+  {
+   "w": "renuncia,",
+   "start": 11.12,
+   "end": 11.66
+  },
+  {
+   "w": "pero",
+   "start": 11.68,
+   "end": 11.86
+  },
+  {
+   "w": "dice",
+   "start": 11.86,
+   "end": 12.14
+  },
+  {
+   "w": "que",
+   "start": 12.14,
+   "end": 12.34
+  },
+  {
+   "w": "no",
+   "start": 12.34,
+   "end": 12.52
+  },
+  {
+   "w": "libera",
+   "start": 12.52,
+   "end": 12.98
+  },
+  {
+   "w": "al",
+   "start": 12.98,
+   "end": 12.98
+  },
+  {
+   "w": "propietario",
+   "start": 12.98,
+   "end": 13.64
+  },
+  {
+   "w": "de",
+   "start": 13.64,
+   "end": 13.68
+  },
+  {
+   "w": "las",
+   "start": 13.68,
+   "end": 13.82
+  },
+  {
+   "w": "obligaciones",
+   "start": 13.82,
+   "end": 14.36
+  },
+  {
+   "w": "comunes",
+   "start": 14.36,
+   "end": 15.0
+  },
+  {
+   "w": "ni",
+   "start": 15.0,
+   "end": 15.3
+  },
+  {
+   "w": "del",
+   "start": 15.3,
+   "end": 15.5
+  },
+  {
+   "w": "cumplimiento",
+   "start": 15.5,
+   "end": 16.1
+  },
+  {
+   "w": "de",
+   "start": 16.1,
+   "end": 16.16
+  },
+  {
+   "w": "los",
+   "start": 16.16,
+   "end": 16.22
+  },
+  {
+   "w": "acuerdos.",
+   "start": 16.22,
+   "end": 16.7
+  },
+  {
+   "w": "Y",
+   "start": 16.72,
+   "end": 16.9
+  },
+  {
+   "w": "si",
+   "start": 16.9,
+   "end": 16.98
+  },
+  {
+   "w": "cambias",
+   "start": 16.98,
+   "end": 17.34
+  },
+  {
+   "w": "de",
+   "start": 17.34,
+   "end": 17.4
+  },
+  {
+   "w": "opinión,",
+   "start": 17.4,
+   "end": 17.84
+  },
+  {
+   "w": "puedes",
+   "start": 17.86,
+   "end": 18.18
+  },
+  {
+   "w": "volver.",
+   "start": 18.18,
+   "end": 18.46
+  },
+  {
+   "w": "La",
+   "start": 18.68,
+   "end": 19.08
+  },
+  {
+   "w": "norma",
+   "start": 19.08,
+   "end": 19.44
+  },
+  {
+   "w": "dice",
+   "start": 19.44,
+   "end": 19.58
+  },
+  {
+   "w": "que",
+   "start": 19.58,
+   "end": 19.78
+  },
+  {
+   "w": "la",
+   "start": 19.78,
+   "end": 19.84
+  },
+  {
+   "w": "admisión",
+   "start": 19.84,
+   "end": 20.26
+  },
+  {
+   "w": "siempre",
+   "start": 20.26,
+   "end": 20.62
+  },
+  {
+   "w": "está",
+   "start": 20.62,
+   "end": 20.86
+  },
+  {
+   "w": "abierta.",
+   "start": 20.86,
+   "end": 21.24
+  }
+ ]
+}
