@@ -66,7 +66,7 @@ function card(lines, k, y = 300) { if (k <= 0) return; g.save(); g.globalAlpha =
   g.fillStyle = C.ink; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach((l, i) => g.fillText(l, 0, 66 + i * 72)); g.restore(); }
 function credit() { g.font = '22px sans-serif'; g.fillStyle = 'rgba(32,33,36,.55)'; g.textAlign = 'right'; g.fillText('© OpenStreetMap contributors', W - 24, H - 28); }
 // ───────── scenes
-const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'video3' ? 10 : SCENE === 'routes' ? 9 : 4;
+const DUR = SCENE === 'video1' ? 5 : SCENE === 'video2' ? 12 : SCENE === 'video3' ? 10 : SCENE === 'video4' ? 7 : SCENE === 'routes' ? 9 : 4;
 const ORDER = ['s1', 's2', 's3'];
 function sceneRoutes(t) {
   const all = [...Object.values(G.points).filter((_, i) => true), ...ORDER.flatMap(k => RT[k].pts)];
@@ -166,9 +166,10 @@ function strokeW(pts, wm, minPx, col, maxPx = 1e9) {                     // a li
   let prev = null;
   for (const [x, y] of pts) { const q2 = S(x, y); if (q2 && prev) { g.beginPath(); g.moveTo(prev[0], prev[1]); g.lineTo(q2[0], q2[1]); g.lineWidth = Math.min(maxPx, Math.max(minPx, wm * CAM.s * (q2[2] + prev[2]) / 2)); g.strokeStyle = col; g.lineCap = 'round'; g.stroke(); } prev = q2; }
 }
-function baseV2(detail) {                                   // the same flat base; roads keep real widths once the camera is close
+function baseV2(detail, afterWater) {                       // the same flat base; roads keep real widths once the camera is close
   g.fillStyle = C.land; g.fillRect(0, 0, W, H);
   for (const p of G.water) { if (path(p, true)) { g.fillStyle = C.water; g.fill(); } }
+  if (afterWater) afterWater();
   if (path(G.boundary, true)) { g.fillStyle = C.boundFill; g.fill(); }
   const rw = { minor: 7, tertiary: 9, secondary: 11, primary: 13, trunk: 15, motorway: 17 }, mp = { minor: .9, tertiary: 1.6, secondary: 2.2, primary: 3, trunk: 3.6, motorway: 4 };
   const cls = ['minor', 'tertiary', 'secondary', 'primary', 'trunk', 'motorway'];
@@ -447,9 +448,9 @@ function along3(dist) { const d = Math.min(DT3, Math.max(0, dist)); let i = 1; w
   return [P3[i - 1][0] + (P3[i][0] - P3[i - 1][0]) * u, P3[i - 1][1] + (P3[i][1] - P3[i - 1][1]) * u]; }
 const ease2 = u => { u = clamp01(u); return u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; };
 const carDist3 = t => t < 3 ? DA3 * ease2(t / 3) : t < 4 ? DA3 : t < 8 ? DA3 + (DT3 - DA3) * ease2((t - 4) / 4) : DT3;
-function car3(t) {
-  const d = carDist3(t), [x, y] = along3(d), [ax, ay] = along3(d + 4), [bx2, by2] = along3(d - 4), K2 = Math.min(2.6, Math.max(1.6, 12 / CAM.s));
-  let hx = ax - bx2, hy = ay - by2; const L = Math.hypot(hx, hy) || 1; hx /= L; hy /= L; const nx = -hy, ny = hx;
+function car3(t) { const d = carDist3(t), [x, y] = along3(d), [ax, ay] = along3(d + 4), [bx2, by2] = along3(d - 4); return carAt(x, y, ax - bx2, ay - by2, t); }
+function carAt(x, y, hx, hy, t) {
+  const K2 = Math.min(2.6, Math.max(1.6, 12 / CAM.s)); const L = Math.hypot(hx, hy) || 1; hx /= L; hy /= L; const nx = -hy, ny = hx;
   const box = (l0, l1, w) => [[l0, -w], [l1, -w], [l1, w], [l0, w]].map(([a, b]) => [x + hx * a + nx * b, y + hy * a + ny * b]);
   return { d: depthOf(x, y) + 3, draw: () => {
     const pulse = .5 + .5 * Math.sin(t * 7), kk = K2 / 1.6, glow = [], ring = []; for (let i = 0; i < 32; i++) { const a = i / 32 * Math.PI * 2; glow.push([x + Math.cos(a) * (7.5 + pulse) * kk, y + Math.sin(a) * (7.5 + pulse) * kk, 0]); ring.push([x + Math.cos(a) * (9 + 2 * pulse) * kk, y + Math.sin(a) * (9 + 2 * pulse) * kk, 0]); }
@@ -473,15 +474,15 @@ function camV3(t) {
   cx += (ZC2[0] - cx) * w2 + (ZC3[0] - cx) * w3; cy += (ZC2[1] - cy) * w2 + (ZC3[1] - cy) * w3;
   const Dm = 2400 / s; return { ...tilt({ s, cx, cy, sx: W / 2, sy: 1150 }, lerp(52, 48, clamp01(t / 10)), Dm, Dm * 5), rot: 3 * Math.PI / 4 };
 }
-function peLabel(p, q) { const A = S(...p), B = S(...q); if (!A || !B) return; const vis = clamp01((Math.min(A[2], B[2]) - .72) / .2); if (vis <= 0) return; let a = Math.atan2(B[1] - A[1], B[0] - A[0]); if (a > Math.PI / 2) a -= Math.PI; if (a < -Math.PI / 2) a += Math.PI;
+function peLabel(p, q, text = 'Penn Estates Drive') { const A = S(...p), B = S(...q); if (!A || !B) return; const vis = clamp01((Math.min(A[2], B[2]) - .72) / .2); if (vis <= 0) return; let a = Math.atan2(B[1] - A[1], B[0] - A[0]); if (a > Math.PI / 2) a -= Math.PI; if (a < -Math.PI / 2) a += Math.PI;
   const X = (A[0] + B[0]) / 2, Y = (A[1] + B[1]) / 2, ca = Math.abs(Math.cos(a)), sa = Math.abs(Math.sin(a)), ex = ca * 170 + sa * 22, ey = sa * 170 + ca * 22;
-  const CS = S(...along3(carDist3(TNOW))); let near = 1;
+  const CS = CARNOW ? S(...CARNOW) : null; let near = 1;
   if (CS) { const dx = CS[0] - X, dy = CS[1] - Y, lx = dx * Math.cos(a) + dy * Math.sin(a), ly = -dx * Math.sin(a) + dy * Math.cos(a); near = clamp01((Math.max(Math.abs(lx) - 170, Math.abs(ly) - 22) - 90) / 50); }
   const edge = clamp01(Math.min(Y - ey - 40, H - 70 - ey - Y, X - ex - 16, W - 16 - ex - X) / 50) * near; if (edge <= 0) return;
-  g.save(); g.globalAlpha = vis * edge; g.translate(X, Y); g.rotate(a); g.font = '600 36px Jost'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.strokeText('Penn Estates Drive', 0, 0); g.fillStyle = '#3C4043'; g.fillText('Penn Estates Drive', 0, 0); g.restore(); }
-let TNOW = 0;
+  g.save(); g.globalAlpha = vis * edge; g.translate(X, Y); g.rotate(a); g.font = '600 36px Jost'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.strokeText(text, 0, 0); g.fillStyle = '#3C4043'; g.fillText(text, 0, 0); g.restore(); }
+let CARNOW = null;
 function sceneVideo3(t) {
-  TNOW = t; CAM = camV3(t);
+  CARNOW = along3(carDist3(t)); CAM = camV3(t);
   baseV2(1);
   zone2Flat(); zone3Flat();
   const objs = [...(welcomeCenter(1) || []), ...zone2Objs(), ...zone3Objs(), car3(t)];
@@ -489,7 +490,67 @@ function sceneVideo3(t) {
   const DE = CUM3[RT3.leg1.length + RT3.leg2.length - 2]; peLabel(along3(230), along3(262)); peLabel(along3(DE - 50), along3(DE - 18)); peLabel(Z3(16, -1.4), Z3(48, -2.3));
   credit();
 }
+// ───────── VIDEO 4 (7 s): from the lot by the sports courts (zone 3, where video 3 ends) to the Highland Lake beach at Crestwood Drive &
+// Lakeside Drive. The car backs out of its stall, drives Penn Estates Drive -> Lansdale Drive -> Overlook Drive -> Crestwood Drive (6 s
+// door to door) and parks in the beach lot; the last second holds on the arrival. The camera follows the car and turns north-up on the way,
+// so the arrival reads like the creator's reference: the lake on the left, Crestwood Drive along the lot, Lakeside Drive below.
+// Beach, lake and streets are OpenStreetMap's; the lot, plaza, pavilions and shed are laid out after the reference image.
+const RT4 = await (await fetch('routes4.json')).json();
+const Z4 = frameFn(RT4.z4.frame);
+function mkPath(P) { const C = P.reduce((a, p, i) => (a.push(i ? a[i - 1] + Math.hypot(p[0] - P[i - 1][0], p[1] - P[i - 1][1]) : 0), a), []);
+  return { P, C, T: C[C.length - 1], at(dist) { const d = Math.min(this.T, Math.max(0, dist)); let i = 1; while (i < C.length - 1 && C[i] < d) i++; const u = (d - C[i - 1]) / ((C[i] - C[i - 1]) || 1);
+    return [P[i - 1][0] + (P[i][0] - P[i - 1][0]) * u, P[i - 1][1] + (P[i][1] - P[i - 1][1]) * u]; } }; }
+const bez = (F, p0, p1, p2, p3, n = 14) => Array.from({ length: n }, (_, i) => { const u = (i + 1) / n, v = 1 - u; return F(v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]); });
+const FWD4 = mkPath([Z3(20, 10.5), ...bez(Z3, [20, 10.5], [10, 10.5], [8, 1], [-4, .9]), ...RT4.route.slice(1),
+  ...bez(Z4, [60, 0], [50, 0], [47, 7.5], [43, 8]), ...bez(Z4, [43, 8], [36, 8.2], [35, 11], [35, 13.6], 8), Z4(35, 15.8)]);
+const easeSine = u => { u = clamp01(u); return .5 - .5 * Math.cos(Math.PI * u); };
+function car4Pose(t) {                                       // 0-0.8 s backing out of the stall (nose turns to face the road), 0.8-6 s driving, then parked
+  if (t < .8) { const ph = Math.PI / 2 * ease2(t / .8), R = 6, a = 14 + R - R * Math.cos(ph), b = 16.5 - R * Math.sin(ph), P0 = Z3(a, b), P1 = Z3(a - Math.sin(ph), b + Math.cos(ph)); return [P0[0], P0[1], P1[0] - P0[0], P1[1] - P0[1]]; }
+  const d = FWD4.T * easeSine((t - .8) / 5.2), [x, y] = FWD4.at(d), [ax, ay] = FWD4.at(d + 4), [bx2, by2] = FWD4.at(d - 4); return [x, y, ax - bx2, ay - by2]; }
+const ZC4 = Z4(33, 27);
+function camV4(t) {
+  const s = Math.exp(mono([[0, 7.9], [1.3, 3.2], [4.2, 3.2], [5.5, 7.0], [6.2, 10.4], [7, 10.9]].map(([a, b]) => [a, Math.log(b)]), t));
+  let cx = 0, cy = 0; for (let k = -6; k <= 6; k++) { const [x, y] = car4Pose(Math.min(7, Math.max(0, t + k * .05))); cx += x / 13; cy += y / 13; }
+  const w3 = mono([[0, .6], [1.1, 0], [7, 0]], t), w4 = mono([[0, 0], [4.8, 0], [6.1, .5], [7, .55]], t), Z3C = Z3(52, 68);
+  cx += (Z3C[0] - cx) * w3 + (ZC4[0] - cx) * w4; cy += (Z3C[1] - cy) * w3 + (ZC4[1] - cy) * w4;
+  const rot = mono([[0, 3 * Math.PI / 4], [.7, 3 * Math.PI / 4], [2.8, 0], [7, 0]], t), Dm = 2400 / s;
+  return { ...tilt({ s, cx, cy, sx: W / 2, sy: mono([[0, 1150], [5, 1150], [6.3, 880], [7, 880]], t) }, 48, Dm, Dm * 5), rot };
+}
+function zone4Flat() {
+  flat(rectF(Z4, 4.6, 7.2, 4.2, 50), '#E4DFD4', '#D2CBBE');                                        // the walk along Lakeside Drive
+  flat(rectF(Z4, 8, 66, 4.2, 17.5), '#6B7076');                                                    // the beach lot along Crestwood Drive
+  flat(rectF(Z4, 8, 45, 4.2, 5.3), '#D5D9DD'); flat(rectF(Z4, 60.5, 66, 4.2, 5.3), '#D5D9DD');    // curb, with the entrance between
+  for (let a = 9.4; a <= 64.6; a += 2.8) gl([Z4(a, 11.8), Z4(a, 17.3)], 'rgba(255,255,255,.88)', .12, 1.2);
+  for (let k = 0; k < 6; k++) gl([Z4(10.2 + k * .5, 11.9), Z4(9.4 + k * .5, 17.2)], 'rgba(255,255,255,.7)', .08, 1);   // the hatched stall by the walk
+  flat([[31.1, 17.5], [64.6, 17.5], [64.2, 28.5], [34, 31.5]].map(([a, b]) => Z4(a, b)), '#D8DADD', '#C5C8CC');   // the plaza
+  flat(rectF(Z4, 71.5, 81.5, 10.5, 19.5), '#D8DADD', '#C5C8CC');
+  const BE = RT4.z4.beach;                                                                         // the beach, a darker wet band at the water
+  if (poly3(BE.map(([x, y]) => [x, y, 0]), '#EBDAAE')) { g.save(); g.clip(); strokeW(RT4.z4.lake, 7, 2, '#DDC690'); strokeW(RT4.z4.lake, 3, 1, '#D2B985'); g.restore(); }
+}
+function pavilion(F, a0, a1, b0, b1, H, rise, roofRGB) { const ctr = F((a0 + a1) / 2, (b0 + b1) / 2), ins = .35;
+  return { d: depthOf(...ctr), draw: () => {
+    const tb = rectF(F, (a0 + a1) / 2 - 1.2, (a0 + a1) / 2 + 1.2, (b0 + b1) / 2 - .5, (b0 + b1) / 2 + .5); prism(tb, 0, .75, [128, 92, 60], (pts, z1) => poly3(pts.map(([x, y]) => [x, y, z1]), '#9C7046', 'rgba(0,0,0,.2)'));
+    for (const [a, b] of [[a0 + ins, b0 + ins], [a1 - ins, b0 + ins], [a1 - ins, b1 - ins], [a0 + ins, b1 - ins]]) seg3(F(a, b, 0), F(a, b, H), .22, 1.6, '#5B4632');
+    hipRoof(rectF(F, a0, a1, b0, b1), H, rise, roofRGB); } }; }
+function zone4Objs() {
+  const o = [pavilion(Z4, 49, 57, 20.2, 26.6, 2.7, 1.7, [74, 73, 70]), pavilion(Z4, 73, 80, 12, 18, 2.7, 1.6, [74, 73, 70]),
+    house(Z4, 39, 42.6, 20.4, 24, 2.3, 1.3, { wall: [176, 150, 118], roof: [82, 80, 76] }),
+    box3(Z4, 36, 38.2, 26.4, 27, 0, .45, [150, 152, 156]), box3(Z4, 44, 46.2, 26.4, 27, 0, .45, [150, 152, 156]), box3(Z4, 7.5, 8.1, 21, 31, 0, .5, [168, 171, 176])];
+  for (const [a, b, r] of [[-13, 18, 3.6], [-15, 34, 3.4], [-12, 62, 3.6], [18, -12, 3.4], [38, -13, 3.6], [58, -12, 3.4], [84, 30, 3.6], [98, 42, 3.4], [76, 33, 3.2], [-14, -14, 3.4], [88, 8, 3]]) o.push(tree(Z4(a, b), r, r * 2.4));
+  return o;
+}
+function sceneVideo4(t) {
+  const [x, y, hx, hy] = car4Pose(t); CARNOW = [x, y]; CAM = camV4(t);
+  baseV2(1, () => { if (path(G.lakes['Highland Lake'], true)) { g.fillStyle = '#3E8FC6'; g.fill(); } });
+  zone2Flat(); zone3Flat(); zone4Flat();
+  const objs = [...(welcomeCenter(1) || []), ...zone2Objs(), ...zone3Objs(), ...zone4Objs(), carAt(x, y, hx, hy, t)];
+  objs.sort((a, b) => a.d - b.d).forEach(o => o.draw());
+  peLabel(Z3(16, -1.4), Z3(48, -2.3)); peLabel(FWD4.at(150), FWD4.at(182));
+  peLabel(Z4(40, -1.8), Z4(8, -1.8), 'Crestwood Drive'); peLabel(Z4(-2.4, 22), Z4(-6, 50), 'Lakeside Drive');
+  credit();
+}
 function render(t) {
+  if (SCENE === 'video4') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo4(t); return; }
   if (SCENE === 'video3') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo3(t); return; }
   if (SCENE === 'video2') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo2(t); return; }
   if (SCENE === 'video1') { g.setTransform(1, 0, 0, 1, 0, 0); sceneVideo1(t); return; }
