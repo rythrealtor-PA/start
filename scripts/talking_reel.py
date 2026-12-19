@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Talking-head reel: word-by-word captions (white + yellow keywords), punch-in zooms,
+"""Talking-head reel: phrase captions (white + big yellow keywords, soft shadow), punch-in zooms,
 a few full-screen B-roll images with a slow zoom, whoosh SFX, loudness -14 LUFS.
 
 Usage: python3 talking_reel.py config.json
@@ -17,10 +17,11 @@ from pathlib import Path
 from PIL import Image, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-YELLOW = "&H1FD2FF&"          # #FFD21F in ASS BGR
-BASE_FS, KW_FS = 96, 104
-CAP_Y = 1290
-MAX_W = 950
+YELLOW = "&H38C2F3&"          # #F3C238 golden yellow (ASS BGR)
+BASE_FS, KW_FS = 80, 112      # white words smaller, keywords big (reference style)
+CAP_TOP = 1185                # top of the caption block (chest, below the chin)
+MAX_W = 900                   # max line width in px
+MAX_LINES = 3
 
 
 def norm(t):
@@ -49,32 +50,15 @@ def load_words(path):
 def mark_keywords(words, phrases):
     toks = [norm(w["w"]) for w in words]
     for w in words:
-        w["kw"] = False
-    for ph in phrases:
+        w["kw"] = False; w["kwid"] = None
+    gid = 0
+    for ph in sorted(phrases, key=lambda x: -len(x.split())):
         p = [norm(x) for x in ph.split()]
         for i in range(len(toks) - len(p) + 1):
-            if toks[i:i + len(p)] == p:
+            if toks[i:i + len(p)] == p and not any(words[j]["kw"] for j in range(i, i + len(p))):
+                gid += 1
                 for j in range(i, i + len(p)):
-                    words[j]["kw"] = True
-
-
-def chunks(words, max_words=4, max_chars=22, max_gap=0.45):
-    out, cur = [], []
-    for i, w in enumerate(words):
-        if cur and cur[-1].get("grp") is not None and cur[-1].get("grp") == w.get("grp"):
-            cur.append(w); continue  # never split a multi-word token
-        if cur:
-            gsz = w.get("gsize", 1)
-            grp_words = words[i:i + gsz]
-            gap = w["start"] - cur[-1]["end"]
-            chars = sum(len(x["w"]) + 1 for x in cur) + sum(len(x["w"]) + 1 for x in grp_words) - 1
-            if (len(cur) + gsz > max_words or re.search(r"[.,;:?!]$", cur[-1]["w"]) or gap > max_gap or chars > max_chars):
-                out.append(cur); cur = []
-        cur.append(w)
-    if cur:
-        out.append(cur)
-    # avoid 1-word orphans glued to a sentence end: merge tiny trailing chunk into previous when same sentence
-    return out
+                    words[j]["kw"] = True; words[j]["kwid"] = gid
 
 
 def disp(w):
@@ -87,22 +71,90 @@ class Measure:
         self.reg = ImageFont.truetype(str(Path(fontsdir) / "Montserrat-ExtraBold.ttf"), BASE_FS)
         self.kw = ImageFont.truetype(str(Path(fontsdir) / "Montserrat-Black.ttf"), KW_FS)
         self.space = self.reg.getlength(" ")
+        self.desc = {False: self.reg.getmetrics()[1], True: self.kw.getmetrics()[1]}
 
     def line(self, ws):
         return sum((self.kw if w["kw"] else self.reg).getlength(disp(w)) for w in ws) + self.space * (len(ws) - 1)
 
 
-def split_lines(ch, m):
-    total = m.line(ch)
-    if len(ch) == 1 or total <= 620:
-        return [ch]
-    best, bi = 1e9, 1
-    for i in range(1, len(ch)):
-        a, b = m.line(ch[:i]), m.line(ch[i:])
-        score = max(a, b) + 0.15 * abs(a - b)
-        if score < best:
-            best, bi = score, i
-    return [ch[:bi], ch[bi:]]
+def layout(ws, m, with_cost=False):
+    """Best split of a phrase into <= MAX_LINES centred lines (None if it does not fit).
+    with_cost=True returns (lines, cost, bad) where bad counts avoidable keyword splits and orphans."""
+    n = len(ws)
+    best = [None, 1e18, 0]
+
+    def rec(i, lines):
+        if i == n:
+            widths = [m.line(l) for l in lines]
+            top = max(widths)
+            cost = sum((top - w) ** 2 for w in widths) * 0.3 + 30000 * (len(lines) - 1)
+            bad = 0
+            for a, b2 in zip(lines, lines[1:]):
+                if a[-1].get("grp") is not None and a[-1].get("grp") == b2[0].get("grp"):
+                    cost += 1e9
+                k = a[-1]["kwid"]
+                if k and k == b2[0]["kwid"]:
+                    whole = [w for w in ws if w["kwid"] == k]
+                    if m.line(whole) <= MAX_W:      # it could have stayed on one line
+                        cost += 60000; bad += 1
+            for l in lines:
+                if len(l) == 1 and len(disp(l[0])) <= (2 if l[0]["kw"] else 3):
+                    cost += 80000; bad += 1
+            for wd in widths:
+                if wd > MAX_W:
+                    cost += 400 * (wd - MAX_W)   # allowed slightly wider, then scaled down to fit
+            if cost < best[1]:
+                best[:] = [lines, cost, bad]
+            return
+        if len(lines) == MAX_LINES:
+            return
+        for j in range(i + 1, n + 1):
+            seg = ws[i:j]
+            if m.line(seg) > MAX_W * 1.1 and j - i > 1:
+                break
+            rec(j, lines + [seg])
+
+    rec(0, [])
+    return tuple(best) if with_cost else best[0]
+
+
+def units(words):
+    """Group words that must stay together: split tokens ("copia y") and keyword phrases."""
+    out, i = [], 0
+    while i < len(words):
+        w = words[i]; j = i + 1
+        if w["kwid"]:
+            while j < len(words) and words[j]["kwid"] == w["kwid"]:
+                j += 1
+        while j < len(words) and words[j].get("grp") is not None and words[j]["grp"] == words[j - 1].get("grp"):
+            j += 1
+        out.append(words[i:j]); i = j
+    return out
+
+
+def chunks(words, m, max_words=8, max_gap=0.42, max_dur=3.3, why=None):
+    out, cur = [], []
+    why = [] if why is None else why
+    for u in units(words):
+        if cur:
+            last = cur[-1]["w"]
+            gap = u[0]["start"] - cur[-1]["end"]
+            brk = (re.search(r"[.?!]$", last) or (re.search(r"[,;:]$", last) and len(cur) >= 2)
+                   or gap > max_gap or len(cur) + len(u) > max_words
+                   or u[-1]["end"] - cur[0]["start"] > max_dur)
+            if not brk:
+                lc, cc, bc = layout(cur + u, m, True)
+                l0, c0, b0 = layout(cur, m, True)
+                # stop adding words when the phrase no longer fits or would split a keyword / leave an orphan
+                brk = lc is None or (len(cur) >= 3 and bc > b0)
+            if brk:
+                why.append((cur[0]["start"], "punct" if re.search(r"[.?!,;:]$", last) else "gap" if gap > max_gap else
+                            "words" if len(cur) + len(u) > max_words else "dur" if u[-1]["end"] - cur[0]["start"] > max_dur else "layout"))
+                out.append(cur); cur = []
+        cur = cur + u
+    if cur:
+        out.append(cur)
+    return out
 
 
 def ts(t):
@@ -110,47 +162,49 @@ def ts(t):
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
+def esc(t):
+    return t.replace("{", "(").replace("}", ")")
+
+
 def build_ass(words, fontsdir, out_path, hide_ranges=()):
     m = Measure(fontsdir)
-    chs = chunks(words)
+    chs = chunks(words, m)
     events = []
     for ci, ch in enumerate(chs):
-        lines = split_lines(ch, m)
-        widest = max(m.line(l) for l in lines)
-        scale = min(1.0, MAX_W / widest) * 100
-        start = ch[0]["start"]
-        nxt = chs[ci + 1][0]["start"] if ci + 1 < len(chs) else None
-        end = ch[-1]["end"] + 0.25
-        if nxt is not None:
-            end = min(end, nxt) if nxt - ch[-1]["end"] < 0.5 else end
-        flat = [w for l in lines for w in l]
-        for i, w in enumerate(flat):
-            ws = start if i == 0 else w["start"]
-            we = flat[i + 1]["start"] if i + 1 < len(flat) else end
-            if we - ws < 0.02:
-                continue
-            parts, k = [], 0
-            for li, l in enumerate(lines):
-                seg = []
-                for w2 in l:
-                    tag = ""
-                    if w2["kw"]:
-                        tag += f"\\fnMontserrat Black\\fs{KW_FS}\\c{YELLOW}"
-                    else:
-                        tag += f"\\fnMontserrat ExtraBold\\fs{BASE_FS}\\c&HFFFFFF&"
-                    if k > i:
-                        tag += "\\alpha&HFF&"
-                    else:
-                        tag += "\\alpha&H00&"
-                    if k == i:
-                        tag += f"\\fscx{scale*1.16:.0f}\\fscy{scale*1.16:.0f}\\t(0,110,\\fscx{scale:.0f}\\fscy{scale:.0f})"
-                    else:
-                        tag += f"\\fscx{scale:.0f}\\fscy{scale:.0f}"
-                    seg.append("{" + tag + "}" + disp(w2).replace("{", "(").replace("}", ")"))
-                    k += 1
-                parts.append(" ".join(seg))
-            text = "{\\an5\\pos(%d,%d)}" % (W // 2, CAP_Y) + "\\N".join(parts)
-            events.append((ws, we, text))
+        lines = layout(ch, m) or [ch]
+        start = max(0.0, ch[0]["start"] - 0.04)
+        nxt = chs[ci + 1][0]["start"] - 0.04 if ci + 1 < len(chs) else None
+        end = ch[-1]["end"] + 0.3
+        if nxt is not None and nxt - ch[-1]["end"] < 0.6:
+            end = nxt
+        elif nxt is not None:
+            end = min(end, nxt)
+        # stack lines: baseline advance = cap height of this line + descent of the previous one
+        y = CAP_TOP
+        prev_fs = None
+        for li, l in enumerate(lines):
+            fs = KW_FS if any(w["kw"] for w in l) else BASE_FS
+            y += 0.74 * fs if prev_fs is None else 0.74 * fs + 0.20 * prev_fs + 6
+            prev_fs = fs
+            width = m.line(l)
+            sc = min(100.0, 100.0 * MAX_W / width) if width > MAX_W else 100.0
+            desc = max(m.desc[w["kw"]] for w in l)
+            bottom = y + desc
+            segs = []
+            for w in l:
+                if w["kw"]:
+                    segs.append("{\\fnMontserrat Black\\fs%d\\c%s}%s" % (KW_FS, YELLOW, esc(disp(w))))
+                else:
+                    segs.append("{\\fnMontserrat ExtraBold\\fs%d\\c&HFFFFFF&}%s" % (BASE_FS, esc(disp(w))))
+            txt = " ".join(segs)
+            pop = "\\fscx%d\\fscy%d\\t(0,130,\\fscx%d\\fscy%d)" % (sc * 0.82, sc * 0.82, sc, sc)
+            fade = "\\fad(60,40)"
+            shadow = ("{\\an2\\pos(%d,%d)%s%s\\bord5\\3c&H000000&\\3a&H58&\\1c&H000000&\\1a&H58&\\shad0\\blur9}"
+                      % (W // 2, bottom + 5, pop, fade))
+            front = "{\\an2\\pos(%d,%d)%s%s\\bord0\\shad0}" % (W // 2, bottom, pop, fade)
+            shadow_txt = re.sub(r"\\c&H[0-9A-F]+&", "", txt)
+            events.append((0, start, end, shadow + shadow_txt))
+            events.append((1, start, end, front + txt))
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -160,12 +214,12 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Montserrat ExtraBold,{BASE_FS},&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,4,6,5,60,60,0,1
+Style: Cap,Montserrat ExtraBold,{BASE_FS},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    body = "\n".join(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\blur2}}{t}" for s, e, t in events)
+    body = "\n".join(f"Dialogue: {ly},{ts(s0)},{ts(e0)},Cap,,0,0,0,,{t}" for ly, s0, e0, t in events)
     Path(out_path).write_text(header + body + "\n", encoding="utf-8")
     return len(chs)
 
