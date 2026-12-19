@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Talking-head reel: phrase captions (white + big yellow keywords, soft shadow), punch-in zooms,
+"""Talking-head reel: animated captions (white + big yellow keywords, soft shadow, words pop in as spoken), punch-in zooms,
 a few full-screen B-roll images with a slow zoom, whoosh SFX, loudness -14 LUFS.
 
 Usage: python3 talking_reel.py config.json
@@ -18,9 +18,12 @@ from PIL import Image, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 YELLOW = "&H38C2F3&"          # #F3C238 golden yellow (ASS BGR)
-BASE_FS, KW_FS = 80, 112      # white words smaller, keywords big (reference style)
-CAP_TOP = 1185                # top of the caption block (chest, below the chin)
-MAX_W = 900                   # max line width in px
+BASE_FS, KW_FS = 75, 100      # real glyph em-size in px (white words / yellow keywords), measured on the reference
+ASS_K = 1 / 0.6398            # libass \fs is the font cell height: em = fs * 0.6398 for Montserrat
+DESC_K = 0.29                 # libass bottom of box -> baseline = 0.29 * fs
+CAP_TOP = 1195                # cap-top of the first caption line (chest, below the chin)
+MAX_W = 900                   # max width of a line that has a yellow keyword
+MAX_W_WHITE = 680             # white-only lines stay shorter, like the reference
 MAX_LINES = 3
 
 
@@ -77,6 +80,10 @@ class Measure:
         return sum((self.kw if w["kw"] else self.reg).getlength(disp(w)) for w in ws) + self.space * (len(ws) - 1)
 
 
+def lim_of(l):
+    return MAX_W if any(w["kw"] for w in l) else MAX_W_WHITE
+
+
 def layout(ws, m, with_cost=False):
     """Best split of a phrase into <= MAX_LINES centred lines (None if it does not fit).
     with_cost=True returns (lines, cost, bad) where bad counts avoidable keyword splits and orphans."""
@@ -100,9 +107,10 @@ def layout(ws, m, with_cost=False):
             for l in lines:
                 if len(l) == 1 and len(disp(l[0])) <= (2 if l[0]["kw"] else 3):
                     cost += 80000; bad += 1
-            for wd in widths:
-                if wd > MAX_W:
-                    cost += 400 * (wd - MAX_W)   # allowed slightly wider, then scaled down to fit
+            for wd, l in zip(widths, lines):
+                lim = lim_of(l)
+                if wd > lim:
+                    cost += 400 * (wd - lim)     # allowed slightly wider, then scaled down to fit
             if cost < best[1]:
                 best[:] = [lines, cost, bad]
             return
@@ -112,6 +120,8 @@ def layout(ws, m, with_cost=False):
             seg = ws[i:j]
             if m.line(seg) > MAX_W * 1.1 and j - i > 1:
                 break
+            if m.line(seg) > lim_of(seg) * 1.1 and j - i > 1:
+                continue
             rec(j, lines + [seg])
 
     rec(0, [])
@@ -154,6 +164,32 @@ def chunks(words, m, max_words=8, max_gap=0.42, max_dur=3.3, why=None):
         cur = cur + u
     if cur:
         out.append(cur)
+    # merge a lonely short word into its neighbour when it is the same breath and still fits
+    i = 0
+    while i < len(out):
+        c = out[i]
+        short = len(c) == 1 and not c[0]["kw"] and len(disp(c[0])) <= 9
+        if short and i > 0 and not re.search(r"[.?!]$", out[i - 1][-1]["w"]) \
+                and c[0]["start"] - out[i - 1][-1]["end"] < 0.35 and layout(out[i - 1] + c, m) is not None:
+            out[i - 1] = out[i - 1] + c; out.pop(i); continue
+        if short and i > 0 and not re.search(r"[.?!,;:]$", out[i - 1][-1]["w"]) \
+                and c[0]["start"] - out[i - 1][-1]["end"] < 0.35:
+            moved = False
+            for k in (1, 2):   # hand over the last word(s) of the previous phrase to keep company
+                prev = out[i - 1]
+                if len(prev) - k < 2:
+                    break
+                a, b2 = prev[:-k], prev[-k:]
+                cut_ok = not ((a[-1]["kwid"] and a[-1]["kwid"] == b2[0]["kwid"]) or
+                              (a[-1].get("grp") is not None and a[-1].get("grp") == b2[0].get("grp")))
+                if cut_ok and layout(a, m) is not None and layout(b2 + c, m) is not None:
+                    out[i - 1] = a; out[i] = b2 + c; moved = True; break
+            if moved:
+                i += 1; continue
+        if short and i + 1 < len(out) and not re.search(r"[.?!]$", c[-1]["w"]) \
+                and out[i + 1][0]["start"] - c[-1]["end"] < 0.35 and layout(c + out[i + 1], m) is not None:
+            out[i + 1] = c + out[i + 1]; out.pop(i); continue
+        i += 1
     return out
 
 
@@ -167,44 +203,60 @@ def esc(t):
 
 
 def build_ass(words, fontsdir, out_path, hide_ranges=()):
+    """Reference look (white + big yellow keywords, soft shadow) with each word popping in as it is spoken."""
     m = Measure(fontsdir)
+    sp = {False: m.reg.getlength(" "), True: m.kw.getlength(" ")}
     chs = chunks(words, m)
     events = []
     for ci, ch in enumerate(chs):
         lines = layout(ch, m) or [ch]
-        start = max(0.0, ch[0]["start"] - 0.04)
-        nxt = chs[ci + 1][0]["start"] - 0.04 if ci + 1 < len(chs) else None
+        pstart = max(0.0, ch[0]["start"] - 0.08)
+        nxt = chs[ci + 1][0]["start"] - 0.08 if ci + 1 < len(chs) else None
         end = ch[-1]["end"] + 0.3
         if nxt is not None and nxt - ch[-1]["end"] < 0.6:
             end = nxt
         elif nxt is not None:
             end = min(end, nxt)
-        # stack lines: baseline advance = cap height of this line + descent of the previous one
-        y = CAP_TOP
-        prev_fs = None
-        for li, l in enumerate(lines):
-            fs = KW_FS if any(w["kw"] for w in l) else BASE_FS
-            y += 0.74 * fs if prev_fs is None else 0.74 * fs + 0.20 * prev_fs + 6
-            prev_fs = fs
-            width = m.line(l)
-            sc = min(100.0, 100.0 * MAX_W / width) if width > MAX_W else 100.0
-            desc = max(m.desc[w["kw"]] for w in l)
-            bottom = y + desc
-            segs = []
-            for w in l:
-                if w["kw"]:
-                    segs.append("{\\fnMontserrat Black\\fs%d\\c%s}%s" % (KW_FS, YELLOW, esc(disp(w))))
-                else:
-                    segs.append("{\\fnMontserrat ExtraBold\\fs%d\\c&HFFFFFF&}%s" % (BASE_FS, esc(disp(w))))
-            txt = " ".join(segs)
-            pop = "\\fscx%d\\fscy%d\\t(0,130,\\fscx%d\\fscy%d)" % (sc * 0.82, sc * 0.82, sc, sc)
-            fade = "\\fad(60,40)"
-            shadow = ("{\\an2\\pos(%d,%d)%s%s\\bord5\\3c&H000000&\\3a&H58&\\1c&H000000&\\1a&H58&\\shad0\\blur9}"
-                      % (W // 2, bottom + 5, pop, fade))
-            front = "{\\an2\\pos(%d,%d)%s%s\\bord0\\shad0}" % (W // 2, bottom, pop, fade)
-            shadow_txt = re.sub(r"\\c&H[0-9A-F]+&", "", txt)
-            events.append((0, start, end, shadow + shadow_txt))
-            events.append((1, start, end, front + txt))
+        base = None
+        prev_em = None
+        for l in lines:
+            em_line = KW_FS if any(w["kw"] for w in l) else BASE_FS
+            base = CAP_TOP + 0.72 * em_line if base is None else base + 0.70 * em_line + 0.27 * prev_em + 10
+            prev_em = em_line
+            adv = [(m.kw if w["kw"] else m.reg).getlength(disp(w)) for w in l]
+            gaps = [max(sp[l[i]["kw"]], sp[l[i + 1]["kw"]]) for i in range(len(l) - 1)]
+            width = sum(adv) + sum(gaps)
+            sc = min(1.0, lim_of(l) / width) if width > lim_of(l) else 1.0
+            x = W / 2 - width * sc / 2
+            for i, w in enumerate(l):
+                em = KW_FS if w["kw"] else BASE_FS
+                fs = round(em * ASS_K)
+                cx = x + adv[i] * sc / 2
+                x += adv[i] * sc + (gaps[i] * sc if i < len(gaps) else 0)
+                y = base + DESC_K * fs * sc
+                ws = pstart if w is ch[0] else max(pstart, w["start"] - 0.08)
+                if end - ws < 0.04:
+                    ws = end - 0.04
+                S = round(100 * sc)
+                font = "Montserrat Black" if w["kw"] else "Montserrat ExtraBold"
+                col = YELLOW if w["kw"] else "&HFFFFFF&"
+                if w["kw"]:   # keyword: bigger bounce with a little twist
+                    anim = ("\\fscx%d\\fscy%d\\frz-6\\t(0,110,\\fscx%d\\fscy%d\\frz0)\\t(110,200,\\fscx%d\\fscy%d)"
+                            % (S * 0.5, S * 0.5, S * 1.1, S * 1.1, S, S))
+                    rise = 22
+                else:         # normal word: quick pop
+                    anim = ("\\fscx%d\\fscy%d\\t(0,80,\\fscx%d\\fscy%d)\\t(80,150,\\fscx%d\\fscy%d)"
+                            % (S * 0.65, S * 0.65, S * 1.05, S * 1.05, S, S))
+                    rise = 14
+                txt = esc(disp(w))
+                mv = "\\move(%.1f,%.1f,%.1f,%.1f,0,130)" % (cx, y + rise, cx, y)
+                mvs = "\\move(%.1f,%.1f,%.1f,%.1f,0,130)" % (cx, y + rise + 6, cx, y + 6)
+                shadow = ("{\\an2%s\\fn%s\\fs%d%s\\1c&H000000&\\3c&H000000&\\1a&HFF&\\3a&HFF&\\bord6\\shad0\\blur10"
+                          "\\t(0,120,\\1a&H50&\\3a&H50&)\\fad(0,90)}%s" % (mvs, font, fs, anim, txt))
+                front = ("{\\an2%s\\fn%s\\fs%d\\c%s%s\\1a&HFF&\\bord0\\shad0\\t(0,80,\\1a&H00&)\\fad(0,90)}%s"
+                         % (mv, font, fs, col, anim, txt))
+                events.append((0, ws, end, shadow))
+                events.append((1, ws, end, front))
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -214,7 +266,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Montserrat ExtraBold,{BASE_FS},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,40,40,0,1
+Style: Cap,Montserrat ExtraBold,{round(BASE_FS * ASS_K)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
