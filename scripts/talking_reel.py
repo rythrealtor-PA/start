@@ -8,7 +8,8 @@ config = {
   "fontsdir": ".../marca/fuentes", "sfx": ".../sfx",
   "keywords": ["por escrito", "27157"],
   "broll": [{"img": "c1.jpg", "start": 4.5, "end": 7.1, "mode": "cover|blur|contain", "fx": 0.5, "fy": 0.5,
-             "box": [x, y, w, h] (optional crop in source px)}],
+             "box": [x, y, w, h] (optional crop in source px)},
+            {"video": "clip.mp4", "clip_start": 0.8, "start": 3.0, "end": 5.1, "fx": 0.52, "dark": 0.15}],
   "face": [0.5, 0.41], "zoom": 1.14
 }
 """
@@ -349,13 +350,21 @@ def main():
           f"[v0][vz]overlay=0:0:enable='{zen}'[b0]"]
     last = "b0"
     for i, b in enumerate(cfg.get("broll", [])):
-        p = prep_broll({**b, "img": rp(b["img"])}, tmp, i)
         d = b["end"] - b["start"]; frames = round(d * FPS) + 2
-        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d + 0.1:.3f}", "-i", p]
-        zexpr = f"1+0.085*on/{frames}"
-        fc.append(f"[{i + 1}:v]zoompan=z='{zexpr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
-                  f"format=yuva420p,fade=t=in:st=0:d=0.12:alpha=1,fade=t=out:st={d - 0.12:.3f}:d=0.12:alpha=1,"
-                  f"setpts=PTS-STARTPTS+{b['start']:.3f}/TB[br{i}]")
+        fades = (f"format=yuva420p,fade=t=in:st=0:d=0.12:alpha=1,fade=t=out:st={d - 0.12:.3f}:d=0.12:alpha=1,"
+                 f"setpts=PTS-STARTPTS+{b['start']:.3f}/TB[br{i}]")
+        if b.get("video"):   # video clip: vertical 9:16 crop centred on fx, slightly darkened
+            inputs += ["-ss", f"{b.get('clip_start', 0):.3f}", "-t", f"{d + 0.2:.3f}", "-i", rp(b["video"])]
+            k = 1 - b.get("dark", 0.15)
+            fc.append(f"[{i + 1}:v]fps={FPS},crop=w='floor(ih*9/16/2)*2':h=ih:"
+                      f"x='min(max(0,iw*{b.get('fx', 0.5)}-ow/2),iw-ow)':y=0,scale={W}:{H}:flags=lanczos,setsar=1,"
+                      f"colorchannelmixer=rr={k:.3f}:gg={k:.3f}:bb={k:.3f}," + fades)
+        else:
+            p = prep_broll({**b, "img": rp(b["img"])}, tmp, i)
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d + 0.1:.3f}", "-i", p]
+            zexpr = f"1+0.085*on/{frames}"
+            fc.append(f"[{i + 1}:v]zoompan=z='{zexpr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
+                      + fades)
         fc.append(f"[{last}][br{i}]overlay=0:0:eof_action=pass:enable='between(t,{b['start']:.3f},{b['end']:.3f})'[o{i}]")
         last = f"o{i}"
     fd = cfg["fontsdir"].replace(":", "\\:")
