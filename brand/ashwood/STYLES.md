@@ -36,6 +36,8 @@ Little text, fast pace, made to be viral.
 - Cover 3 s, every other slide 2.5 s (5 slides ≈ 13 s).
 - Images stay still (no zoom).
 - Transition between slides: a quick, simple swipe with a light whoosh sound.
+- Built with `scripts/reel_c1.py slidesdir out.mp4` (0.28 s push-left swipe, whoosh centred on it).
+  A longer legal/disclaimer last slide can get more time with `--last 4`.
 
 ## Carrusel 2 Framed Photo
 
