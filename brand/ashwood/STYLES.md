@@ -33,7 +33,9 @@ Little text, fast pace, made to be viral.
 - Title + 1 short line, about 8 words at most.
 
 **Timing and motion (video)**
-- Cover 3 s, every other slide 2.5 s (5 slides ≈ 13 s).
+- Cover 3 s, every other slide 2.5 s (5 slides ≈ 13 s) when the slides are quick to read.
+- When the viewer needs more time to see the images and read (split "this or that" slides,
+  myth/fact slides): cover 3.5 s, other slides 3 s (5 slides = 15.5 s). Never more than 16 s in total.
 - Images stay still (no zoom).
 - Transition between slides: a quick, simple swipe with a light whoosh sound.
 - Built with `scripts/reel_c1.py slidesdir out.mp4` (0.28 s push-left swipe, whoosh centred on it).
