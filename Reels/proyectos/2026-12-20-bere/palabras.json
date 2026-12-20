@@ -1,0 +1,669 @@
+{
+ "source": "b.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 39.868005,
+ "words": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "persona",
+   "start": 0.16,
+   "end": 0.5
+  },
+  {
+   "w": "de",
+   "start": 0.5,
+   "end": 0.6
+  },
+  {
+   "w": "confianza,",
+   "start": 0.6,
+   "end": 1.24
+  },
+  {
+   "w": "el",
+   "start": 1.36,
+   "end": 1.7
+  },
+  {
+   "w": "hijo",
+   "start": 1.7,
+   "end": 2.02
+  },
+  {
+   "w": "que",
+   "start": 2.02,
+   "end": 2.24
+  },
+  {
+   "w": "administra",
+   "start": 2.24,
+   "end": 2.76
+  },
+  {
+   "w": "el",
+   "start": 2.76,
+   "end": 2.8
+  },
+  {
+   "w": "departamento",
+   "start": 2.8,
+   "end": 3.48
+  },
+  {
+   "w": "o",
+   "start": 3.48,
+   "end": 3.94
+  },
+  {
+   "w": "el",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "w": "cónyuge",
+   "start": 4.06,
+   "end": 4.5
+  },
+  {
+   "w": "que",
+   "start": 4.5,
+   "end": 4.8
+  },
+  {
+   "w": "no",
+   "start": 4.8,
+   "end": 4.96
+  },
+  {
+   "w": "figura",
+   "start": 4.96,
+   "end": 5.28
+  },
+  {
+   "w": "en",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "la",
+   "start": 5.44,
+   "end": 5.46
+  },
+  {
+   "w": "partida",
+   "start": 5.46,
+   "end": 5.96
+  },
+  {
+   "w": "no",
+   "start": 5.96,
+   "end": 6.18
+  },
+  {
+   "w": "puede",
+   "start": 6.18,
+   "end": 6.44
+  },
+  {
+   "w": "ser",
+   "start": 6.44,
+   "end": 6.7
+  },
+  {
+   "w": "presidente",
+   "start": 6.7,
+   "end": 7.12
+  },
+  {
+   "w": "en",
+   "start": 7.12,
+   "end": 7.64
+  },
+  {
+   "w": "una",
+   "start": 7.64,
+   "end": 7.82
+  },
+  {
+   "w": "junta",
+   "start": 7.82,
+   "end": 8.08
+  },
+  {
+   "w": "de",
+   "start": 8.08,
+   "end": 8.14
+  },
+  {
+   "w": "propietarios.",
+   "start": 8.14,
+   "end": 8.64
+  },
+  {
+   "w": "El",
+   "start": 8.74,
+   "end": 8.94
+  },
+  {
+   "w": "reglamento",
+   "start": 8.94,
+   "end": 9.24
+  },
+  {
+   "w": "de",
+   "start": 9.24,
+   "end": 9.36
+  },
+  {
+   "w": "la",
+   "start": 9.36,
+   "end": 9.46
+  },
+  {
+   "w": "ley",
+   "start": 9.46,
+   "end": 9.66
+  },
+  {
+   "w": "de",
+   "start": 9.66,
+   "end": 9.74
+  },
+  {
+   "w": "propiedad",
+   "start": 9.74,
+   "end": 10.08
+  },
+  {
+   "w": "horizontal",
+   "start": 10.08,
+   "end": 10.18
+  },
+  {
+   "w": "dice",
+   "start": 10.18,
+   "end": 10.94
+  },
+  {
+   "w": "que",
+   "start": 10.94,
+   "end": 11.12
+  },
+  {
+   "w": "la",
+   "start": 11.12,
+   "end": 11.2
+  },
+  {
+   "w": "junta",
+   "start": 11.2,
+   "end": 11.56
+  },
+  {
+   "w": "está",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "w": "formada",
+   "start": 11.68,
+   "end": 12.08
+  },
+  {
+   "w": "por",
+   "start": 12.08,
+   "end": 12.4
+  },
+  {
+   "w": "los",
+   "start": 12.4,
+   "end": 12.6
+  },
+  {
+   "w": "propietarios",
+   "start": 12.6,
+   "end": 13.2
+  },
+  {
+   "w": "y",
+   "start": 13.2,
+   "end": 13.44
+  },
+  {
+   "w": "que",
+   "start": 13.44,
+   "end": 13.52
+  },
+  {
+   "w": "la",
+   "start": 13.52,
+   "end": 13.66
+  },
+  {
+   "w": "preside",
+   "start": 13.66,
+   "end": 14.12
+  },
+  {
+   "w": "una",
+   "start": 14.12,
+   "end": 14.46
+  },
+  {
+   "w": "de",
+   "start": 14.46,
+   "end": 14.6
+  },
+  {
+   "w": "sus",
+   "start": 14.6,
+   "end": 14.72
+  },
+  {
+   "w": "miembros.",
+   "start": 14.72,
+   "end": 15.02
+  },
+  {
+   "w": "Miembro",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "w": "de",
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "w": "la",
+   "start": 15.48,
+   "end": 15.54
+  },
+  {
+   "w": "junta",
+   "start": 15.54,
+   "end": 15.98
+  },
+  {
+   "w": "es",
+   "start": 15.98,
+   "end": 16.2
+  },
+  {
+   "w": "quien",
+   "start": 16.2,
+   "end": 16.4
+  },
+  {
+   "w": "figura",
+   "start": 16.4,
+   "end": 16.78
+  },
+  {
+   "w": "como",
+   "start": 16.78,
+   "end": 17.02
+  },
+  {
+   "w": "propietario.",
+   "start": 17.02,
+   "end": 17.58
+  },
+  {
+   "w": "Elegir",
+   "start": 17.82,
+   "end": 18.26
+  },
+  {
+   "w": "a",
+   "start": 18.26,
+   "end": 18.54
+  },
+  {
+   "w": "quien",
+   "start": 18.54,
+   "end": 18.82
+  },
+  {
+   "w": "vive",
+   "start": 18.82,
+   "end": 19.04
+  },
+  {
+   "w": "en",
+   "start": 19.04,
+   "end": 19.16
+  },
+  {
+   "w": "el",
+   "start": 19.16,
+   "end": 19.24
+  },
+  {
+   "w": "departamento",
+   "start": 19.24,
+   "end": 19.88
+  },
+  {
+   "w": "o",
+   "start": 19.88,
+   "end": 20.08
+  },
+  {
+   "w": "lo",
+   "start": 20.08,
+   "end": 20.18
+  },
+  {
+   "w": "administra",
+   "start": 20.18,
+   "end": 20.9
+  },
+  {
+   "w": "y",
+   "start": 20.9,
+   "end": 21.08
+  },
+  {
+   "w": "no",
+   "start": 21.08,
+   "end": 21.26
+  },
+  {
+   "w": "a",
+   "start": 21.26,
+   "end": 21.4
+  },
+  {
+   "w": "quien",
+   "start": 21.4,
+   "end": 21.6
+  },
+  {
+   "w": "figura",
+   "start": 21.6,
+   "end": 21.9
+  },
+  {
+   "w": "en",
+   "start": 21.9,
+   "end": 22.06
+  },
+  {
+   "w": "la",
+   "start": 22.06,
+   "end": 22.1
+  },
+  {
+   "w": "partida",
+   "start": 22.1,
+   "end": 22.48
+  },
+  {
+   "w": "es",
+   "start": 22.48,
+   "end": 22.64
+  },
+  {
+   "w": "una",
+   "start": 22.64,
+   "end": 22.76
+  },
+  {
+   "w": "de",
+   "start": 22.76,
+   "end": 22.84
+  },
+  {
+   "w": "las",
+   "start": 22.84,
+   "end": 22.92
+  },
+  {
+   "w": "observaciones",
+   "start": 22.92,
+   "end": 23.38
+  },
+  {
+   "w": "más",
+   "start": 23.38,
+   "end": 23.64
+  },
+  {
+   "w": "frecuentes",
+   "start": 23.64,
+   "end": 24.08
+  },
+  {
+   "w": "que",
+   "start": 24.08,
+   "end": 24.32
+  },
+  {
+   "w": "hacen",
+   "start": 24.32,
+   "end": 24.56
+  },
+  {
+   "w": "los",
+   "start": 24.56,
+   "end": 24.86
+  },
+  {
+   "w": "registradores.",
+   "start": 24.86,
+   "end": 25.54
+  },
+  {
+   "w": "Esa",
+   "start": 25.6,
+   "end": 25.72
+  },
+  {
+   "w": "persona",
+   "start": 25.72,
+   "end": 26.06
+  },
+  {
+   "w": "puede",
+   "start": 26.06,
+   "end": 26.4
+  },
+  {
+   "w": "ir",
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "w": "a",
+   "start": 26.56,
+   "end": 26.62
+  },
+  {
+   "w": "la",
+   "start": 26.62,
+   "end": 26.66
+  },
+  {
+   "w": "sesión",
+   "start": 26.66,
+   "end": 27.02
+  },
+  {
+   "w": "con",
+   "start": 27.02,
+   "end": 27.22
+  },
+  {
+   "w": "un",
+   "start": 27.22,
+   "end": 27.42
+  },
+  {
+   "w": "poder",
+   "start": 27.42,
+   "end": 27.7
+  },
+  {
+   "w": "escrito",
+   "start": 27.7,
+   "end": 28.22
+  },
+  {
+   "w": "por",
+   "start": 28.22,
+   "end": 28.54
+  },
+  {
+   "w": "el",
+   "start": 28.54,
+   "end": 28.66
+  },
+  {
+   "w": "propietario,",
+   "start": 28.66,
+   "end": 29.18
+  },
+  {
+   "w": "pero",
+   "start": 29.18,
+   "end": 29.42
+  },
+  {
+   "w": "no",
+   "start": 29.42,
+   "end": 29.54
+  },
+  {
+   "w": "puede",
+   "start": 29.54,
+   "end": 29.78
+  },
+  {
+   "w": "presidir",
+   "start": 29.78,
+   "end": 30.2
+  },
+  {
+   "w": "la",
+   "start": 30.2,
+   "end": 30.32
+  },
+  {
+   "w": "junta.",
+   "start": 30.32,
+   "end": 30.68
+  },
+  {
+   "w": "Eso",
+   "start": 30.72,
+   "end": 30.98
+  },
+  {
+   "w": "le",
+   "start": 30.98,
+   "end": 31.26
+  },
+  {
+   "w": "corresponde",
+   "start": 31.26,
+   "end": 31.96
+  },
+  {
+   "w": "a",
+   "start": 31.96,
+   "end": 32.04
+  },
+  {
+   "w": "un",
+   "start": 32.04,
+   "end": 32.18
+  },
+  {
+   "w": "propietario,",
+   "start": 32.18,
+   "end": 32.86
+  },
+  {
+   "w": "salvo",
+   "start": 32.86,
+   "end": 33.58
+  },
+  {
+   "w": "que",
+   "start": 33.58,
+   "end": 33.68
+  },
+  {
+   "w": "tenga",
+   "start": 33.68,
+   "end": 34.06
+  },
+  {
+   "w": "un",
+   "start": 34.06,
+   "end": 34.4
+  },
+  {
+   "w": "poder",
+   "start": 34.4,
+   "end": 34.72
+  },
+  {
+   "w": "debidamente",
+   "start": 34.72,
+   "end": 35.28
+  },
+  {
+   "w": "inscrito",
+   "start": 35.28,
+   "end": 36.0
+  },
+  {
+   "w": "en",
+   "start": 36.0,
+   "end": 36.12
+  },
+  {
+   "w": "los",
+   "start": 36.12,
+   "end": 36.18
+  },
+  {
+   "w": "registros",
+   "start": 36.18,
+   "end": 36.54
+  },
+  {
+   "w": "públicos",
+   "start": 36.54,
+   "end": 37.16
+  },
+  {
+   "w": "y",
+   "start": 37.16,
+   "end": 37.42
+  },
+  {
+   "w": "con",
+   "start": 37.42,
+   "end": 37.72
+  },
+  {
+   "w": "esas",
+   "start": 37.72,
+   "end": 38.14
+  },
+  {
+   "w": "facultades.",
+   "start": 38.14,
+   "end": 38.74
+  }
+ ]
+}
