@@ -16,3 +16,4 @@
 - 2026-12-12: El usuario dijo que todos los guiones tenían el mismo cuerpo aburrido. Variar la estructura en cada guion (buena noticia → trampa → pasos, preguntas rápidas sí/no, cuenta regresiva, dato sorpresa, historia) y no repetir 'You'd think… Nope' en todos.
 - 2026-12-14: SIEMPRE en inglés: guiones, visuales/escenas, prompts, notas, sugerencias y la respuesta en el chat. Sin traducción al español.
 - 2026-12-14: Visuales para IA básica: descripciones literales y simples (qué hay, dónde, colores, qué se mueve), nada cinematográfico; repetir la descripción base de la casa/estilo en cada prompt; imágenes sin texto (el texto se agrega en edición).
+- 2026-12-20: Formato favorito talking head: 'Un amigo me preguntó…' → 'don't worry' → 3 preguntas que yo haría → a quién preguntarle → CTA. Natural, cara a cara, contenido de valor. Ideas en Guiones/ideas-amigo-pregunta.md.
