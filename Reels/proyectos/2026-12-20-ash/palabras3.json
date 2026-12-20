@@ -1,0 +1,579 @@
+{
+ "source": "b3.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "en",
+ "duration": 32.669002,
+ "words": [
+  {
+   "w": "If",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "w": "I",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "were",
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "w": "planning",
+   "start": 0.22,
+   "end": 0.5
+  },
+  {
+   "w": "to",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "w": "buy",
+   "start": 0.7,
+   "end": 0.86
+  },
+  {
+   "w": "my",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "w": "first",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "w": "home",
+   "start": 1.38,
+   "end": 1.72
+  },
+  {
+   "w": "in",
+   "start": 1.72,
+   "end": 2.0
+  },
+  {
+   "w": "Monroe",
+   "start": 2.0,
+   "end": 2.28
+  },
+  {
+   "w": "County",
+   "start": 2.28,
+   "end": 2.64
+  },
+  {
+   "w": "in",
+   "start": 2.64,
+   "end": 2.92
+  },
+  {
+   "w": "2027,",
+   "start": 2.92,
+   "end": 3.7
+  },
+  {
+   "w": "this",
+   "start": 3.98,
+   "end": 4.36
+  },
+  {
+   "w": "is",
+   "start": 4.36,
+   "end": 4.5
+  },
+  {
+   "w": "exactly",
+   "start": 4.5,
+   "end": 4.92
+  },
+  {
+   "w": "what",
+   "start": 4.92,
+   "end": 5.24
+  },
+  {
+   "w": "I",
+   "start": 5.24,
+   "end": 5.36
+  },
+  {
+   "w": "would",
+   "start": 5.36,
+   "end": 5.48
+  },
+  {
+   "w": "do.",
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "w": "In",
+   "start": 5.78,
+   "end": 5.94
+  },
+  {
+   "w": "January",
+   "start": 5.94,
+   "end": 6.36
+  },
+  {
+   "w": "I",
+   "start": 6.36,
+   "end": 6.54
+  },
+  {
+   "w": "would",
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "w": "check",
+   "start": 6.7,
+   "end": 6.9
+  },
+  {
+   "w": "my",
+   "start": 6.9,
+   "end": 7.04
+  },
+  {
+   "w": "credit",
+   "start": 7.04,
+   "end": 7.36
+  },
+  {
+   "w": "and",
+   "start": 7.36,
+   "end": 7.66
+  },
+  {
+   "w": "see",
+   "start": 7.66,
+   "end": 7.78
+  },
+  {
+   "w": "how",
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "w": "much",
+   "start": 7.92,
+   "end": 8.16
+  },
+  {
+   "w": "I",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "w": "have",
+   "start": 8.32,
+   "end": 8.44
+  },
+  {
+   "w": "saved",
+   "start": 8.44,
+   "end": 8.88
+  },
+  {
+   "w": "after",
+   "start": 8.88,
+   "end": 9.24
+  },
+  {
+   "w": "gifting",
+   "start": 9.24,
+   "end": 9.68
+  },
+  {
+   "w": "my",
+   "start": 9.68,
+   "end": 9.84
+  },
+  {
+   "w": "nephew",
+   "start": 9.84,
+   "end": 10.16
+  },
+  {
+   "w": "a",
+   "start": 10.16,
+   "end": 10.68
+  },
+  {
+   "w": "Nintendo",
+   "start": 10.68,
+   "end": 10.94
+  },
+  {
+   "w": "Switch",
+   "start": 10.94,
+   "end": 11.26
+  },
+  {
+   "w": "on",
+   "start": 11.26,
+   "end": 11.46
+  },
+  {
+   "w": "Christmas.",
+   "start": 11.46,
+   "end": 11.72
+  },
+  {
+   "w": "Then",
+   "start": 12.02,
+   "end": 12.32
+  },
+  {
+   "w": "I",
+   "start": 12.32,
+   "end": 12.58
+  },
+  {
+   "w": "will",
+   "start": 12.58,
+   "end": 12.74
+  },
+  {
+   "w": "talk",
+   "start": 12.74,
+   "end": 12.94
+  },
+  {
+   "w": "to",
+   "start": 12.94,
+   "end": 13.06
+  },
+  {
+   "w": "a",
+   "start": 13.06,
+   "end": 13.18
+  },
+  {
+   "w": "lender",
+   "start": 13.18,
+   "end": 13.42
+  },
+  {
+   "w": "before",
+   "start": 13.42,
+   "end": 13.74
+  },
+  {
+   "w": "I",
+   "start": 13.74,
+   "end": 13.92
+  },
+  {
+   "w": "fall",
+   "start": 13.92,
+   "end": 14.14
+  },
+  {
+   "w": "in",
+   "start": 14.14,
+   "end": 14.34
+  },
+  {
+   "w": "love",
+   "start": 14.34,
+   "end": 14.52
+  },
+  {
+   "w": "with",
+   "start": 14.52,
+   "end": 14.8
+  },
+  {
+   "w": "any",
+   "start": 14.8,
+   "end": 15.12
+  },
+  {
+   "w": "house.",
+   "start": 15.12,
+   "end": 15.42
+  },
+  {
+   "w": "Then",
+   "start": 15.64,
+   "end": 15.78
+  },
+  {
+   "w": "I",
+   "start": 15.78,
+   "end": 16.0
+  },
+  {
+   "w": "will",
+   "start": 16.0,
+   "end": 16.14
+  },
+  {
+   "w": "look",
+   "start": 16.14,
+   "end": 16.3
+  },
+  {
+   "w": "at",
+   "start": 16.3,
+   "end": 16.38
+  },
+  {
+   "w": "some",
+   "start": 16.38,
+   "end": 16.58
+  },
+  {
+   "w": "programs",
+   "start": 16.58,
+   "end": 16.94
+  },
+  {
+   "w": "with",
+   "start": 16.94,
+   "end": 17.24
+  },
+  {
+   "w": "my",
+   "start": 17.24,
+   "end": 17.4
+  },
+  {
+   "w": "lender,",
+   "start": 17.4,
+   "end": 17.74
+  },
+  {
+   "w": "because",
+   "start": 17.88,
+   "end": 18.26
+  },
+  {
+   "w": "Monroe",
+   "start": 18.26,
+   "end": 18.66
+  },
+  {
+   "w": "County",
+   "start": 18.66,
+   "end": 19.12
+  },
+  {
+   "w": "has",
+   "start": 19.12,
+   "end": 19.46
+  },
+  {
+   "w": "one",
+   "start": 19.46,
+   "end": 19.74
+  },
+  {
+   "w": "that",
+   "start": 19.74,
+   "end": 19.92
+  },
+  {
+   "w": "can",
+   "start": 19.92,
+   "end": 20.06
+  },
+  {
+   "w": "help",
+   "start": 20.06,
+   "end": 20.3
+  },
+  {
+   "w": "with",
+   "start": 20.3,
+   "end": 20.5
+  },
+  {
+   "w": "up",
+   "start": 20.5,
+   "end": 20.78
+  },
+  {
+   "w": "to",
+   "start": 20.78,
+   "end": 20.98
+  },
+  {
+   "w": "$20",
+   "start": 20.98,
+   "end": 21.22
+  },
+  {
+   "w": ",000",
+   "start": 21.22,
+   "end": 21.8
+  },
+  {
+   "w": "and",
+   "start": 21.8,
+   "end": 22.52
+  },
+  {
+   "w": "there",
+   "start": 22.52,
+   "end": 22.74
+  },
+  {
+   "w": "is",
+   "start": 22.74,
+   "end": 22.82
+  },
+  {
+   "w": "also",
+   "start": 22.82,
+   "end": 23.04
+  },
+  {
+   "w": "the",
+   "start": 23.04,
+   "end": 23.22
+  },
+  {
+   "w": "USDA",
+   "start": 23.22,
+   "end": 23.62
+  },
+  {
+   "w": "with",
+   "start": 23.62,
+   "end": 24.04
+  },
+  {
+   "w": "zero",
+   "start": 24.04,
+   "end": 24.4
+  },
+  {
+   "w": "money",
+   "start": 24.4,
+   "end": 24.68
+  },
+  {
+   "w": "down",
+   "start": 24.68,
+   "end": 24.98
+  },
+  {
+   "w": "in",
+   "start": 24.98,
+   "end": 25.5
+  },
+  {
+   "w": "some",
+   "start": 25.5,
+   "end": 25.8
+  },
+  {
+   "w": "areas.",
+   "start": 25.8,
+   "end": 26.22
+  },
+  {
+   "w": "And",
+   "start": 26.46,
+   "end": 26.62
+  },
+  {
+   "w": "only",
+   "start": 26.62,
+   "end": 26.88
+  },
+  {
+   "w": "then",
+   "start": 26.88,
+   "end": 27.2
+  },
+  {
+   "w": "I",
+   "start": 27.2,
+   "end": 27.48
+  },
+  {
+   "w": "will",
+   "start": 27.48,
+   "end": 27.64
+  },
+  {
+   "w": "start",
+   "start": 27.64,
+   "end": 27.9
+  },
+  {
+   "w": "touring",
+   "start": 27.9,
+   "end": 28.3
+  },
+  {
+   "w": "homes.",
+   "start": 28.3,
+   "end": 28.66
+  },
+  {
+   "w": "Most",
+   "start": 28.66,
+   "end": 29.34
+  },
+  {
+   "w": "people",
+   "start": 29.34,
+   "end": 29.68
+  },
+  {
+   "w": "do",
+   "start": 29.68,
+   "end": 29.86
+  },
+  {
+   "w": "this",
+   "start": 29.86,
+   "end": 30.06
+  },
+  {
+   "w": "backwards",
+   "start": 30.06,
+   "end": 30.38
+  },
+  {
+   "w": "so",
+   "start": 30.38,
+   "end": 30.82
+  },
+  {
+   "w": "follow",
+   "start": 30.82,
+   "end": 31.18
+  },
+  {
+   "w": "me",
+   "start": 31.18,
+   "end": 31.36
+  },
+  {
+   "w": "for",
+   "start": 31.36,
+   "end": 31.54
+  },
+  {
+   "w": "more",
+   "start": 31.54,
+   "end": 31.74
+  },
+  {
+   "w": "tips.",
+   "start": 31.74,
+   "end": 32.02
+  }
+ ]
+}

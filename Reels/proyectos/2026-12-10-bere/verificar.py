@@ -2,6 +2,7 @@
 import json, sys, os
 sys.path.insert(0, "/home/user/start/Reels/herramientas")
 import bere
+if json.load(open(sys.argv[1])).get("shadow"): bere.SHADOW[0] = float(json.load(open(sys.argv[1]))["shadow"])
 spec = json.load(open(sys.argv[1])); gsafe = spec.get("safe")
 for b in spec["blocks"]:
     b["placed"] = bere.layout_block(b, b.get("safe", gsafe)); b["start"] = min(b["start"], min(p["at"] for p in b["placed"]))

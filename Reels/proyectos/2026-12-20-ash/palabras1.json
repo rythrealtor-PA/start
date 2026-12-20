@@ -1,0 +1,844 @@
+{
+ "source": "b1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "en",
+ "duration": 44.881995,
+ "words": [
+  {
+   "w": "Last",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "week,",
+   "start": 0.1,
+   "end": 0.36
+  },
+  {
+   "w": "my",
+   "start": 0.36,
+   "end": 0.46
+  },
+  {
+   "w": "friend",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "w": "Tom",
+   "start": 0.72,
+   "end": 0.92
+  },
+  {
+   "w": "asked",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "w": "me,",
+   "start": 1.16,
+   "end": 1.42
+  },
+  {
+   "w": "Hey,",
+   "start": 1.82,
+   "end": 1.9
+  },
+  {
+   "w": "bud,",
+   "start": 1.92,
+   "end": 2.04
+  },
+  {
+   "w": "I'm",
+   "start": 2.1,
+   "end": 2.24
+  },
+  {
+   "w": "looking",
+   "start": 2.24,
+   "end": 2.38
+  },
+  {
+   "w": "for",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "w": "a",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "w": "house",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "w": "and",
+   "start": 2.88,
+   "end": 3.0
+  },
+  {
+   "w": "I",
+   "start": 3.0,
+   "end": 3.08
+  },
+  {
+   "w": "really",
+   "start": 3.08,
+   "end": 3.36
+  },
+  {
+   "w": "like",
+   "start": 3.36,
+   "end": 3.6
+  },
+  {
+   "w": "this",
+   "start": 3.6,
+   "end": 3.76
+  },
+  {
+   "w": "one,",
+   "start": 3.76,
+   "end": 4.0
+  },
+  {
+   "w": "but",
+   "start": 4.06,
+   "end": 4.38
+  },
+  {
+   "w": "I",
+   "start": 4.38,
+   "end": 4.48
+  },
+  {
+   "w": "want",
+   "start": 4.48,
+   "end": 4.68
+  },
+  {
+   "w": "to",
+   "start": 4.68,
+   "end": 4.82
+  },
+  {
+   "w": "know",
+   "start": 4.82,
+   "end": 5.0
+  },
+  {
+   "w": "if",
+   "start": 5.0,
+   "end": 5.22
+  },
+  {
+   "w": "the",
+   "start": 5.22,
+   "end": 5.32
+  },
+  {
+   "w": "house",
+   "start": 5.32,
+   "end": 5.58
+  },
+  {
+   "w": "will",
+   "start": 5.58,
+   "end": 5.74
+  },
+  {
+   "w": "fall",
+   "start": 5.74,
+   "end": 6.04
+  },
+  {
+   "w": "down",
+   "start": 6.04,
+   "end": 6.38
+  },
+  {
+   "w": "in",
+   "start": 6.38,
+   "end": 6.56
+  },
+  {
+   "w": "the",
+   "start": 6.56,
+   "end": 6.62
+  },
+  {
+   "w": "next",
+   "start": 6.62,
+   "end": 6.76
+  },
+  {
+   "w": "five",
+   "start": 6.76,
+   "end": 7.1
+  },
+  {
+   "w": "or",
+   "start": 7.1,
+   "end": 7.36
+  },
+  {
+   "w": "10",
+   "start": 7.36,
+   "end": 7.56
+  },
+  {
+   "w": "years.",
+   "start": 7.56,
+   "end": 7.88
+  },
+  {
+   "w": "I",
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "w": "know",
+   "start": 8.22,
+   "end": 8.42
+  },
+  {
+   "w": "you're",
+   "start": 8.42,
+   "end": 8.6
+  },
+  {
+   "w": "on",
+   "start": 8.6,
+   "end": 8.7
+  },
+  {
+   "w": "real",
+   "start": 8.7,
+   "end": 8.9
+  },
+  {
+   "w": "estate,",
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "w": "so",
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "w": "what",
+   "start": 9.38,
+   "end": 9.58
+  },
+  {
+   "w": "questions",
+   "start": 9.58,
+   "end": 10.08
+  },
+  {
+   "w": "would",
+   "start": 10.08,
+   "end": 10.34
+  },
+  {
+   "w": "I",
+   "start": 10.34,
+   "end": 10.5
+  },
+  {
+   "w": "ask?",
+   "start": 10.5,
+   "end": 10.94
+  },
+  {
+   "w": "I",
+   "start": 11.2,
+   "end": 11.64
+  },
+  {
+   "w": "told",
+   "start": 11.64,
+   "end": 11.9
+  },
+  {
+   "w": "him,",
+   "start": 11.9,
+   "end": 12.08
+  },
+  {
+   "w": "don't",
+   "start": 12.08,
+   "end": 12.22
+  },
+  {
+   "w": "worry,",
+   "start": 12.22,
+   "end": 12.44
+  },
+  {
+   "w": "Tommy.",
+   "start": 12.48,
+   "end": 12.62
+  },
+  {
+   "w": "The",
+   "start": 12.76,
+   "end": 13.14
+  },
+  {
+   "w": "first",
+   "start": 13.14,
+   "end": 13.48
+  },
+  {
+   "w": "three",
+   "start": 13.48,
+   "end": 13.72
+  },
+  {
+   "w": "questions",
+   "start": 13.72,
+   "end": 14.16
+  },
+  {
+   "w": "I",
+   "start": 14.16,
+   "end": 14.5
+  },
+  {
+   "w": "ask",
+   "start": 14.5,
+   "end": 14.82
+  },
+  {
+   "w": "to",
+   "start": 14.82,
+   "end": 15.06
+  },
+  {
+   "w": "know",
+   "start": 15.06,
+   "end": 15.18
+  },
+  {
+   "w": "more",
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "w": "about",
+   "start": 15.38,
+   "end": 15.56
+  },
+  {
+   "w": "the",
+   "start": 15.56,
+   "end": 15.74
+  },
+  {
+   "w": "house,",
+   "start": 15.74,
+   "end": 16.02
+  },
+  {
+   "w": "the",
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "w": "condition",
+   "start": 16.26,
+   "end": 16.56
+  },
+  {
+   "w": "of",
+   "start": 16.56,
+   "end": 16.8
+  },
+  {
+   "w": "the",
+   "start": 16.8,
+   "end": 16.88
+  },
+  {
+   "w": "house,",
+   "start": 16.88,
+   "end": 17.18
+  },
+  {
+   "w": "is",
+   "start": 17.24,
+   "end": 17.6
+  },
+  {
+   "w": "how",
+   "start": 17.6,
+   "end": 17.84
+  },
+  {
+   "w": "old",
+   "start": 17.84,
+   "end": 18.02
+  },
+  {
+   "w": "is",
+   "start": 18.02,
+   "end": 18.18
+  },
+  {
+   "w": "the",
+   "start": 18.18,
+   "end": 18.28
+  },
+  {
+   "w": "roof?",
+   "start": 18.28,
+   "end": 18.44
+  },
+  {
+   "w": "It's",
+   "start": 18.6,
+   "end": 18.84
+  },
+  {
+   "w": "a",
+   "start": 18.84,
+   "end": 18.86
+  },
+  {
+   "w": "classic",
+   "start": 18.86,
+   "end": 19.14
+  },
+  {
+   "w": "question",
+   "start": 19.14,
+   "end": 19.52
+  },
+  {
+   "w": "and",
+   "start": 19.52,
+   "end": 19.9
+  },
+  {
+   "w": "everybody",
+   "start": 19.9,
+   "end": 20.2
+  },
+  {
+   "w": "needs",
+   "start": 20.2,
+   "end": 20.48
+  },
+  {
+   "w": "to",
+   "start": 20.48,
+   "end": 20.72
+  },
+  {
+   "w": "know",
+   "start": 20.72,
+   "end": 20.92
+  },
+  {
+   "w": "that",
+   "start": 20.92,
+   "end": 21.18
+  },
+  {
+   "w": "roofs",
+   "start": 21.18,
+   "end": 21.44
+  },
+  {
+   "w": "last",
+   "start": 21.44,
+   "end": 21.86
+  },
+  {
+   "w": "from",
+   "start": 21.86,
+   "end": 22.34
+  },
+  {
+   "w": "15",
+   "start": 22.34,
+   "end": 22.82
+  },
+  {
+   "w": "to",
+   "start": 22.82,
+   "end": 23.08
+  },
+  {
+   "w": "30",
+   "start": 23.08,
+   "end": 23.38
+  },
+  {
+   "w": "years,",
+   "start": 23.38,
+   "end": 23.68
+  },
+  {
+   "w": "even",
+   "start": 23.84,
+   "end": 24.3
+  },
+  {
+   "w": "more",
+   "start": 24.3,
+   "end": 24.58
+  },
+  {
+   "w": "depending",
+   "start": 24.58,
+   "end": 24.82
+  },
+  {
+   "w": "on",
+   "start": 24.82,
+   "end": 25.12
+  },
+  {
+   "w": "the",
+   "start": 25.12,
+   "end": 25.24
+  },
+  {
+   "w": "material.",
+   "start": 25.24,
+   "end": 25.52
+  },
+  {
+   "w": "Second",
+   "start": 25.8,
+   "end": 26.24
+  },
+  {
+   "w": "question",
+   "start": 26.24,
+   "end": 26.6
+  },
+  {
+   "w": "is",
+   "start": 26.6,
+   "end": 26.86
+  },
+  {
+   "w": "how",
+   "start": 26.86,
+   "end": 27.1
+  },
+  {
+   "w": "old",
+   "start": 27.1,
+   "end": 27.38
+  },
+  {
+   "w": "is",
+   "start": 27.38,
+   "end": 27.54
+  },
+  {
+   "w": "the",
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "w": "house?",
+   "start": 27.66,
+   "end": 27.94
+  },
+  {
+   "w": "And",
+   "start": 27.94,
+   "end": 28.24
+  },
+  {
+   "w": "has",
+   "start": 28.24,
+   "end": 28.5
+  },
+  {
+   "w": "the",
+   "start": 28.5,
+   "end": 28.62
+  },
+  {
+   "w": "owner",
+   "start": 28.62,
+   "end": 28.86
+  },
+  {
+   "w": "made",
+   "start": 28.86,
+   "end": 29.12
+  },
+  {
+   "w": "any",
+   "start": 29.12,
+   "end": 29.46
+  },
+  {
+   "w": "recent",
+   "start": 29.46,
+   "end": 29.76
+  },
+  {
+   "w": "renovation?",
+   "start": 29.76,
+   "end": 30.24
+  },
+  {
+   "w": "And",
+   "start": 30.56,
+   "end": 30.88
+  },
+  {
+   "w": "the",
+   "start": 30.88,
+   "end": 31.02
+  },
+  {
+   "w": "third",
+   "start": 31.02,
+   "end": 31.26
+  },
+  {
+   "w": "question",
+   "start": 31.26,
+   "end": 31.54
+  },
+  {
+   "w": "I",
+   "start": 31.54,
+   "end": 31.84
+  },
+  {
+   "w": "will",
+   "start": 31.84,
+   "end": 31.96
+  },
+  {
+   "w": "ask",
+   "start": 31.96,
+   "end": 32.32
+  },
+  {
+   "w": "is,",
+   "start": 32.32,
+   "end": 32.56
+  },
+  {
+   "w": "are",
+   "start": 32.62,
+   "end": 32.72
+  },
+  {
+   "w": "the",
+   "start": 32.72,
+   "end": 32.88
+  },
+  {
+   "w": "owners",
+   "start": 32.88,
+   "end": 33.26
+  },
+  {
+   "w": "aware",
+   "start": 33.26,
+   "end": 33.54
+  },
+  {
+   "w": "of",
+   "start": 33.54,
+   "end": 33.8
+  },
+  {
+   "w": "any",
+   "start": 33.8,
+   "end": 34.02
+  },
+  {
+   "w": "major",
+   "start": 34.02,
+   "end": 34.42
+  },
+  {
+   "w": "structural",
+   "start": 34.42,
+   "end": 34.82
+  },
+  {
+   "w": "issues",
+   "start": 34.82,
+   "end": 35.84
+  },
+  {
+   "w": "or",
+   "start": 35.84,
+   "end": 36.34
+  },
+  {
+   "w": "previous",
+   "start": 36.34,
+   "end": 36.7
+  },
+  {
+   "w": "repairs?",
+   "start": 36.7,
+   "end": 37.06
+  },
+  {
+   "w": "You",
+   "start": 37.4,
+   "end": 37.72
+  },
+  {
+   "w": "can",
+   "start": 37.72,
+   "end": 37.82
+  },
+  {
+   "w": "ask",
+   "start": 37.82,
+   "end": 38.18
+  },
+  {
+   "w": "these",
+   "start": 38.18,
+   "end": 38.38
+  },
+  {
+   "w": "questions",
+   "start": 38.38,
+   "end": 38.74
+  },
+  {
+   "w": "either",
+   "start": 38.74,
+   "end": 39.1
+  },
+  {
+   "w": "to",
+   "start": 39.1,
+   "end": 39.32
+  },
+  {
+   "w": "the",
+   "start": 39.32,
+   "end": 39.46
+  },
+  {
+   "w": "owner",
+   "start": 39.46,
+   "end": 39.76
+  },
+  {
+   "w": "or",
+   "start": 39.76,
+   "end": 40.02
+  },
+  {
+   "w": "the",
+   "start": 40.02,
+   "end": 40.18
+  },
+  {
+   "w": "listing",
+   "start": 40.18,
+   "end": 40.44
+  },
+  {
+   "w": "agent",
+   "start": 40.44,
+   "end": 40.72
+  },
+  {
+   "w": "of",
+   "start": 40.72,
+   "end": 40.94
+  },
+  {
+   "w": "the",
+   "start": 40.94,
+   "end": 41.04
+  },
+  {
+   "w": "house.",
+   "start": 41.04,
+   "end": 41.3
+  },
+  {
+   "w": "And",
+   "start": 41.4,
+   "end": 41.68
+  },
+  {
+   "w": "these",
+   "start": 41.68,
+   "end": 41.82
+  },
+  {
+   "w": "are",
+   "start": 41.82,
+   "end": 42.0
+  },
+  {
+   "w": "just",
+   "start": 42.0,
+   "end": 42.2
+  },
+  {
+   "w": "basic",
+   "start": 42.2,
+   "end": 42.48
+  },
+  {
+   "w": "questions,",
+   "start": 42.48,
+   "end": 43.02
+  },
+  {
+   "w": "so",
+   "start": 43.14,
+   "end": 43.38
+  },
+  {
+   "w": "you",
+   "start": 43.38,
+   "end": 43.46
+  },
+  {
+   "w": "don't",
+   "start": 43.46,
+   "end": 43.64
+  },
+  {
+   "w": "forget",
+   "start": 43.64,
+   "end": 43.84
+  },
+  {
+   "w": "to",
+   "start": 43.84,
+   "end": 44.04
+  },
+  {
+   "w": "ask",
+   "start": 44.04,
+   "end": 44.3
+  },
+  {
+   "w": "them.",
+   "start": 44.3,
+   "end": 44.48
+  }
+ ]
+}

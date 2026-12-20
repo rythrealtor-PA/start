@@ -36,6 +36,7 @@ REELS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F_WORD = os.path.join(REELS, "marca/fuentes/Poppins-Black.ttf")
 F_HEAD = os.path.join(REELS, "marca/fuentes/Montserrat-ExtraBold.ttf")
 WHITE, YELLOW = (255, 255, 255), (238, 203, 74)
+SHADOW = [0.0]       # "shadow": 0..1 en el spec → sombra extra más marcada (para fondos claros)
 ACCENT = [YELLOW]     # color de las palabras clave; el spec puede cambiarlo con "accent": "#3EE0C8" (verde agua)
 # fuente del título: Clash Display si está en marca/fuentes (Fontshare), si no Inter Display (muy parecida, sin remates)
 _TCANDS = [os.path.join(REELS, "marca/fuentes", n) for n in ("ClashDisplay-Semibold.otf", "ClashDisplay-Bold.otf",
@@ -62,7 +63,13 @@ def word_img(text, size, color, tracking):
     for ch, cx in zip(text, xs): d.text((30 + cx, 30), ch, font=f, fill=color + (255,))
     a = im.split()[3]
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sh.putalpha(a.filter(ImageFilter.GaussianBlur(9)).point(lambda v: int(v * 0.75)))
-    out = Image.new("RGBA", im.size, (0, 0, 0, 0)); out.alpha_composite(sh, (0, 6)); out.alpha_composite(im)
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0)); out.alpha_composite(sh, (0, 6))
+    if SHADOW[0]:   # sombra extra: halo ancho + sombra corta y densa pegada a la letra (se lee sobre paredes claras)
+        for r, k, off in ((14, 0.55, 5), (3, 0.85, 3)):
+            s2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            s2.putalpha(a.filter(ImageFilter.GaussianBlur(r)).point(lambda v, k=k: int(min(255, v * 1.6) * k * SHADOW[0])))
+            out.alpha_composite(s2, (0, off))
+    out.alpha_composite(im)
     return out, w, asc
 
 
@@ -298,6 +305,7 @@ def main():
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     if spec.get("accent"): ACCENT[0] = hex2rgb(spec["accent"])
+    if spec.get("shadow"): SHADOW[0] = float(spec["shadow"])
     words = json.load(open(a.words)) if a.words else None
     titles = spec.get("titles", [])
     resolve_titles(titles, words)

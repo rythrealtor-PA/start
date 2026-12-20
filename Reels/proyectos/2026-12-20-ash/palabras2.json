@@ -1,0 +1,514 @@
+{
+ "source": "b2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "en",
+ "duration": 30.44,
+ "words": [
+  {
+   "w": "Imagine",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "you",
+   "start": 0.26,
+   "end": 0.46
+  },
+  {
+   "w": "just",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "w": "purchased",
+   "start": 0.66,
+   "end": 1.1
+  },
+  {
+   "w": "a",
+   "start": 1.1,
+   "end": 1.26
+  },
+  {
+   "w": "land",
+   "start": 1.26,
+   "end": 1.5
+  },
+  {
+   "w": "to",
+   "start": 1.5,
+   "end": 1.78
+  },
+  {
+   "w": "hunt",
+   "start": 1.78,
+   "end": 2.04
+  },
+  {
+   "w": "with",
+   "start": 2.04,
+   "end": 2.24
+  },
+  {
+   "w": "your",
+   "start": 2.24,
+   "end": 2.42
+  },
+  {
+   "w": "kids,",
+   "start": 2.42,
+   "end": 2.78
+  },
+  {
+   "w": "but",
+   "start": 2.92,
+   "end": 3.36
+  },
+  {
+   "w": "then",
+   "start": 3.36,
+   "end": 3.62
+  },
+  {
+   "w": "you",
+   "start": 3.62,
+   "end": 3.78
+  },
+  {
+   "w": "realize",
+   "start": 3.78,
+   "end": 4.1
+  },
+  {
+   "w": "that",
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "w": "you",
+   "start": 4.3,
+   "end": 4.46
+  },
+  {
+   "w": "can't",
+   "start": 4.46,
+   "end": 4.8
+  },
+  {
+   "w": "even",
+   "start": 4.8,
+   "end": 4.94
+  },
+  {
+   "w": "hunt",
+   "start": 4.94,
+   "end": 5.3
+  },
+  {
+   "w": "there.",
+   "start": 5.3,
+   "end": 5.58
+  },
+  {
+   "w": "Pennsylvania",
+   "start": 5.72,
+   "end": 6.2
+  },
+  {
+   "w": "is",
+   "start": 6.2,
+   "end": 6.5
+  },
+  {
+   "w": "a",
+   "start": 6.5,
+   "end": 6.64
+  },
+  {
+   "w": "great",
+   "start": 6.64,
+   "end": 6.84
+  },
+  {
+   "w": "area",
+   "start": 6.84,
+   "end": 7.12
+  },
+  {
+   "w": "to",
+   "start": 7.12,
+   "end": 7.32
+  },
+  {
+   "w": "hunt,",
+   "start": 7.32,
+   "end": 7.56
+  },
+  {
+   "w": "but",
+   "start": 7.7,
+   "end": 8.02
+  },
+  {
+   "w": "you",
+   "start": 8.02,
+   "end": 8.14
+  },
+  {
+   "w": "gotta",
+   "start": 8.14,
+   "end": 8.28
+  },
+  {
+   "w": "follow",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "w": "the",
+   "start": 8.56,
+   "end": 8.86
+  },
+  {
+   "w": "rules",
+   "start": 8.86,
+   "end": 9.18
+  },
+  {
+   "w": "or",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "w": "you",
+   "start": 9.4,
+   "end": 9.5
+  },
+  {
+   "w": "could",
+   "start": 9.5,
+   "end": 9.7
+  },
+  {
+   "w": "get",
+   "start": 9.7,
+   "end": 9.94
+  },
+  {
+   "w": "arrested.",
+   "start": 9.94,
+   "end": 10.18
+  },
+  {
+   "w": "And",
+   "start": 10.66,
+   "end": 11.08
+  },
+  {
+   "w": "the",
+   "start": 11.08,
+   "end": 11.18
+  },
+  {
+   "w": "rules",
+   "start": 11.18,
+   "end": 11.42
+  },
+  {
+   "w": "are",
+   "start": 11.42,
+   "end": 11.6
+  },
+  {
+   "w": "very",
+   "start": 11.6,
+   "end": 11.8
+  },
+  {
+   "w": "simple.",
+   "start": 11.8,
+   "end": 12.2
+  },
+  {
+   "w": "You",
+   "start": 12.32,
+   "end": 12.42
+  },
+  {
+   "w": "must",
+   "start": 12.42,
+   "end": 12.6
+  },
+  {
+   "w": "not",
+   "start": 12.6,
+   "end": 12.86
+  },
+  {
+   "w": "hunt",
+   "start": 12.86,
+   "end": 13.12
+  },
+  {
+   "w": "within",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "150",
+   "start": 13.44,
+   "end": 13.98
+  },
+  {
+   "w": "yards",
+   "start": 13.98,
+   "end": 14.64
+  },
+  {
+   "w": "of",
+   "start": 14.64,
+   "end": 15.0
+  },
+  {
+   "w": "a",
+   "start": 15.0,
+   "end": 15.08
+  },
+  {
+   "w": "house.",
+   "start": 15.08,
+   "end": 15.36
+  },
+  {
+   "w": "So",
+   "start": 15.5,
+   "end": 15.74
+  },
+  {
+   "w": "before",
+   "start": 15.74,
+   "end": 15.94
+  },
+  {
+   "w": "purchasing",
+   "start": 15.94,
+   "end": 16.42
+  },
+  {
+   "w": "a",
+   "start": 16.42,
+   "end": 16.62
+  },
+  {
+   "w": "property",
+   "start": 16.62,
+   "end": 17.02
+  },
+  {
+   "w": "for",
+   "start": 17.02,
+   "end": 17.26
+  },
+  {
+   "w": "hunting,",
+   "start": 17.26,
+   "end": 17.56
+  },
+  {
+   "w": "you",
+   "start": 17.74,
+   "end": 17.86
+  },
+  {
+   "w": "need",
+   "start": 17.86,
+   "end": 18.0
+  },
+  {
+   "w": "to",
+   "start": 18.0,
+   "end": 18.14
+  },
+  {
+   "w": "determine",
+   "start": 18.14,
+   "end": 18.42
+  },
+  {
+   "w": "how",
+   "start": 18.42,
+   "end": 18.76
+  },
+  {
+   "w": "many",
+   "start": 18.76,
+   "end": 18.98
+  },
+  {
+   "w": "usable",
+   "start": 18.98,
+   "end": 19.3
+  },
+  {
+   "w": "acres",
+   "start": 19.3,
+   "end": 19.82
+  },
+  {
+   "w": "you",
+   "start": 19.82,
+   "end": 20.46
+  },
+  {
+   "w": "actually",
+   "start": 20.46,
+   "end": 20.76
+  },
+  {
+   "w": "have.",
+   "start": 20.76,
+   "end": 21.08
+  },
+  {
+   "w": "Good",
+   "start": 21.24,
+   "end": 21.36
+  },
+  {
+   "w": "realtors",
+   "start": 21.36,
+   "end": 21.82
+  },
+  {
+   "w": "like",
+   "start": 21.82,
+   "end": 22.04
+  },
+  {
+   "w": "us",
+   "start": 22.04,
+   "end": 22.28
+  },
+  {
+   "w": "draw",
+   "start": 22.28,
+   "end": 22.54
+  },
+  {
+   "w": "150",
+   "start": 22.54,
+   "end": 23.2
+  },
+  {
+   "w": "-yard",
+   "start": 23.2,
+   "end": 23.64
+  },
+  {
+   "w": "circles",
+   "start": 23.64,
+   "end": 23.98
+  },
+  {
+   "w": "around",
+   "start": 23.98,
+   "end": 24.42
+  },
+  {
+   "w": "nearby",
+   "start": 24.42,
+   "end": 24.74
+  },
+  {
+   "w": "homes",
+   "start": 24.74,
+   "end": 25.22
+  },
+  {
+   "w": "on",
+   "start": 25.22,
+   "end": 25.8
+  },
+  {
+   "w": "the",
+   "start": 25.8,
+   "end": 25.94
+  },
+  {
+   "w": "map",
+   "start": 25.94,
+   "end": 26.16
+  },
+  {
+   "w": "to",
+   "start": 26.16,
+   "end": 26.6
+  },
+  {
+   "w": "show",
+   "start": 26.6,
+   "end": 26.8
+  },
+  {
+   "w": "buyers",
+   "start": 26.8,
+   "end": 27.12
+  },
+  {
+   "w": "which",
+   "start": 27.12,
+   "end": 27.44
+  },
+  {
+   "w": "areas",
+   "start": 27.44,
+   "end": 27.72
+  },
+  {
+   "w": "of",
+   "start": 27.72,
+   "end": 28.02
+  },
+  {
+   "w": "the",
+   "start": 28.02,
+   "end": 28.12
+  },
+  {
+   "w": "property",
+   "start": 28.12,
+   "end": 28.52
+  },
+  {
+   "w": "are",
+   "start": 28.52,
+   "end": 28.7
+  },
+  {
+   "w": "safe",
+   "start": 28.7,
+   "end": 29.04
+  },
+  {
+   "w": "to",
+   "start": 29.04,
+   "end": 29.2
+  },
+  {
+   "w": "use",
+   "start": 29.2,
+   "end": 29.36
+  },
+  {
+   "w": "for",
+   "start": 29.36,
+   "end": 29.52
+  },
+  {
+   "w": "hunting.",
+   "start": 29.52,
+   "end": 29.8
+  }
+ ]
+}

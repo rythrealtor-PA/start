@@ -1,0 +1,25 @@
+{
+ "overlays": [],
+ "backgrounds": [
+  {
+   "video": "img/bg3_0.mp4",
+   "start": 0.0,
+   "end": 5.7,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  },
+  {
+   "video": "img/bg3_1.mp4",
+   "start": 26.46,
+   "end": 30.32,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}
