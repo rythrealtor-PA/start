@@ -1,0 +1,7 @@
+[00:00.0 - 00:04.8] Todos tus vecinos deben cuotas y dicen que sin quórum el edificio no puede decidir nada.
+[00:05.0 - 00:09.4] Si tú eres el único que está al día, la norma dice que asumes las funciones de la junta.
+[00:09.4 - 00:16.3] Queda inhabilitado el que debe tres o más cuotas ordinarias o una cuota extraordinaria al momento de la convocatoria.
+[00:16.4 - 00:20.8] El inhabilitado puede ir a la sesión y hablar, pero no vota y no cuenta para el quórum.
+[00:20.9 - 00:25.5] Si solo queda un propietario hábil, el reglamento de la ley dice que asume las funciones de la junta.
+[00:25.6 - 00:28.5] Y estas funciones van en todo lo que le sea aplicable.
+[00:28.5 - 00:32.3] Y el inhabilitado recupera su voto cuando paga lo que debe.

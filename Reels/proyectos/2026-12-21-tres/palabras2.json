@@ -1,0 +1,424 @@
+{
+ "source": "b2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 27.816009,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "tu",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "w": "junta",
+   "start": 0.14,
+   "end": 0.48
+  },
+  {
+   "w": "quita",
+   "start": 0.48,
+   "end": 0.82
+  },
+  {
+   "w": "la",
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "w": "limpieza",
+   "start": 0.9,
+   "end": 1.4
+  },
+  {
+   "w": "o",
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "w": "el",
+   "start": 1.48,
+   "end": 1.58
+  },
+  {
+   "w": "mantenimiento",
+   "start": 1.58,
+   "end": 2.22
+  },
+  {
+   "w": "de",
+   "start": 2.22,
+   "end": 2.3
+  },
+  {
+   "w": "las",
+   "start": 2.3,
+   "end": 2.38
+  },
+  {
+   "w": "áreas",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "w": "comunes",
+   "start": 2.56,
+   "end": 3.0
+  },
+  {
+   "w": "para",
+   "start": 3.0,
+   "end": 3.14
+  },
+  {
+   "w": "bajar",
+   "start": 3.14,
+   "end": 3.58
+  },
+  {
+   "w": "la",
+   "start": 3.58,
+   "end": 3.64
+  },
+  {
+   "w": "cuota,",
+   "start": 3.64,
+   "end": 4.02
+  },
+  {
+   "w": "ese",
+   "start": 4.1,
+   "end": 4.42
+  },
+  {
+   "w": "acuerdo",
+   "start": 4.42,
+   "end": 4.78
+  },
+  {
+   "w": "va",
+   "start": 4.78,
+   "end": 5.12
+  },
+  {
+   "w": "en",
+   "start": 5.12,
+   "end": 5.42
+  },
+  {
+   "w": "contra",
+   "start": 5.42,
+   "end": 5.88
+  },
+  {
+   "w": "de",
+   "start": 5.88,
+   "end": 6.06
+  },
+  {
+   "w": "la",
+   "start": 6.06,
+   "end": 6.1
+  },
+  {
+   "w": "norma.",
+   "start": 6.1,
+   "end": 6.56
+  },
+  {
+   "w": "El",
+   "start": 6.58,
+   "end": 6.78
+  },
+  {
+   "w": "reglamento",
+   "start": 6.78,
+   "end": 7.24
+  },
+  {
+   "w": "de",
+   "start": 7.24,
+   "end": 7.36
+  },
+  {
+   "w": "la",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "w": "ley",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "w": "lo",
+   "start": 7.68,
+   "end": 7.9
+  },
+  {
+   "w": "dice",
+   "start": 7.9,
+   "end": 8.14
+  },
+  {
+   "w": "así.",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "w": "La",
+   "start": 8.42,
+   "end": 8.66
+  },
+  {
+   "w": "limpieza,",
+   "start": 8.66,
+   "end": 9.24
+  },
+  {
+   "w": "la",
+   "start": 9.24,
+   "end": 9.34
+  },
+  {
+   "w": "conservación",
+   "start": 9.34,
+   "end": 10.0
+  },
+  {
+   "w": "y",
+   "start": 10.0,
+   "end": 10.12
+  },
+  {
+   "w": "el",
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "w": "mantenimiento",
+   "start": 10.2,
+   "end": 11.0
+  },
+  {
+   "w": "de",
+   "start": 11.0,
+   "end": 11.12
+  },
+  {
+   "w": "las",
+   "start": 11.12,
+   "end": 11.24
+  },
+  {
+   "w": "áreas",
+   "start": 11.24,
+   "end": 11.6
+  },
+  {
+   "w": "e",
+   "start": 11.6,
+   "end": 11.9
+  },
+  {
+   "w": "instalaciones",
+   "start": 11.9,
+   "end": 12.56
+  },
+  {
+   "w": "comunes",
+   "start": 12.56,
+   "end": 13.14
+  },
+  {
+   "w": "son",
+   "start": 13.14,
+   "end": 13.58
+  },
+  {
+   "w": "obligatorios",
+   "start": 13.58,
+   "end": 14.58
+  },
+  {
+   "w": "en",
+   "start": 14.58,
+   "end": 14.76
+  },
+  {
+   "w": "todo",
+   "start": 14.76,
+   "end": 14.94
+  },
+  {
+   "w": "el",
+   "start": 14.94,
+   "end": 15.06
+  },
+  {
+   "w": "edificio.",
+   "start": 15.06,
+   "end": 15.58
+  },
+  {
+   "w": "Eso",
+   "start": 15.6,
+   "end": 15.78
+  },
+  {
+   "w": "incluye",
+   "start": 15.78,
+   "end": 16.22
+  },
+  {
+   "w": "reparar",
+   "start": 16.22,
+   "end": 16.92
+  },
+  {
+   "w": "o",
+   "start": 16.92,
+   "end": 17.04
+  },
+  {
+   "w": "reponer",
+   "start": 17.04,
+   "end": 17.52
+  },
+  {
+   "w": "lo",
+   "start": 17.52,
+   "end": 17.78
+  },
+  {
+   "w": "que",
+   "start": 17.78,
+   "end": 17.92
+  },
+  {
+   "w": "se",
+   "start": 17.92,
+   "end": 18.02
+  },
+  {
+   "w": "malogra.",
+   "start": 18.02,
+   "end": 18.44
+  },
+  {
+   "w": "Los",
+   "start": 18.52,
+   "end": 18.82
+  },
+  {
+   "w": "demás",
+   "start": 18.82,
+   "end": 19.14
+  },
+  {
+   "w": "servicios",
+   "start": 19.14,
+   "end": 19.48
+  },
+  {
+   "w": "como",
+   "start": 19.48,
+   "end": 19.92
+  },
+  {
+   "w": "la",
+   "start": 19.92,
+   "end": 20.08
+  },
+  {
+   "w": "vigilancia,",
+   "start": 20.08,
+   "end": 20.72
+  },
+  {
+   "w": "la",
+   "start": 20.72,
+   "end": 20.82
+  },
+  {
+   "w": "jardinería",
+   "start": 20.82,
+   "end": 21.46
+  },
+  {
+   "w": "o",
+   "start": 21.46,
+   "end": 21.5
+  },
+  {
+   "w": "la",
+   "start": 21.5,
+   "end": 21.58
+  },
+  {
+   "w": "portería",
+   "start": 21.58,
+   "end": 22.16
+  },
+  {
+   "w": "los",
+   "start": 22.16,
+   "end": 22.44
+  },
+  {
+   "w": "decide",
+   "start": 22.44,
+   "end": 22.78
+  },
+  {
+   "w": "la",
+   "start": 22.78,
+   "end": 22.96
+  },
+  {
+   "w": "junta.",
+   "start": 22.96,
+   "end": 23.38
+  },
+  {
+   "w": "Una",
+   "start": 23.54,
+   "end": 24.04
+  },
+  {
+   "w": "vez",
+   "start": 24.04,
+   "end": 24.22
+  },
+  {
+   "w": "acordados,",
+   "start": 24.22,
+   "end": 24.9
+  },
+  {
+   "w": "también",
+   "start": 24.9,
+   "end": 25.28
+  },
+  {
+   "w": "se",
+   "start": 25.28,
+   "end": 25.56
+  },
+  {
+   "w": "vuelven",
+   "start": 25.56,
+   "end": 25.9
+  },
+  {
+   "w": "obligatorios.",
+   "start": 25.9,
+   "end": 26.6
+  }
+ ]
+}

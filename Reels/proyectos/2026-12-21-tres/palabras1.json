@@ -1,0 +1,489 @@
+{
+ "source": "b1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 37.986009,
+ "words": [
+  {
+   "w": "Esta",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "semana",
+   "start": 0.12,
+   "end": 0.4
+  },
+  {
+   "w": "recibí",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "w": "a",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "una",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "w": "persona",
+   "start": 1.04,
+   "end": 1.46
+  },
+  {
+   "w": "que",
+   "start": 1.46,
+   "end": 1.9
+  },
+  {
+   "w": "vivía",
+   "start": 1.9,
+   "end": 2.22
+  },
+  {
+   "w": "en",
+   "start": 2.22,
+   "end": 2.34
+  },
+  {
+   "w": "un",
+   "start": 2.34,
+   "end": 2.44
+  },
+  {
+   "w": "edificio",
+   "start": 2.44,
+   "end": 2.96
+  },
+  {
+   "w": "y",
+   "start": 2.96,
+   "end": 3.18
+  },
+  {
+   "w": "el",
+   "start": 3.18,
+   "end": 3.34
+  },
+  {
+   "w": "ascensor",
+   "start": 3.34,
+   "end": 3.78
+  },
+  {
+   "w": "iba",
+   "start": 3.78,
+   "end": 4.06
+  },
+  {
+   "w": "directo",
+   "start": 4.06,
+   "end": 4.78
+  },
+  {
+   "w": "a",
+   "start": 4.78,
+   "end": 4.78
+  },
+  {
+   "w": "su",
+   "start": 4.78,
+   "end": 4.9
+  },
+  {
+   "w": "departamento",
+   "start": 4.9,
+   "end": 5.52
+  },
+  {
+   "w": "y",
+   "start": 5.52,
+   "end": 5.8
+  },
+  {
+   "w": "el",
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "w": "ascensor",
+   "start": 5.94,
+   "end": 6.3
+  },
+  {
+   "w": "estaba",
+   "start": 6.3,
+   "end": 6.74
+  },
+  {
+   "w": "averiado",
+   "start": 6.74,
+   "end": 7.42
+  },
+  {
+   "w": "y",
+   "start": 7.42,
+   "end": 7.94
+  },
+  {
+   "w": "los",
+   "start": 7.94,
+   "end": 8.14
+  },
+  {
+   "w": "demás",
+   "start": 8.14,
+   "end": 8.46
+  },
+  {
+   "w": "departamentos",
+   "start": 8.46,
+   "end": 9.22
+  },
+  {
+   "w": "tenían",
+   "start": 9.22,
+   "end": 9.54
+  },
+  {
+   "w": "un",
+   "start": 9.54,
+   "end": 9.82
+  },
+  {
+   "w": "ascensor",
+   "start": 9.82,
+   "end": 10.32
+  },
+  {
+   "w": "común.",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "w": "Sucede",
+   "start": 10.72,
+   "end": 11.16
+  },
+  {
+   "w": "que",
+   "start": 11.16,
+   "end": 11.52
+  },
+  {
+   "w": "no",
+   "start": 11.52,
+   "end": 11.72
+  },
+  {
+   "w": "querían",
+   "start": 11.72,
+   "end": 12.12
+  },
+  {
+   "w": "reparar",
+   "start": 12.12,
+   "end": 12.92
+  },
+  {
+   "w": "el",
+   "start": 12.92,
+   "end": 13.12
+  },
+  {
+   "w": "ascensor",
+   "start": 13.12,
+   "end": 13.6
+  },
+  {
+   "w": "porque",
+   "start": 13.6,
+   "end": 13.94
+  },
+  {
+   "w": "evidentemente",
+   "start": 13.94,
+   "end": 14.98
+  },
+  {
+   "w": "no",
+   "start": 14.98,
+   "end": 16.28
+  },
+  {
+   "w": "les",
+   "start": 16.28,
+   "end": 16.78
+  },
+  {
+   "w": "toca,",
+   "start": 16.78,
+   "end": 17.0
+  },
+  {
+   "w": "porque",
+   "start": 17.16,
+   "end": 17.36
+  },
+  {
+   "w": "evidentemente",
+   "start": 17.36,
+   "end": 17.98
+  },
+  {
+   "w": "no",
+   "start": 17.98,
+   "end": 18.22
+  },
+  {
+   "w": "les",
+   "start": 18.22,
+   "end": 18.36
+  },
+  {
+   "w": "incomoda",
+   "start": 18.36,
+   "end": 18.84
+  },
+  {
+   "w": "y",
+   "start": 18.84,
+   "end": 19.14
+  },
+  {
+   "w": "porque",
+   "start": 19.14,
+   "end": 19.34
+  },
+  {
+   "w": "pareciera",
+   "start": 19.34,
+   "end": 20.04
+  },
+  {
+   "w": "que",
+   "start": 20.04,
+   "end": 20.3
+  },
+  {
+   "w": "si",
+   "start": 20.3,
+   "end": 20.7
+  },
+  {
+   "w": "no",
+   "start": 20.7,
+   "end": 20.84
+  },
+  {
+   "w": "te",
+   "start": 20.84,
+   "end": 20.92
+  },
+  {
+   "w": "pasa",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "w": "no",
+   "start": 21.26,
+   "end": 21.62
+  },
+  {
+   "w": "me",
+   "start": 21.62,
+   "end": 21.74
+  },
+  {
+   "w": "corresponde.",
+   "start": 21.74,
+   "end": 22.4
+  },
+  {
+   "w": "Revisamos",
+   "start": 22.48,
+   "end": 22.96
+  },
+  {
+   "w": "el",
+   "start": 22.96,
+   "end": 23.18
+  },
+  {
+   "w": "reglamento",
+   "start": 23.18,
+   "end": 23.48
+  },
+  {
+   "w": "interno",
+   "start": 23.48,
+   "end": 24.0
+  },
+  {
+   "w": "y",
+   "start": 24.0,
+   "end": 24.14
+  },
+  {
+   "w": "efectivamente",
+   "start": 24.14,
+   "end": 24.68
+  },
+  {
+   "w": "ese",
+   "start": 24.68,
+   "end": 25.24
+  },
+  {
+   "w": "ascensor",
+   "start": 25.24,
+   "end": 25.78
+  },
+  {
+   "w": "privado",
+   "start": 25.78,
+   "end": 26.54
+  },
+  {
+   "w": "aparentemente",
+   "start": 26.54,
+   "end": 27.32
+  },
+  {
+   "w": "también",
+   "start": 27.32,
+   "end": 27.78
+  },
+  {
+   "w": "estaba",
+   "start": 27.78,
+   "end": 28.1
+  },
+  {
+   "w": "considerado",
+   "start": 28.1,
+   "end": 28.72
+  },
+  {
+   "w": "como",
+   "start": 28.72,
+   "end": 28.92
+  },
+  {
+   "w": "área",
+   "start": 28.92,
+   "end": 29.1
+  },
+  {
+   "w": "común.",
+   "start": 29.1,
+   "end": 29.4
+  },
+  {
+   "w": "Eso",
+   "start": 29.4,
+   "end": 29.72
+  },
+  {
+   "w": "significa",
+   "start": 29.72,
+   "end": 30.12
+  },
+  {
+   "w": "que",
+   "start": 30.12,
+   "end": 30.48
+  },
+  {
+   "w": "todos",
+   "start": 30.48,
+   "end": 30.76
+  },
+  {
+   "w": "los",
+   "start": 30.76,
+   "end": 30.96
+  },
+  {
+   "w": "propietarios",
+   "start": 30.96,
+   "end": 31.54
+  },
+  {
+   "w": "y",
+   "start": 31.54,
+   "end": 31.68
+  },
+  {
+   "w": "el",
+   "start": 31.68,
+   "end": 31.78
+  },
+  {
+   "w": "presidente",
+   "start": 31.78,
+   "end": 32.24
+  },
+  {
+   "w": "de",
+   "start": 32.24,
+   "end": 32.52
+  },
+  {
+   "w": "esa",
+   "start": 32.52,
+   "end": 32.68
+  },
+  {
+   "w": "junta",
+   "start": 32.68,
+   "end": 33.08
+  },
+  {
+   "w": "tienen",
+   "start": 33.08,
+   "end": 33.58
+  },
+  {
+   "w": "la",
+   "start": 33.58,
+   "end": 33.84
+  },
+  {
+   "w": "obligación",
+   "start": 33.84,
+   "end": 34.64
+  },
+  {
+   "w": "de",
+   "start": 34.64,
+   "end": 34.9
+  },
+  {
+   "w": "contribuir",
+   "start": 34.9,
+   "end": 35.64
+  },
+  {
+   "w": "a",
+   "start": 35.64,
+   "end": 35.8
+  },
+  {
+   "w": "esa",
+   "start": 35.8,
+   "end": 36.06
+  },
+  {
+   "w": "reparación.",
+   "start": 36.06,
+   "end": 36.6
+  }
+ ]
+}

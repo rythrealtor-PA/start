@@ -1,0 +1,574 @@
+{
+ "source": "b3.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 33.087007,
+ "words": [
+  {
+   "w": "Todos",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "w": "tus",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "w": "vecinos",
+   "start": 0.64,
+   "end": 0.98
+  },
+  {
+   "w": "deben",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "w": "cuotas",
+   "start": 1.14,
+   "end": 1.66
+  },
+  {
+   "w": "y",
+   "start": 1.66,
+   "end": 1.82
+  },
+  {
+   "w": "dicen",
+   "start": 1.82,
+   "end": 2.1
+  },
+  {
+   "w": "que",
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "w": "sin",
+   "start": 2.32,
+   "end": 2.44
+  },
+  {
+   "w": "quórum",
+   "start": 2.44,
+   "end": 2.88
+  },
+  {
+   "w": "el",
+   "start": 2.88,
+   "end": 3.1
+  },
+  {
+   "w": "edificio",
+   "start": 3.1,
+   "end": 3.66
+  },
+  {
+   "w": "no",
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "w": "puede",
+   "start": 3.86,
+   "end": 4.08
+  },
+  {
+   "w": "decidir",
+   "start": 4.08,
+   "end": 4.6
+  },
+  {
+   "w": "nada.",
+   "start": 4.6,
+   "end": 4.84
+  },
+  {
+   "w": "Si",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "w": "tú",
+   "start": 5.16,
+   "end": 5.22
+  },
+  {
+   "w": "eres",
+   "start": 5.22,
+   "end": 5.36
+  },
+  {
+   "w": "el",
+   "start": 5.36,
+   "end": 5.54
+  },
+  {
+   "w": "único",
+   "start": 5.54,
+   "end": 5.8
+  },
+  {
+   "w": "que",
+   "start": 5.8,
+   "end": 6.18
+  },
+  {
+   "w": "está",
+   "start": 6.18,
+   "end": 6.38
+  },
+  {
+   "w": "al",
+   "start": 6.38,
+   "end": 6.52
+  },
+  {
+   "w": "día,",
+   "start": 6.52,
+   "end": 6.74
+  },
+  {
+   "w": "la",
+   "start": 6.86,
+   "end": 7.02
+  },
+  {
+   "w": "norma",
+   "start": 7.02,
+   "end": 7.42
+  },
+  {
+   "w": "dice",
+   "start": 7.42,
+   "end": 7.6
+  },
+  {
+   "w": "que",
+   "start": 7.6,
+   "end": 7.82
+  },
+  {
+   "w": "asumes",
+   "start": 7.82,
+   "end": 8.22
+  },
+  {
+   "w": "las",
+   "start": 8.22,
+   "end": 8.36
+  },
+  {
+   "w": "funciones",
+   "start": 8.36,
+   "end": 8.82
+  },
+  {
+   "w": "de",
+   "start": 8.82,
+   "end": 8.92
+  },
+  {
+   "w": "la",
+   "start": 8.92,
+   "end": 8.98
+  },
+  {
+   "w": "junta.",
+   "start": 8.98,
+   "end": 9.38
+  },
+  {
+   "w": "Queda",
+   "start": 9.42,
+   "end": 9.86
+  },
+  {
+   "w": "inhabilitado",
+   "start": 9.86,
+   "end": 10.76
+  },
+  {
+   "w": "el",
+   "start": 10.76,
+   "end": 11.02
+  },
+  {
+   "w": "que",
+   "start": 11.02,
+   "end": 11.12
+  },
+  {
+   "w": "debe",
+   "start": 11.12,
+   "end": 11.36
+  },
+  {
+   "w": "tres",
+   "start": 11.36,
+   "end": 11.74
+  },
+  {
+   "w": "o",
+   "start": 11.74,
+   "end": 12.04
+  },
+  {
+   "w": "más",
+   "start": 12.04,
+   "end": 12.2
+  },
+  {
+   "w": "cuotas",
+   "start": 12.2,
+   "end": 12.6
+  },
+  {
+   "w": "ordinarias",
+   "start": 12.6,
+   "end": 13.1
+  },
+  {
+   "w": "o",
+   "start": 13.1,
+   "end": 13.46
+  },
+  {
+   "w": "una",
+   "start": 13.46,
+   "end": 13.76
+  },
+  {
+   "w": "cuota",
+   "start": 13.76,
+   "end": 14.16
+  },
+  {
+   "w": "extraordinaria",
+   "start": 14.16,
+   "end": 14.84
+  },
+  {
+   "w": "al",
+   "start": 14.84,
+   "end": 15.16
+  },
+  {
+   "w": "momento",
+   "start": 15.16,
+   "end": 15.48
+  },
+  {
+   "w": "de",
+   "start": 15.48,
+   "end": 15.68
+  },
+  {
+   "w": "la",
+   "start": 15.68,
+   "end": 15.7
+  },
+  {
+   "w": "convocatoria.",
+   "start": 15.7,
+   "end": 16.32
+  },
+  {
+   "w": "El",
+   "start": 16.4,
+   "end": 16.48
+  },
+  {
+   "w": "inhabilitado",
+   "start": 16.48,
+   "end": 17.08
+  },
+  {
+   "w": "puede",
+   "start": 17.08,
+   "end": 17.38
+  },
+  {
+   "w": "ir",
+   "start": 17.38,
+   "end": 17.56
+  },
+  {
+   "w": "a",
+   "start": 17.56,
+   "end": 17.66
+  },
+  {
+   "w": "la",
+   "start": 17.66,
+   "end": 17.7
+  },
+  {
+   "w": "sesión",
+   "start": 17.7,
+   "end": 18.12
+  },
+  {
+   "w": "y",
+   "start": 18.12,
+   "end": 18.22
+  },
+  {
+   "w": "hablar,",
+   "start": 18.22,
+   "end": 18.4
+  },
+  {
+   "w": "pero",
+   "start": 18.58,
+   "end": 19.04
+  },
+  {
+   "w": "no",
+   "start": 19.04,
+   "end": 19.22
+  },
+  {
+   "w": "vota",
+   "start": 19.22,
+   "end": 19.58
+  },
+  {
+   "w": "y",
+   "start": 19.58,
+   "end": 19.76
+  },
+  {
+   "w": "no",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "w": "cuenta",
+   "start": 19.92,
+   "end": 20.26
+  },
+  {
+   "w": "para",
+   "start": 20.26,
+   "end": 20.42
+  },
+  {
+   "w": "el",
+   "start": 20.42,
+   "end": 20.56
+  },
+  {
+   "w": "quórum.",
+   "start": 20.56,
+   "end": 20.84
+  },
+  {
+   "w": "Si",
+   "start": 20.94,
+   "end": 21.12
+  },
+  {
+   "w": "solo",
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "w": "queda",
+   "start": 21.32,
+   "end": 21.6
+  },
+  {
+   "w": "un",
+   "start": 21.6,
+   "end": 21.88
+  },
+  {
+   "w": "propietario",
+   "start": 21.88,
+   "end": 22.32
+  },
+  {
+   "w": "hábil,",
+   "start": 22.32,
+   "end": 22.82
+  },
+  {
+   "w": "el",
+   "start": 22.84,
+   "end": 22.96
+  },
+  {
+   "w": "reglamento",
+   "start": 22.96,
+   "end": 23.38
+  },
+  {
+   "w": "de",
+   "start": 23.38,
+   "end": 23.48
+  },
+  {
+   "w": "la",
+   "start": 23.48,
+   "end": 23.52
+  },
+  {
+   "w": "ley",
+   "start": 23.52,
+   "end": 23.72
+  },
+  {
+   "w": "dice",
+   "start": 23.72,
+   "end": 23.92
+  },
+  {
+   "w": "que",
+   "start": 23.92,
+   "end": 24.08
+  },
+  {
+   "w": "asume",
+   "start": 24.08,
+   "end": 24.42
+  },
+  {
+   "w": "las",
+   "start": 24.42,
+   "end": 24.58
+  },
+  {
+   "w": "funciones",
+   "start": 24.58,
+   "end": 24.9
+  },
+  {
+   "w": "de",
+   "start": 24.9,
+   "end": 25.06
+  },
+  {
+   "w": "la",
+   "start": 25.06,
+   "end": 25.14
+  },
+  {
+   "w": "junta.",
+   "start": 25.14,
+   "end": 25.54
+  },
+  {
+   "w": "Y",
+   "start": 25.6,
+   "end": 25.86
+  },
+  {
+   "w": "estas",
+   "start": 25.86,
+   "end": 26.02
+  },
+  {
+   "w": "funciones",
+   "start": 26.02,
+   "end": 26.48
+  },
+  {
+   "w": "van",
+   "start": 26.48,
+   "end": 26.8
+  },
+  {
+   "w": "en",
+   "start": 26.8,
+   "end": 27.1
+  },
+  {
+   "w": "todo",
+   "start": 27.1,
+   "end": 27.34
+  },
+  {
+   "w": "lo",
+   "start": 27.34,
+   "end": 27.54
+  },
+  {
+   "w": "que",
+   "start": 27.54,
+   "end": 27.64
+  },
+  {
+   "w": "le",
+   "start": 27.64,
+   "end": 27.72
+  },
+  {
+   "w": "sea",
+   "start": 27.72,
+   "end": 27.96
+  },
+  {
+   "w": "aplicable.",
+   "start": 27.96,
+   "end": 28.52
+  },
+  {
+   "w": "Y",
+   "start": 28.52,
+   "end": 29.04
+  },
+  {
+   "w": "el",
+   "start": 29.04,
+   "end": 29.16
+  },
+  {
+   "w": "inhabilitado",
+   "start": 29.16,
+   "end": 29.88
+  },
+  {
+   "w": "recupera",
+   "start": 29.88,
+   "end": 30.62
+  },
+  {
+   "w": "su",
+   "start": 30.62,
+   "end": 30.7
+  },
+  {
+   "w": "voto",
+   "start": 30.7,
+   "end": 31.04
+  },
+  {
+   "w": "cuando",
+   "start": 31.04,
+   "end": 31.28
+  },
+  {
+   "w": "paga",
+   "start": 31.28,
+   "end": 31.72
+  },
+  {
+   "w": "lo",
+   "start": 31.72,
+   "end": 31.96
+  },
+  {
+   "w": "que",
+   "start": 31.96,
+   "end": 32.1
+  },
+  {
+   "w": "debe.",
+   "start": 32.1,
+   "end": 32.28
+  }
+ ]
+}
