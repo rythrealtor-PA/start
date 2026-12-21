@@ -1,5 +1,5 @@
 """V2 (limpieza y mantenimiento son obligatorios). Bere amarillo + blanco, sin cortes (negro desde 26.83 s).
-Fondo al inicio: limpieza de áreas comunes. 1 behind: reparación en "reparar o reponer lo que se malogra"."""
+Fondo al inicio: lobby (áreas comunes). 1 behind: reparación en "reparar o reponer lo que se malogra"."""
 import json, os
 from PIL import Image
 import numpy as np
@@ -9,7 +9,7 @@ TOP, LOW = [160, 245, 920, 430], [160, 1160, 920, 1420]
 def uno(img, a, b): return {"style": "3-one-behind", "start": a, "end": b, "overlap": 100, "min_top": 245, "in": 0.35, "out": 0.3,
     "lines": [{"image": f"img/{img}.jpg", "width": 720, "height": 330, "border": 0, "radius": 30, "rotate": -3, "shadow": 0.45}]}
 V = 2; A = Armador(f"{P}/palabras2.json"); FIN = 26.78
-FONDOS = [("v2_limpieza", 0.00, 6.52)]
+FONDOS = [("v2_lobby", 0.00, 6.52)]
 UNO = uno("v2_reparar", 15.60, 18.46)
 BL = [(["Si/w tu/w junta/w quita/w", "la/w limpieza/y"], 0), (["o/w el/w mantenimiento/y", "de/w las/w áreas/w comunes/y"], 1),
       (["para/w bajar/y", "la/w cuota,/y"], 0), (["ese/w acuerdo/w va/w", "en/w contra/y de/w la/w norma./y"], 1),

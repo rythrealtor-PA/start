@@ -1,0 +1,36 @@
+{
+ "overlays": [
+  {
+   "style": "3-one-behind",
+   "start": 15.6,
+   "end": 18.46,
+   "overlap": 100,
+   "min_top": 245,
+   "in": 0.35,
+   "out": 0.3,
+   "lines": [
+    {
+     "image": "img/v2_reparar.jpg",
+     "width": 720,
+     "height": 330,
+     "border": 0,
+     "radius": 30,
+     "rotate": -3,
+     "shadow": 0.45
+    }
+   ]
+  }
+ ],
+ "backgrounds": [
+  {
+   "video": "img/bg2_0.mp4",
+   "start": 0.0,
+   "end": 6.52,
+   "fade": 0.3,
+   "fade_y": [
+    820,
+    1100
+   ]
+  }
+ ]
+}
