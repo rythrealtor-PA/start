@@ -1,0 +1,534 @@
+{
+ "source": "b2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 39.703991,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "tu",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "w": "edificio",
+   "start": 0.32,
+   "end": 0.72
+  },
+  {
+   "w": "no",
+   "start": 0.72,
+   "end": 0.82
+  },
+  {
+   "w": "tiene",
+   "start": 0.82,
+   "end": 1.06
+  },
+  {
+   "w": "presidente",
+   "start": 1.06,
+   "end": 1.42
+  },
+  {
+   "w": "inscrito",
+   "start": 1.42,
+   "end": 2.06
+  },
+  {
+   "w": "con",
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "w": "mandato",
+   "start": 2.22,
+   "end": 2.54
+  },
+  {
+   "w": "vigente,",
+   "start": 2.54,
+   "end": 3.02
+  },
+  {
+   "w": "los",
+   "start": 3.1,
+   "end": 3.28
+  },
+  {
+   "w": "propietarios",
+   "start": 3.28,
+   "end": 3.84
+  },
+  {
+   "w": "que",
+   "start": 3.84,
+   "end": 4.02
+  },
+  {
+   "w": "sumen",
+   "start": 4.02,
+   "end": 4.34
+  },
+  {
+   "w": "el",
+   "start": 4.34,
+   "end": 4.42
+  },
+  {
+   "w": "25",
+   "start": 4.42,
+   "end": 4.7
+  },
+  {
+   "w": "%",
+   "start": 4.7,
+   "end": 5.18
+  },
+  {
+   "w": "de",
+   "start": 5.18,
+   "end": 5.46
+  },
+  {
+   "w": "las",
+   "start": 5.46,
+   "end": 5.5
+  },
+  {
+   "w": "participaciones",
+   "start": 5.5,
+   "end": 6.26
+  },
+  {
+   "w": "convocan",
+   "start": 6.26,
+   "end": 7.12
+  },
+  {
+   "w": "a",
+   "start": 7.12,
+   "end": 7.24
+  },
+  {
+   "w": "la",
+   "start": 7.24,
+   "end": 7.34
+  },
+  {
+   "w": "Junta.",
+   "start": 7.34,
+   "end": 7.66
+  },
+  {
+   "w": "Eso",
+   "start": 7.72,
+   "end": 7.82
+  },
+  {
+   "w": "lo",
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "w": "dice",
+   "start": 7.98,
+   "end": 8.16
+  },
+  {
+   "w": "un",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "w": "precedente",
+   "start": 8.32,
+   "end": 8.92
+  },
+  {
+   "w": "de",
+   "start": 8.92,
+   "end": 9.04
+  },
+  {
+   "w": "observancia",
+   "start": 9.04,
+   "end": 9.56
+  },
+  {
+   "w": "obligatoria",
+   "start": 9.56,
+   "end": 10.22
+  },
+  {
+   "w": "del",
+   "start": 10.22,
+   "end": 10.36
+  },
+  {
+   "w": "Tribunal",
+   "start": 10.36,
+   "end": 10.72
+  },
+  {
+   "w": "Constitucional.",
+   "start": 10.72,
+   "end": 11.52
+  },
+  {
+   "w": "El",
+   "start": 11.64,
+   "end": 11.7
+  },
+  {
+   "w": "25",
+   "start": 11.7,
+   "end": 11.96
+  },
+  {
+   "w": "%",
+   "start": 11.96,
+   "end": 12.44
+  },
+  {
+   "w": "se",
+   "start": 12.44,
+   "end": 13.0
+  },
+  {
+   "w": "cuenta",
+   "start": 13.0,
+   "end": 13.38
+  },
+  {
+   "w": "en",
+   "start": 13.38,
+   "end": 13.5
+  },
+  {
+   "w": "porcentajes",
+   "start": 13.5,
+   "end": 14.0
+  },
+  {
+   "w": "de",
+   "start": 14.0,
+   "end": 14.1
+  },
+  {
+   "w": "participación",
+   "start": 14.1,
+   "end": 14.84
+  },
+  {
+   "w": "sobre",
+   "start": 14.84,
+   "end": 15.2
+  },
+  {
+   "w": "los",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "w": "bienes",
+   "start": 15.36,
+   "end": 15.66
+  },
+  {
+   "w": "comunes.",
+   "start": 15.66,
+   "end": 16.16
+  },
+  {
+   "w": "Esa",
+   "start": 16.26,
+   "end": 16.86
+  },
+  {
+   "w": "convocatoria",
+   "start": 16.86,
+   "end": 17.56
+  },
+  {
+   "w": "sirve",
+   "start": 17.56,
+   "end": 18.22
+  },
+  {
+   "w": "para",
+   "start": 18.22,
+   "end": 18.58
+  },
+  {
+   "w": "cualquier",
+   "start": 18.58,
+   "end": 19.02
+  },
+  {
+   "w": "tema",
+   "start": 19.02,
+   "end": 19.42
+  },
+  {
+   "w": "que",
+   "start": 19.42,
+   "end": 19.64
+  },
+  {
+   "w": "se",
+   "start": 19.64,
+   "end": 19.72
+  },
+  {
+   "w": "ponga",
+   "start": 19.72,
+   "end": 20.0
+  },
+  {
+   "w": "en",
+   "start": 20.0,
+   "end": 20.04
+  },
+  {
+   "w": "agenda.",
+   "start": 20.04,
+   "end": 20.34
+  },
+  {
+   "w": "Elegir",
+   "start": 20.6,
+   "end": 21.2
+  },
+  {
+   "w": "directiva,",
+   "start": 21.2,
+   "end": 21.78
+  },
+  {
+   "w": "aprobar",
+   "start": 21.84,
+   "end": 22.56
+  },
+  {
+   "w": "el",
+   "start": 22.56,
+   "end": 22.68
+  },
+  {
+   "w": "presupuesto",
+   "start": 22.68,
+   "end": 23.3
+  },
+  {
+   "w": "o",
+   "start": 23.3,
+   "end": 23.64
+  },
+  {
+   "w": "modificar",
+   "start": 23.64,
+   "end": 24.3
+  },
+  {
+   "w": "el",
+   "start": 24.3,
+   "end": 24.72
+  },
+  {
+   "w": "reglamento",
+   "start": 24.72,
+   "end": 25.04
+  },
+  {
+   "w": "interno.",
+   "start": 25.04,
+   "end": 25.52
+  },
+  {
+   "w": "Antes",
+   "start": 25.62,
+   "end": 25.98
+  },
+  {
+   "w": "de",
+   "start": 25.98,
+   "end": 26.14
+  },
+  {
+   "w": "convocar,",
+   "start": 26.14,
+   "end": 26.62
+  },
+  {
+   "w": "se",
+   "start": 26.66,
+   "end": 26.9
+  },
+  {
+   "w": "lee",
+   "start": 26.9,
+   "end": 27.22
+  },
+  {
+   "w": "el",
+   "start": 27.22,
+   "end": 27.4
+  },
+  {
+   "w": "reglamento",
+   "start": 27.4,
+   "end": 27.7
+  },
+  {
+   "w": "interno.",
+   "start": 27.7,
+   "end": 28.24
+  },
+  {
+   "w": "Si",
+   "start": 28.24,
+   "end": 28.74
+  },
+  {
+   "w": "le",
+   "start": 28.74,
+   "end": 28.86
+  },
+  {
+   "w": "da",
+   "start": 28.86,
+   "end": 29.0
+  },
+  {
+   "w": "la",
+   "start": 29.0,
+   "end": 29.08
+  },
+  {
+   "w": "convocatoria",
+   "start": 29.08,
+   "end": 29.8
+  },
+  {
+   "w": "a",
+   "start": 29.8,
+   "end": 29.98
+  },
+  {
+   "w": "otro",
+   "start": 29.98,
+   "end": 30.28
+  },
+  {
+   "w": "órgano,",
+   "start": 30.28,
+   "end": 30.72
+  },
+  {
+   "w": "como",
+   "start": 30.74,
+   "end": 30.96
+  },
+  {
+   "w": "un",
+   "start": 30.96,
+   "end": 31.14
+  },
+  {
+   "w": "comité",
+   "start": 31.14,
+   "end": 31.52
+  },
+  {
+   "w": "electoral,",
+   "start": 31.52,
+   "end": 31.8
+  },
+  {
+   "w": "por",
+   "start": 32.02,
+   "end": 32.16
+  },
+  {
+   "w": "ejemplo,",
+   "start": 32.16,
+   "end": 32.56
+  },
+  {
+   "w": "la",
+   "start": 32.6,
+   "end": 32.78
+  },
+  {
+   "w": "convocatoria",
+   "start": 32.78,
+   "end": 33.52
+  },
+  {
+   "w": "la",
+   "start": 33.52,
+   "end": 33.64
+  },
+  {
+   "w": "hace",
+   "start": 33.64,
+   "end": 33.92
+  },
+  {
+   "w": "ese",
+   "start": 33.92,
+   "end": 34.3
+  },
+  {
+   "w": "órgano.",
+   "start": 34.3,
+   "end": 34.66
+  },
+  {
+   "w": "Cualquier",
+   "start": 35.08,
+   "end": 35.56
+  },
+  {
+   "w": "otro",
+   "start": 35.56,
+   "end": 35.88
+  },
+  {
+   "w": "tipo",
+   "start": 35.88,
+   "end": 36.12
+  },
+  {
+   "w": "de",
+   "start": 36.12,
+   "end": 36.24
+  },
+  {
+   "w": "convocatoria",
+   "start": 36.24,
+   "end": 36.88
+  },
+  {
+   "w": "no",
+   "start": 36.88,
+   "end": 37.36
+  },
+  {
+   "w": "tiene",
+   "start": 37.36,
+   "end": 37.6
+  },
+  {
+   "w": "validez.",
+   "start": 37.6,
+   "end": 38.02
+  }
+ ]
+}

@@ -16,3 +16,5 @@ __pycache__/
 referencias/estilos/9-bere-*.jpg
 proyectos/*/img/*_osc.jpg
 proyectos/*/fr/
+proyectos/*/*.log
+proyectos/*/log*.txt

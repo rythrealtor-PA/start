@@ -1,0 +1,10 @@
+[00:00.0 - 00:03.0] Si tu edificio no tiene presidente inscrito con mandato vigente,
+[00:03.1 - 00:07.7] los propietarios que sumen el 25% de las participaciones convocan a la Junta.
+[00:07.7 - 00:11.5] Eso lo dice un precedente de observancia obligatoria del Tribunal Constitucional.
+[00:11.6 - 00:16.2] El 25% se cuenta en porcentajes de participación sobre los bienes comunes.
+[00:16.3 - 00:20.3] Esa convocatoria sirve para cualquier tema que se ponga en agenda.
+[00:20.6 - 00:25.5] Elegir directiva, aprobar el presupuesto o modificar el reglamento interno.
+[00:25.6 - 00:28.2] Antes de convocar, se lee el reglamento interno.
+[00:28.2 - 00:32.6] Si le da la convocatoria a otro órgano, como un comité electoral, por ejemplo,
+[00:32.6 - 00:34.7] la convocatoria la hace ese órgano.
+[00:35.1 - 00:38.0] Cualquier otro tipo de convocatoria no tiene validez.

@@ -269,6 +269,10 @@ def main():
     W, H, fps = probe(a.input)
     max_w = spec.get("max_width", 960)
     matter = Matter()
+    if spec.get("matte_min_y"):  # ignora todo lo que esté arriba de esa fila (ej. una lámpara encendida que el matte toma por persona)
+        _mt, _y = matter, int(spec["matte_min_y"])
+        def matter(fr, _mt=_mt, _y=_y):
+            m = _mt(fr); m = np.array(m, copy=True); m[:_y] = 0; return m
     ovs = []
     for ov in spec["overlays"]:
         ht = head_top(a.input, ov["start"], ov["end"], matter) if ov.get("y", "auto") == "auto" else None
