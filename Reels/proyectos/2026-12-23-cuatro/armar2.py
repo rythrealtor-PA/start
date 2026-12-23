@@ -1,11 +1,11 @@
 """V2 (Tribunal Constitucional: duplicado de la llave de la azotea). Bere amarillo + blanco, sin cortes (negro desde 35.37 s).
-Fondo al inicio: puerta de azotea cerrada. 1 behind: llaves en "entregarle el duplicado de la llave".
+Fondo al inicio: llave con etiqueta "DUPLICADO AZOTEA" (imagen del usuario). 1 behind: Tribunal en "El Tribunal dijo que la libertad de tránsito".
 Corrección: "Un ajuste de propietarios" -> "Una JUNTA de propietarios" (así lo dice; el resto del video habla de la Junta)."""
 exec(open(__file__.replace("armar2.py", "cab.py")).read())
 TOP = [160, 240, 920, 398]  # la cabeza llega a y≈409
 V = 2; A = Armador(f"{P}/palabras2.json"); FIN = 35.30
 FONDOS = [("v2_azotea", 0.00, 6.96)]
-UNO = uno("llaves", 29.10, 31.55)
+UNO = uno("v3_tribunal", 10.15, 12.80)
 BL = [(["Un/w=Una ajuste/y=Junta", "de/w propietarios/w"], 0), (["le/w impidió/y", "a/w un/w propietario/w"], 1),
       (["subir/w a/w una/w azotea./y"], 0), (["El/w Tribunal/y Constitucional/y"], 1),
       (["le/w ordenó/w entregarle/w", "un/w duplicado/y de/w la/w llave./y"], 0),
