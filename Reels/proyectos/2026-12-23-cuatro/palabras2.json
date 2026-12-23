@@ -1,0 +1,549 @@
+{
+ "source": "b2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 36.546009,
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "w": "ajuste",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "w": "de",
+   "start": 0.72,
+   "end": 0.72
+  },
+  {
+   "w": "propietarios",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "w": "le",
+   "start": 1.2,
+   "end": 1.3
+  },
+  {
+   "w": "impidió",
+   "start": 1.3,
+   "end": 1.78
+  },
+  {
+   "w": "a",
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "w": "un",
+   "start": 1.96,
+   "end": 2.06
+  },
+  {
+   "w": "propietario",
+   "start": 2.06,
+   "end": 2.52
+  },
+  {
+   "w": "subir",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "w": "a",
+   "start": 2.8,
+   "end": 3.08
+  },
+  {
+   "w": "una",
+   "start": 3.08,
+   "end": 3.22
+  },
+  {
+   "w": "azotea.",
+   "start": 3.22,
+   "end": 3.66
+  },
+  {
+   "w": "El",
+   "start": 3.68,
+   "end": 3.8
+  },
+  {
+   "w": "Tribunal",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "w": "Constitucional",
+   "start": 4.04,
+   "end": 4.68
+  },
+  {
+   "w": "le",
+   "start": 4.68,
+   "end": 5.02
+  },
+  {
+   "w": "ordenó",
+   "start": 5.02,
+   "end": 5.5
+  },
+  {
+   "w": "entregarle",
+   "start": 5.5,
+   "end": 5.98
+  },
+  {
+   "w": "un",
+   "start": 5.98,
+   "end": 6.06
+  },
+  {
+   "w": "duplicado",
+   "start": 6.06,
+   "end": 6.52
+  },
+  {
+   "w": "de",
+   "start": 6.52,
+   "end": 6.58
+  },
+  {
+   "w": "la",
+   "start": 6.58,
+   "end": 6.64
+  },
+  {
+   "w": "llave.",
+   "start": 6.64,
+   "end": 6.94
+  },
+  {
+   "w": "Esto",
+   "start": 7.02,
+   "end": 7.38
+  },
+  {
+   "w": "es",
+   "start": 7.38,
+   "end": 7.5
+  },
+  {
+   "w": "real",
+   "start": 7.5,
+   "end": 7.76
+  },
+  {
+   "w": "y",
+   "start": 7.76,
+   "end": 8.04
+  },
+  {
+   "w": "pasó",
+   "start": 8.04,
+   "end": 8.36
+  },
+  {
+   "w": "en",
+   "start": 8.36,
+   "end": 8.68
+  },
+  {
+   "w": "un",
+   "start": 8.68,
+   "end": 8.76
+  },
+  {
+   "w": "edificio",
+   "start": 8.76,
+   "end": 9.38
+  },
+  {
+   "w": "en",
+   "start": 9.38,
+   "end": 9.62
+  },
+  {
+   "w": "San",
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "w": "Miguel.",
+   "start": 9.8,
+   "end": 10.04
+  },
+  {
+   "w": "El",
+   "start": 10.18,
+   "end": 10.48
+  },
+  {
+   "w": "Tribunal",
+   "start": 10.48,
+   "end": 10.88
+  },
+  {
+   "w": "dijo",
+   "start": 10.88,
+   "end": 11.3
+  },
+  {
+   "w": "que",
+   "start": 11.3,
+   "end": 11.78
+  },
+  {
+   "w": "la",
+   "start": 11.78,
+   "end": 11.9
+  },
+  {
+   "w": "libertad",
+   "start": 11.9,
+   "end": 12.36
+  },
+  {
+   "w": "de",
+   "start": 12.36,
+   "end": 12.42
+  },
+  {
+   "w": "tránsito",
+   "start": 12.42,
+   "end": 12.86
+  },
+  {
+   "w": "también",
+   "start": 12.86,
+   "end": 13.36
+  },
+  {
+   "w": "se",
+   "start": 13.36,
+   "end": 13.66
+  },
+  {
+   "w": "ejerce",
+   "start": 13.66,
+   "end": 14.0
+  },
+  {
+   "w": "en",
+   "start": 14.0,
+   "end": 14.1
+  },
+  {
+   "w": "las",
+   "start": 14.1,
+   "end": 14.22
+  },
+  {
+   "w": "áreas",
+   "start": 14.22,
+   "end": 14.38
+  },
+  {
+   "w": "comunes",
+   "start": 14.38,
+   "end": 15.06
+  },
+  {
+   "w": "de",
+   "start": 15.06,
+   "end": 15.46
+  },
+  {
+   "w": "uso",
+   "start": 15.46,
+   "end": 15.68
+  },
+  {
+   "w": "común",
+   "start": 15.68,
+   "end": 16.04
+  },
+  {
+   "w": "que",
+   "start": 16.04,
+   "end": 16.32
+  },
+  {
+   "w": "están",
+   "start": 16.32,
+   "end": 16.52
+  },
+  {
+   "w": "dentro",
+   "start": 16.52,
+   "end": 16.96
+  },
+  {
+   "w": "de",
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "w": "una",
+   "start": 17.12,
+   "end": 17.24
+  },
+  {
+   "w": "propiedad",
+   "start": 17.24,
+   "end": 17.74
+  },
+  {
+   "w": "privada.",
+   "start": 17.74,
+   "end": 18.38
+  },
+  {
+   "w": "Y",
+   "start": 18.46,
+   "end": 18.84
+  },
+  {
+   "w": "encontró",
+   "start": 18.84,
+   "end": 19.38
+  },
+  {
+   "w": "que",
+   "start": 19.38,
+   "end": 19.6
+  },
+  {
+   "w": "la",
+   "start": 19.6,
+   "end": 19.74
+  },
+  {
+   "w": "Junta",
+   "start": 19.74,
+   "end": 20.14
+  },
+  {
+   "w": "había",
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "w": "impedido",
+   "start": 20.34,
+   "end": 20.76
+  },
+  {
+   "w": "el",
+   "start": 20.76,
+   "end": 20.84
+  },
+  {
+   "w": "acceso",
+   "start": 20.84,
+   "end": 21.12
+  },
+  {
+   "w": "conociendo",
+   "start": 21.12,
+   "end": 21.78
+  },
+  {
+   "w": "el",
+   "start": 21.78,
+   "end": 22.02
+  },
+  {
+   "w": "reglamento",
+   "start": 22.02,
+   "end": 22.4
+  },
+  {
+   "w": "de",
+   "start": 22.4,
+   "end": 22.52
+  },
+  {
+   "w": "propiedad",
+   "start": 22.52,
+   "end": 22.76
+  },
+  {
+   "w": "horizontal",
+   "start": 22.76,
+   "end": 22.94
+  },
+  {
+   "w": "y",
+   "start": 22.94,
+   "end": 23.66
+  },
+  {
+   "w": "una",
+   "start": 23.66,
+   "end": 23.86
+  },
+  {
+   "w": "independización",
+   "start": 23.86,
+   "end": 24.74
+  },
+  {
+   "w": "inscrita.",
+   "start": 24.74,
+   "end": 25.68
+  },
+  {
+   "w": "Ordenó",
+   "start": 25.68,
+   "end": 26.32
+  },
+  {
+   "w": "a",
+   "start": 26.32,
+   "end": 26.34
+  },
+  {
+   "w": "la",
+   "start": 26.34,
+   "end": 26.44
+  },
+  {
+   "w": "Junta",
+   "start": 26.44,
+   "end": 26.84
+  },
+  {
+   "w": "dejar",
+   "start": 26.84,
+   "end": 27.3
+  },
+  {
+   "w": "de",
+   "start": 27.3,
+   "end": 27.6
+  },
+  {
+   "w": "impedirle",
+   "start": 27.6,
+   "end": 27.96
+  },
+  {
+   "w": "el",
+   "start": 27.96,
+   "end": 28.06
+  },
+  {
+   "w": "paso",
+   "start": 28.06,
+   "end": 28.3
+  },
+  {
+   "w": "a",
+   "start": 28.3,
+   "end": 28.46
+  },
+  {
+   "w": "la",
+   "start": 28.46,
+   "end": 28.5
+  },
+  {
+   "w": "azotea",
+   "start": 28.5,
+   "end": 29.0
+  },
+  {
+   "w": "y",
+   "start": 29.0,
+   "end": 29.16
+  },
+  {
+   "w": "entregarle",
+   "start": 29.16,
+   "end": 29.8
+  },
+  {
+   "w": "el",
+   "start": 29.8,
+   "end": 29.92
+  },
+  {
+   "w": "duplicado",
+   "start": 29.92,
+   "end": 30.42
+  },
+  {
+   "w": "de",
+   "start": 30.42,
+   "end": 30.5
+  },
+  {
+   "w": "la",
+   "start": 30.5,
+   "end": 30.52
+  },
+  {
+   "w": "llave.",
+   "start": 30.52,
+   "end": 30.8
+  },
+  {
+   "w": "La",
+   "start": 30.9,
+   "end": 31.34
+  },
+  {
+   "w": "Junta",
+   "start": 31.34,
+   "end": 31.72
+  },
+  {
+   "w": "perdió",
+   "start": 31.72,
+   "end": 32.18
+  },
+  {
+   "w": "porque",
+   "start": 32.18,
+   "end": 32.42
+  },
+  {
+   "w": "el",
+   "start": 32.42,
+   "end": 32.6
+  },
+  {
+   "w": "reglamento",
+   "start": 32.6,
+   "end": 33.02
+  },
+  {
+   "w": "inscrito",
+   "start": 33.02,
+   "end": 33.52
+  },
+  {
+   "w": "respaldaba",
+   "start": 33.52,
+   "end": 34.36
+  },
+  {
+   "w": "al",
+   "start": 34.36,
+   "end": 34.44
+  },
+  {
+   "w": "propietario.",
+   "start": 34.44,
+   "end": 34.94
+  }
+ ]
+}

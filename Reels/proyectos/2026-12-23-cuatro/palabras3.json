@@ -1,0 +1,514 @@
+{
+ "source": "b3.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 34.270998,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "un",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "w": "tema",
+   "start": 0.34,
+   "end": 0.54
+  },
+  {
+   "w": "no",
+   "start": 0.54,
+   "end": 0.86
+  },
+  {
+   "w": "está",
+   "start": 0.86,
+   "end": 1.14
+  },
+  {
+   "w": "en",
+   "start": 1.14,
+   "end": 1.3
+  },
+  {
+   "w": "la",
+   "start": 1.3,
+   "end": 1.36
+  },
+  {
+   "w": "convocatoria,",
+   "start": 1.36,
+   "end": 2.08
+  },
+  {
+   "w": "la",
+   "start": 2.1,
+   "end": 2.36
+  },
+  {
+   "w": "Junta",
+   "start": 2.36,
+   "end": 2.86
+  },
+  {
+   "w": "no",
+   "start": 2.86,
+   "end": 3.14
+  },
+  {
+   "w": "lo",
+   "start": 3.14,
+   "end": 3.38
+  },
+  {
+   "w": "debe",
+   "start": 3.38,
+   "end": 3.64
+  },
+  {
+   "w": "votar",
+   "start": 3.64,
+   "end": 4.02
+  },
+  {
+   "w": "en",
+   "start": 4.02,
+   "end": 4.14
+  },
+  {
+   "w": "sesión.",
+   "start": 4.14,
+   "end": 4.5
+  },
+  {
+   "w": "El",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "w": "reglamento",
+   "start": 4.8,
+   "end": 5.22
+  },
+  {
+   "w": "de",
+   "start": 5.22,
+   "end": 5.32
+  },
+  {
+   "w": "la",
+   "start": 5.32,
+   "end": 5.4
+  },
+  {
+   "w": "Ley",
+   "start": 5.4,
+   "end": 5.58
+  },
+  {
+   "w": "de",
+   "start": 5.58,
+   "end": 5.7
+  },
+  {
+   "w": "Propiedad",
+   "start": 5.7,
+   "end": 6.02
+  },
+  {
+   "w": "Horizontal",
+   "start": 6.02,
+   "end": 6.52
+  },
+  {
+   "w": "dice",
+   "start": 6.52,
+   "end": 6.9
+  },
+  {
+   "w": "que",
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "w": "los",
+   "start": 7.24,
+   "end": 7.38
+  },
+  {
+   "w": "avisos",
+   "start": 7.38,
+   "end": 8.0
+  },
+  {
+   "w": "y",
+   "start": 8.0,
+   "end": 8.12
+  },
+  {
+   "w": "carteles",
+   "start": 8.12,
+   "end": 8.58
+  },
+  {
+   "w": "de",
+   "start": 8.58,
+   "end": 8.68
+  },
+  {
+   "w": "convocatoria",
+   "start": 8.68,
+   "end": 9.3
+  },
+  {
+   "w": "deben",
+   "start": 9.3,
+   "end": 9.64
+  },
+  {
+   "w": "indicar",
+   "start": 9.64,
+   "end": 10.2
+  },
+  {
+   "w": "el",
+   "start": 10.2,
+   "end": 10.32
+  },
+  {
+   "w": "día,",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "w": "la",
+   "start": 10.7,
+   "end": 10.84
+  },
+  {
+   "w": "hora,",
+   "start": 10.84,
+   "end": 11.14
+  },
+  {
+   "w": "el",
+   "start": 11.28,
+   "end": 11.36
+  },
+  {
+   "w": "lugar",
+   "start": 11.36,
+   "end": 11.66
+  },
+  {
+   "w": "y",
+   "start": 11.66,
+   "end": 11.9
+  },
+  {
+   "w": "las",
+   "start": 11.9,
+   "end": 12.02
+  },
+  {
+   "w": "materias",
+   "start": 12.02,
+   "end": 12.42
+  },
+  {
+   "w": "a",
+   "start": 12.42,
+   "end": 12.52
+  },
+  {
+   "w": "tratar.",
+   "start": 12.52,
+   "end": 12.72
+  },
+  {
+   "w": "Materias",
+   "start": 13.0,
+   "end": 13.52
+  },
+  {
+   "w": "a",
+   "start": 13.52,
+   "end": 13.72
+  },
+  {
+   "w": "tratar",
+   "start": 13.72,
+   "end": 14.02
+  },
+  {
+   "w": "son",
+   "start": 14.02,
+   "end": 14.42
+  },
+  {
+   "w": "exactamente",
+   "start": 14.42,
+   "end": 15.0
+  },
+  {
+   "w": "la",
+   "start": 15.0,
+   "end": 15.58
+  },
+  {
+   "w": "agenda",
+   "start": 15.58,
+   "end": 15.84
+  },
+  {
+   "w": "para",
+   "start": 15.84,
+   "end": 16.08
+  },
+  {
+   "w": "la",
+   "start": 16.08,
+   "end": 16.22
+  },
+  {
+   "w": "cual",
+   "start": 16.22,
+   "end": 16.36
+  },
+  {
+   "w": "se",
+   "start": 16.36,
+   "end": 16.48
+  },
+  {
+   "w": "convocó.",
+   "start": 16.48,
+   "end": 16.88
+  },
+  {
+   "w": "En",
+   "start": 17.04,
+   "end": 17.42
+  },
+  {
+   "w": "muchas",
+   "start": 17.42,
+   "end": 17.64
+  },
+  {
+   "w": "convocatorias",
+   "start": 17.64,
+   "end": 18.26
+  },
+  {
+   "w": "ponen",
+   "start": 18.26,
+   "end": 18.8
+  },
+  {
+   "w": "un",
+   "start": 18.8,
+   "end": 18.96
+  },
+  {
+   "w": "punto",
+   "start": 18.96,
+   "end": 19.22
+  },
+  {
+   "w": "varios,",
+   "start": 19.22,
+   "end": 19.68
+  },
+  {
+   "w": "pero",
+   "start": 19.9,
+   "end": 20.34
+  },
+  {
+   "w": "ese",
+   "start": 20.34,
+   "end": 20.8
+  },
+  {
+   "w": "varios",
+   "start": 20.8,
+   "end": 21.24
+  },
+  {
+   "w": "no",
+   "start": 21.24,
+   "end": 21.62
+  },
+  {
+   "w": "sirve",
+   "start": 21.62,
+   "end": 22.08
+  },
+  {
+   "w": "para",
+   "start": 22.08,
+   "end": 22.28
+  },
+  {
+   "w": "aprobar",
+   "start": 22.28,
+   "end": 22.78
+  },
+  {
+   "w": "una",
+   "start": 22.78,
+   "end": 23.1
+  },
+  {
+   "w": "cuota",
+   "start": 23.1,
+   "end": 23.52
+  },
+  {
+   "w": "extraordinaria",
+   "start": 23.52,
+   "end": 24.22
+  },
+  {
+   "w": "ni",
+   "start": 24.22,
+   "end": 24.46
+  },
+  {
+   "w": "para",
+   "start": 24.46,
+   "end": 24.66
+  },
+  {
+   "w": "elegir",
+   "start": 24.66,
+   "end": 25.14
+  },
+  {
+   "w": "una",
+   "start": 25.14,
+   "end": 25.26
+  },
+  {
+   "w": "directiva.",
+   "start": 25.26,
+   "end": 25.8
+  },
+  {
+   "w": "Un",
+   "start": 25.8,
+   "end": 26.04
+  },
+  {
+   "w": "acuerdo",
+   "start": 26.04,
+   "end": 26.4
+  },
+  {
+   "w": "sobre",
+   "start": 26.4,
+   "end": 26.74
+  },
+  {
+   "w": "un",
+   "start": 26.74,
+   "end": 26.9
+  },
+  {
+   "w": "tema",
+   "start": 26.9,
+   "end": 27.12
+  },
+  {
+   "w": "que",
+   "start": 27.12,
+   "end": 27.36
+  },
+  {
+   "w": "no",
+   "start": 27.36,
+   "end": 27.5
+  },
+  {
+   "w": "estaba",
+   "start": 27.5,
+   "end": 27.76
+  },
+  {
+   "w": "en",
+   "start": 27.76,
+   "end": 27.94
+  },
+  {
+   "w": "la",
+   "start": 27.94,
+   "end": 28.02
+  },
+  {
+   "w": "agenda",
+   "start": 28.02,
+   "end": 28.36
+  },
+  {
+   "w": "queda",
+   "start": 28.36,
+   "end": 29.0
+  },
+  {
+   "w": "expuesto",
+   "start": 29.0,
+   "end": 29.68
+  },
+  {
+   "w": "a",
+   "start": 29.68,
+   "end": 29.92
+  },
+  {
+   "w": "impugnación",
+   "start": 29.92,
+   "end": 30.5
+  },
+  {
+   "w": "y",
+   "start": 30.5,
+   "end": 30.84
+  },
+  {
+   "w": "a",
+   "start": 30.84,
+   "end": 30.92
+  },
+  {
+   "w": "la",
+   "start": 30.92,
+   "end": 31.0
+  },
+  {
+   "w": "observación",
+   "start": 31.0,
+   "end": 31.62
+  },
+  {
+   "w": "ante",
+   "start": 31.62,
+   "end": 31.94
+  },
+  {
+   "w": "registros",
+   "start": 31.94,
+   "end": 32.36
+  },
+  {
+   "w": "públicos.",
+   "start": 32.36,
+   "end": 32.82
+  }
+ ]
+}

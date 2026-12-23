@@ -1,0 +1,669 @@
+{
+ "source": "b4.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 43.8,
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "w": "por",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "w": "falta",
+   "start": 0.6,
+   "end": 0.84
+  },
+  {
+   "w": "de",
+   "start": 0.84,
+   "end": 0.92
+  },
+  {
+   "w": "mantenimiento",
+   "start": 0.92,
+   "end": 1.62
+  },
+  {
+   "w": "se",
+   "start": 1.62,
+   "end": 2.12
+  },
+  {
+   "w": "cae",
+   "start": 2.12,
+   "end": 2.44
+  },
+  {
+   "w": "un",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "w": "pedazo",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "w": "de",
+   "start": 2.86,
+   "end": 2.98
+  },
+  {
+   "w": "la",
+   "start": 2.98,
+   "end": 3.02
+  },
+  {
+   "w": "fachada",
+   "start": 3.02,
+   "end": 3.48
+  },
+  {
+   "w": "del",
+   "start": 3.48,
+   "end": 3.62
+  },
+  {
+   "w": "edificio",
+   "start": 3.62,
+   "end": 4.14
+  },
+  {
+   "w": "y",
+   "start": 4.14,
+   "end": 4.18
+  },
+  {
+   "w": "lastima",
+   "start": 4.18,
+   "end": 4.72
+  },
+  {
+   "w": "a",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "w": "alguien",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "w": "que",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "w": "está",
+   "start": 5.2,
+   "end": 5.3
+  },
+  {
+   "w": "pasando",
+   "start": 5.3,
+   "end": 5.58
+  },
+  {
+   "w": "por",
+   "start": 5.58,
+   "end": 5.78
+  },
+  {
+   "w": "la",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "w": "vereda,",
+   "start": 5.88,
+   "end": 6.26
+  },
+  {
+   "w": "responde",
+   "start": 6.34,
+   "end": 7.24
+  },
+  {
+   "w": "el",
+   "start": 7.24,
+   "end": 7.52
+  },
+  {
+   "w": "dueño",
+   "start": 7.52,
+   "end": 7.74
+  },
+  {
+   "w": "del",
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "w": "edificio,",
+   "start": 7.86,
+   "end": 8.44
+  },
+  {
+   "w": "en",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "w": "este",
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "w": "caso",
+   "start": 8.74,
+   "end": 9.08
+  },
+  {
+   "w": "la",
+   "start": 9.08,
+   "end": 9.24
+  },
+  {
+   "w": "Junta",
+   "start": 9.24,
+   "end": 9.48
+  },
+  {
+   "w": "de",
+   "start": 9.48,
+   "end": 9.56
+  },
+  {
+   "w": "Propietarios.",
+   "start": 9.56,
+   "end": 9.98
+  },
+  {
+   "w": "En",
+   "start": 10.18,
+   "end": 10.32
+  },
+  {
+   "w": "las",
+   "start": 10.32,
+   "end": 10.38
+  },
+  {
+   "w": "áreas",
+   "start": 10.38,
+   "end": 10.54
+  },
+  {
+   "w": "comunes",
+   "start": 10.54,
+   "end": 11.1
+  },
+  {
+   "w": "los",
+   "start": 11.1,
+   "end": 11.24
+  },
+  {
+   "w": "dueños",
+   "start": 11.24,
+   "end": 11.6
+  },
+  {
+   "w": "son",
+   "start": 11.6,
+   "end": 11.82
+  },
+  {
+   "w": "todos",
+   "start": 11.82,
+   "end": 12.18
+  },
+  {
+   "w": "los",
+   "start": 12.18,
+   "end": 12.36
+  },
+  {
+   "w": "propietarios",
+   "start": 12.36,
+   "end": 12.84
+  },
+  {
+   "w": "y",
+   "start": 12.84,
+   "end": 13.28
+  },
+  {
+   "w": "eso",
+   "start": 13.28,
+   "end": 13.68
+  },
+  {
+   "w": "lo",
+   "start": 13.68,
+   "end": 13.92
+  },
+  {
+   "w": "dice",
+   "start": 13.92,
+   "end": 14.16
+  },
+  {
+   "w": "el",
+   "start": 14.16,
+   "end": 14.3
+  },
+  {
+   "w": "Código",
+   "start": 14.3,
+   "end": 14.54
+  },
+  {
+   "w": "Civil.",
+   "start": 14.54,
+   "end": 14.78
+  },
+  {
+   "w": "El",
+   "start": 14.98,
+   "end": 15.14
+  },
+  {
+   "w": "dueño",
+   "start": 15.14,
+   "end": 15.46
+  },
+  {
+   "w": "de",
+   "start": 15.46,
+   "end": 15.54
+  },
+  {
+   "w": "un",
+   "start": 15.54,
+   "end": 15.62
+  },
+  {
+   "w": "edificio",
+   "start": 15.62,
+   "end": 16.0
+  },
+  {
+   "w": "responde",
+   "start": 16.0,
+   "end": 16.5
+  },
+  {
+   "w": "por",
+   "start": 16.5,
+   "end": 16.62
+  },
+  {
+   "w": "el",
+   "start": 16.62,
+   "end": 16.72
+  },
+  {
+   "w": "daño",
+   "start": 16.72,
+   "end": 17.0
+  },
+  {
+   "w": "que",
+   "start": 17.0,
+   "end": 17.14
+  },
+  {
+   "w": "cause",
+   "start": 17.14,
+   "end": 17.46
+  },
+  {
+   "w": "su",
+   "start": 17.46,
+   "end": 17.7
+  },
+  {
+   "w": "caída,",
+   "start": 17.7,
+   "end": 18.08
+  },
+  {
+   "w": "si",
+   "start": 18.12,
+   "end": 18.24
+  },
+  {
+   "w": "viene",
+   "start": 18.24,
+   "end": 18.5
+  },
+  {
+   "w": "de",
+   "start": 18.5,
+   "end": 18.84
+  },
+  {
+   "w": "una",
+   "start": 18.84,
+   "end": 18.98
+  },
+  {
+   "w": "falta",
+   "start": 18.98,
+   "end": 19.26
+  },
+  {
+   "w": "de",
+   "start": 19.26,
+   "end": 19.36
+  },
+  {
+   "w": "conservación",
+   "start": 19.36,
+   "end": 19.9
+  },
+  {
+   "w": "o",
+   "start": 19.9,
+   "end": 20.22
+  },
+  {
+   "w": "de",
+   "start": 20.22,
+   "end": 20.3
+  },
+  {
+   "w": "construcción.",
+   "start": 20.3,
+   "end": 20.94
+  },
+  {
+   "w": "Muros",
+   "start": 21.08,
+   "end": 21.28
+  },
+  {
+   "w": "exteriores,",
+   "start": 21.28,
+   "end": 21.94
+  },
+  {
+   "w": "los",
+   "start": 22.04,
+   "end": 22.26
+  },
+  {
+   "w": "techos,",
+   "start": 22.26,
+   "end": 22.82
+  },
+  {
+   "w": "la",
+   "start": 22.84,
+   "end": 23.24
+  },
+  {
+   "w": "estructura",
+   "start": 23.24,
+   "end": 23.9
+  },
+  {
+   "w": "son",
+   "start": 23.9,
+   "end": 24.14
+  },
+  {
+   "w": "bienes",
+   "start": 24.14,
+   "end": 24.48
+  },
+  {
+   "w": "comunes.",
+   "start": 24.48,
+   "end": 24.88
+  },
+  {
+   "w": "Su",
+   "start": 24.9,
+   "end": 25.02
+  },
+  {
+   "w": "mantenimiento",
+   "start": 25.02,
+   "end": 25.74
+  },
+  {
+   "w": "es",
+   "start": 25.74,
+   "end": 26.04
+  },
+  {
+   "w": "obligatorio",
+   "start": 26.04,
+   "end": 26.58
+  },
+  {
+   "w": "y",
+   "start": 26.58,
+   "end": 26.88
+  },
+  {
+   "w": "se",
+   "start": 26.88,
+   "end": 26.98
+  },
+  {
+   "w": "paga",
+   "start": 26.98,
+   "end": 27.34
+  },
+  {
+   "w": "con",
+   "start": 27.34,
+   "end": 27.5
+  },
+  {
+   "w": "el",
+   "start": 27.5,
+   "end": 27.64
+  },
+  {
+   "w": "gasto",
+   "start": 27.64,
+   "end": 27.9
+  },
+  {
+   "w": "común.",
+   "start": 27.9,
+   "end": 28.08
+  },
+  {
+   "w": "La",
+   "start": 28.32,
+   "end": 28.74
+  },
+  {
+   "w": "defensa",
+   "start": 28.74,
+   "end": 29.16
+  },
+  {
+   "w": "de",
+   "start": 29.16,
+   "end": 29.24
+  },
+  {
+   "w": "la",
+   "start": 29.24,
+   "end": 29.3
+  },
+  {
+   "w": "Junta",
+   "start": 29.3,
+   "end": 29.68
+  },
+  {
+   "w": "frente",
+   "start": 29.68,
+   "end": 29.92
+  },
+  {
+   "w": "a",
+   "start": 29.92,
+   "end": 30.1
+  },
+  {
+   "w": "ese",
+   "start": 30.1,
+   "end": 30.2
+  },
+  {
+   "w": "reclamo",
+   "start": 30.2,
+   "end": 30.7
+  },
+  {
+   "w": "es",
+   "start": 30.7,
+   "end": 30.88
+  },
+  {
+   "w": "demostrar",
+   "start": 30.88,
+   "end": 31.34
+  },
+  {
+   "w": "que",
+   "start": 31.34,
+   "end": 31.48
+  },
+  {
+   "w": "conservó",
+   "start": 31.48,
+   "end": 32.06
+  },
+  {
+   "w": "el",
+   "start": 32.06,
+   "end": 32.1
+  },
+  {
+   "w": "edificio,",
+   "start": 32.1,
+   "end": 32.7
+  },
+  {
+   "w": "contratos",
+   "start": 32.7,
+   "end": 33.42
+  },
+  {
+   "w": "de",
+   "start": 33.42,
+   "end": 33.5
+  },
+  {
+   "w": "mantenimiento,",
+   "start": 33.5,
+   "end": 34.08
+  },
+  {
+   "w": "informes",
+   "start": 34.08,
+   "end": 34.64
+  },
+  {
+   "w": "técnicos,",
+   "start": 34.64,
+   "end": 35.3
+  },
+  {
+   "w": "comprobantes.",
+   "start": 35.34,
+   "end": 36.12
+  },
+  {
+   "w": "Una",
+   "start": 36.24,
+   "end": 36.5
+  },
+  {
+   "w": "fachada",
+   "start": 36.5,
+   "end": 36.9
+  },
+  {
+   "w": "que",
+   "start": 36.9,
+   "end": 37.04
+  },
+  {
+   "w": "lleva",
+   "start": 37.04,
+   "end": 37.18
+  },
+  {
+   "w": "años",
+   "start": 37.18,
+   "end": 37.72
+  },
+  {
+   "w": "de",
+   "start": 37.72,
+   "end": 38.18
+  },
+  {
+   "w": "años",
+   "start": 38.18,
+   "end": 38.46
+  },
+  {
+   "w": "sin",
+   "start": 38.46,
+   "end": 38.88
+  },
+  {
+   "w": "mantenimiento",
+   "start": 38.88,
+   "end": 39.62
+  },
+  {
+   "w": "llega",
+   "start": 39.62,
+   "end": 40.42
+  },
+  {
+   "w": "al",
+   "start": 40.42,
+   "end": 40.56
+  },
+  {
+   "w": "juicio",
+   "start": 40.56,
+   "end": 40.96
+  },
+  {
+   "w": "sin",
+   "start": 40.96,
+   "end": 41.28
+  },
+  {
+   "w": "esa",
+   "start": 41.28,
+   "end": 41.52
+  },
+  {
+   "w": "defensa.",
+   "start": 41.52,
+   "end": 41.96
+  }
+ ]
+}
