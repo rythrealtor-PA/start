@@ -1,5 +1,6 @@
 node_modules/
 out/
 stills/
+work/
 *.mp4
 *.wav

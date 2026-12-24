@@ -1,0 +1,86 @@
+[
+ {
+  "id": "l01",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "stab": 0.45,
+  "text": "Nice house! What's the sewage system?"
+ },
+ {
+  "id": "l02",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "stab": 0.5,
+  "text": "It's a septic system."
+ },
+ {
+  "id": "l03",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "stab": 0.4,
+  "text": "A septic... what's that?"
+ },
+ {
+  "id": "l04",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "stab": 0.5,
+  "text": "All the wastewater from the house goes into an underground tank. Then, the drain field in the backyard distributes the water into the soil."
+ },
+ {
+  "id": "l05",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "stab": 0.3,
+  "text": "In my backyard?!"
+ },
+ {
+  "id": "l06",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "stab": 0.3,
+  "text": "Nope! Nope! Nope!"
+ },
+ {
+  "id": "l07",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "Relax, buddy. Let me explain."
+ },
+ {
+  "id": "l08",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "Everything from the house goes into this tank. The heavy stuff sinks to the bottom. Grease floats on top."
+ },
+ {
+  "id": "l09",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "Bacteria inside the tank break it down. Only the liquid in the middle moves on."
+ },
+ {
+  "id": "l10",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "It flows into pipes with tiny holes, under the grass. That's the drain field. The soil filters it, naturally."
+ },
+ {
+  "id": "l11",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "You just pump the tank every few years. If it's working right, it doesn't smell."
+ },
+ {
+  "id": "l12",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "stab": 0.45,
+  "text": "So the septic separates the waste, and sends only the liquid to the ground, where the soil can clean it... without hurting the soil or smelling bad?"
+ },
+ {
+  "id": "l13",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "Of course."
+ },
+ {
+  "id": "l14",
+  "voice": "XA3P1cj7XJexe6Zq0ATX",
+  "stab": 0.55,
+  "text": "Buying a home with a septic? Comment SEPTIC and I'll tell you what to check."
+ }
+]

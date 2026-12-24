@@ -10,7 +10,7 @@ import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 
 const INK = 0x2B2233;
 export const COL = { soil: '#8A5A3A', soilD: '#6E4429', soilL: '#A26E47', snow: '#F7FAFC', grass: '#6FA85A', concrete: '#A9ACB2', concreteD: '#8C9097', inner: '#BFD9E6',
-  sludge: '#5C3416', water: '#9FD3EA', scum: '#E9C443', pipe: '#F1F1EE', gravel: '#9C9EA3', house: '#C96F4A', houseD: '#A8573A', roof: '#5B4A5E', blue: '#3E8FD8', lid: '#4E9A5A' };
+  sludge: '#704018', water: '#9FD3EA', scum: '#E9C443', pipe: '#F1F1EE', gravel: '#9C9EA3', house: '#C96F4A', houseD: '#A8573A', roof: '#5B4A5E', blue: '#3E8FD8', lid: '#4E9A5A' };
 
 let R, scene, camera, lineMats = [], W = 1080, H = 1920, grad;
 const dyn = {};                                            // animated parts
@@ -100,17 +100,16 @@ export async function init(w = 1080, h = 1920) {
   // contents: sludge (bottom), clear zone (middle), scum (top); heights animated in update()
   const IN = { x0: T.x0 + T.t, x1: T.x1 - T.t, z0: T.z0 + T.t, z1: -.02 };
   dyn.sludge = box(IN.x0, IN.x1, 0, 1, IN.z0, IN.z1, COL.sludge, { lw: 2.4 });
-  dyn.water = box(IN.x0, IN.x1, 0, 1, IN.z0, IN.z1, '#74CBEF', { opacity: .3, depthWrite: false, lw: 2 });
+  dyn.water = box(IN.x0, IN.x1, 0, 1, IN.z0, IN.z1, '#8FD6F5', { opacity: .22, depthWrite: false, lw: 2 });
   dyn.scum = box(IN.x0, IN.x1, 0, 1, IN.z0, IN.z1, COL.scum, { lw: 2.4 });
-  // baffles (T fittings) inside at inlet and outlet
-  cyl([T.x0 + .45, -.62, -.9], [T.x0 + .45, -1.55, -.9], .11, COL.pipe); cyl([T.x1 - .45, -.75, -.9], [T.x1 - .45, -1.45, -.9], .11, COL.pipe);
-  // pipes: house -> tank (inlet), tank -> distribution box -> three laterals
-  cyl([-6, -.62, -.25], [T.x0, -.62, -.25], .12, COL.pipe);
-  dyn.inletFlow = flowDots([[-6, -.62, -.25], [T.x0, -.62, -.25]], '#7A5230', 9);
-  cyl([T.x1, -.75, -.25], [2.05, -.8, -.25], .11, COL.pipe);
-  box(1.75, 2.35, -1.2, -.55, -.75, .1, COL.concrete);                         // distribution box
-  dyn.outFlow = flowDots([[T.x1, -.75, -.25], [2.05, -.8, -.25]], COL.blue, 6);
-  cyl([2.05, -.85, -.6], [2.05, -.85, -3.1], .1, COL.pipe);                    // header along the field
+  // pipes and the two T baffles sit on the cut plane (z = 0) so they are seen cut in half, like everything else
+  const IT = T.x0 + .45, OT = T.x1 - .45;
+  cyl([-6, -.62, 0], [IT, -.62, 0], .12, COL.pipe); cyl([IT, -.5, 0], [IT, -1.45, 0], .12, COL.pipe);                 // inlet + its T
+  cyl([OT, -.62, 0], [OT, -1.5, 0], .12, COL.pipe); cyl([OT, -.75, 0], [2.05, -.8, 0], .11, COL.pipe);               // outlet T + pipe to the field
+  box(1.75, 2.35, -1.2, -.55, -.75, .12, COL.concrete);                                                               // distribution box
+  dyn.inletFlow = flowDots([[-6, -.62, .15], [IT, -.62, .15], [IT, -1.4, .15]], '#7A5230', 12);
+  dyn.outFlow = flowDots([[OT - .9, -1.3, -.6], [OT - .3, -1.45, -.2], [OT, -1.5, .15], [OT, -.75, .15], [2.05, -.8, .14]], COL.blue, 16);
+  cyl([2.05, -.85, 0], [2.05, -.85, -3.1], .1, COL.pipe);                      // header along the field
   const LZ = [-.7, -1.9, -3.1]; dyn.laterals = [];
   for (const z of LZ) {
     // gravel bed
@@ -118,7 +117,7 @@ export async function init(w = 1080, h = 1920) {
     const p = cyl([2.05, -.85, z], [9.3, -.85, z], .1, COL.pipe);
     // holes: dark dots along the underside
     for (let x = 2.6; x < 9.2; x += .45) { const d = new THREE.Mesh(new THREE.CircleGeometry(.035, 10), new THREE.MeshBasicMaterial({ color: 0x2B2233 })); d.position.set(x, -.85, z + .101); scene.add(d); }
-    dyn.laterals.push({ z, flow: flowDots([[2.05, -.85, z], [9.3, -.85, z]], COL.blue, 12) });
+    dyn.laterals.push({ z, flow: flowDots([[2.05, -.85, z + .12], [9.3, -.85, z + .12]], COL.blue, 12) });
   }
   dyn.drips = drips(LZ);
   dyn.bits = bits(T, IN);
@@ -141,8 +140,8 @@ function gravel(x0, x1, y0, y1, z0, z1, seed) {
   scene.add(im); return im;
 }
 function flowDots(seg, col, n) {                             // dots moving along a pipe (shown while that pipe flows)
-  const geo = new THREE.SphereGeometry(.055, 10, 8), im = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: new THREE.Color(col) }), n);
-  im.userData = { seg, n }; im.visible = false; scene.add(im); return im;
+  const geo = new THREE.SphereGeometry(.065, 12, 10), im = new THREE.InstancedMesh(geo, toon(col), n), ol = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: INK, side: THREE.BackSide }), n);
+  im.userData = { seg, n, ol }; im.visible = ol.visible = false; scene.add(im); scene.add(ol); return im;
 }
 function drips(LZ) {
   const n = 90, im = new THREE.InstancedMesh(new THREE.SphereGeometry(.045, 10, 8), toon(COL.blue), n); im.userData = { LZ, n }; im.visible = false; scene.add(im); return im;
@@ -153,7 +152,7 @@ function bits(T, IN) {                                       // brown bits sink,
 }
 function bugs(IN) {
   const tex = eyeSprite(), list = [];
-  for (let i = 0; i < 14; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: true })); s.scale.setScalar(.22); s.visible = false; scene.add(s); list.push(s); }
+  for (let i = 0; i < 12; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: true })); s.scale.setScalar(.3); s.visible = false; s.renderOrder = 5; scene.add(s); list.push(s); }
   return list;
 }
 const H1 = (i, k = 0) => { const n = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return n - Math.floor(n); };
@@ -166,7 +165,10 @@ function update(t, st) {
   const setY = (m, a, b) => { m.scale.y = Math.max(.001, b - a); m.position.y = (a + b) / 2; };
   setY(dyn.sludge, sY0, sY1); setY(dyn.water, sY1, wY1); setY(dyn.scum, wY1, cY1);
   const M = new THREE.Matrix4(), V = new THREE.Vector3();
-  const along = (im, k, speed, phase = 0) => { const { seg: [a, b], n } = im.userData; im.visible = k > .01; if (!im.visible) return; for (let i = 0; i < n; i++) { const u = ((t * speed + i / n + phase) % 1 + 1) % 1; V.set(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u + .02); M.makeScale(k, k, k).setPosition(V); im.setMatrixAt(i, M); } im.instanceMatrix.needsUpdate = true; };
+  const along = (im, k, speed, phase = 0) => { const { seg, n, ol } = im.userData; im.visible = ol.visible = k > .01; if (!im.visible) return;
+    const L = [0]; for (let j = 1; j < seg.length; j++) L.push(L[j - 1] + Math.hypot(seg[j][0] - seg[j - 1][0], seg[j][1] - seg[j - 1][1], seg[j][2] - seg[j - 1][2]));
+    for (let i = 0; i < n; i++) { const u = ((t * speed + i / n + phase) % 1 + 1) % 1, d = u * L[L.length - 1]; let j = 1; while (j < L.length - 1 && L[j] < d) j++; const q = (d - L[j - 1]) / ((L[j] - L[j - 1]) || 1), a = seg[j - 1], b = seg[j];
+      V.set(a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q, a[2] + (b[2] - a[2]) * q); M.makeScale(k, k, k).setPosition(V); im.setMatrixAt(i, M); M.makeScale(k * 1.35, k * 1.35, k * 1.35).setPosition(V); ol.setMatrixAt(i, M); } im.instanceMatrix.needsUpdate = ol.instanceMatrix.needsUpdate = true; };
   along(dyn.inletFlow, st.inflow || 0, .35);
   along(dyn.outFlow, st.outflow || 0, .45);
   dyn.laterals.forEach((L, j) => along(L.flow, st.field || 0, .22, j * .3));
@@ -174,15 +176,15 @@ function update(t, st) {
   const D = dyn.drips, fk = st.field || 0; D.visible = fk > .01;
   if (D.visible) { for (let i = 0; i < D.userData.n; i++) { const z = D.userData.LZ[i % 3], x = 2.6 + Math.floor(i / 3) * .45 % 6.6, ph = (t * .9 + H1(i, 1)) % 1; V.set(2.6 + (i * .37 % 6.6), -.92 - ph * .55, z + (H1(i, 2) - .5) * .2); const s = fk * (1 - ph * .4); M.makeScale(s, s * 1.3, s).setPosition(V); D.setMatrixAt(i, M); } D.instanceMatrix.needsUpdate = true; }
   // sinking bits and floating drops
-  const B = dyn.bits, bk = st.bits || 0; B.a.visible = B.b.visible = bk > .01;
-  if (bk > .01) for (let i = 0; i < B.n; i++) {
+  const B = dyn.bits, ka = st.sink ?? st.bits ?? 0, kb = st.float ?? st.bits ?? 0; B.a.visible = ka > .01; B.b.visible = kb > .01;
+  if (ka > .01 || kb > .01) for (let i = 0; i < B.n; i++) {
     const x = B.IN.x0 + .15 + H1(i, 3) * (B.IN.x1 - B.IN.x0 - .3), z = B.IN.z0 + .2 + H1(i, 4) * (B.IN.z1 - B.IN.z0 - .3), ph = (t * .35 + H1(i, 5)) % 1;
-    V.set(x + Math.sin(t * 2 + i) * .04, lerp(-.8, sY1 + .05, ph), z); M.makeScale(bk, bk, bk).setPosition(V); B.a.setMatrixAt(i, M);
-    V.set(x - .1, lerp(sY1 + .25, wY1 + .02, (t * .3 + H1(i, 6)) % 1), z); M.makeScale(bk, bk, bk).setPosition(V); B.b.setMatrixAt(i, M);
+    V.set(x + Math.sin(t * 2 + i) * .04, lerp(-.8, sY1 + .05, ph), z); M.makeScale(ka, ka, ka).setPosition(V); B.a.setMatrixAt(i, M);
+    V.set(x - .1, lerp(sY1 + .25, wY1 + .02, (t * .3 + H1(i, 6)) % 1), z); M.makeScale(kb, kb, kb).setPosition(V); B.b.setMatrixAt(i, M);
   }
   B.a.instanceMatrix.needsUpdate = B.b.instanceMatrix.needsUpdate = true;
-  dyn.bugs.forEach((s, i) => { const k = st.bugs || 0; s.visible = k > .01; if (!s.visible) return; const x = -2.85 + H1(i, 7) * 2.9, y = lerp(sY0 + .05, wY1 - .12, H1(i, 8)), z = -1.5 + H1(i, 9) * 1.3;
-    s.position.set(x + Math.sin(t * 3 + i) * .07, y + Math.sin(t * 4.2 + i * 2) * .05, z); s.material.rotation = Math.sin(t * 5 + i) * .25; s.scale.setScalar(.24 * k * (1 + .08 * Math.sin(t * 9 + i))); });
+  dyn.bugs.forEach((s, i) => { const k = st.bugs || 0; s.visible = k > .01; if (!s.visible) return; const x = -2.75 + H1(i, 7) * 2.5, y = lerp(sY1 + .12, wY1 - .14, H1(i, 8)), z = -1.2 + H1(i, 9) * .95;
+    s.position.set(x + Math.sin(t * 3 + i) * .07, y + Math.sin(t * 4.2 + i * 2) * .05, z); s.material.rotation = Math.sin(t * 5 + i) * .25; s.scale.setScalar(.32 * k * (1 + .08 * Math.sin(t * 9 + i))); });
 }
 const lerp = (a, b, k) => a + (b - a) * k;
 
@@ -197,3 +199,6 @@ export function render3d(g, t, cam, st = {}, drawBoard) {
   R.render(scene, camera);
   g.drawImage(R.domElement, 0, 0);
 }
+
+// world -> screen (after a render3d call), for 2D labels
+export function project(p) { const v = new THREE.Vector3(...p).project(camera); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H, v.z]; }
