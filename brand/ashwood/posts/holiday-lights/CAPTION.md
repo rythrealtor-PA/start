@@ -11,15 +11,14 @@
 4. Olde Time Christmas in Jim Thorpe
 5. Why Locals Love the Holidays Here
 
-**Video:** `video/holiday-lights.mp4` (27 s, 9:16 1080×1920 reel, hard cuts). Each slide is shown at full width with a blurred copy above and below, clear of the TikTok/IG top bar, caption and buttons.
+**Video:** `video/holiday-lights.mp4` (19.5 s, 9:16 1080×1920 reel, hard cuts), made from the edited Canva design (4 slides). Each 4:5 slide sits at 90% size on a blurred copy of itself, clear of the TikTok/IG top bar, caption and buttons. Seconds per slide follow the amount of text: about 0.8 s to see the photos plus 3.5 words per second.
 
 | Slide | Seconds | Why |
 |---|---|---|
-| 1 Cover | 4 | Title only (hook) |
-| 2 Stroudsburg | 6 | 2 photos and 4 lines of labels |
-| 3 Nay Aug Park | 6 | 2 photos and 4 lines of labels |
-| 4 Jim Thorpe | 5 | 2 photos, short label |
-| 5 Why Locals Love | 6 | Most text |
+| 1 Cover | 4 | 11 words |
+| 2 Stroudsburg | 6 | 18 words + photo |
+| 3 Nay Aug Park | 6 | 18 words + photo |
+| 4 Jim Thorpe | 3.5 | 8 words + photo |
 
 **Sound & motion (built into the video):** sparkle on the first frame, a build-up under the cover, a whoosh + boom on the first cut, whooshes on the other cuts and a soft ding on the last slide. The cover slowly zooms in and each slide settles in with a small zoom. All sounds are made from scratch (no copyright). Add your music in the app and keep the original sound at about 50–70%.
 

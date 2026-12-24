@@ -11,15 +11,15 @@
 4. Snow Night: fireplace dinner and falling snow
 5. Why Locals Love Snow Days Here
 
-**Video:** `video/snow-day.mp4` (25 s, 9:16 1080×1920 reel, hard cuts). Each slide is shown at full width with a blurred copy above and below, clear of the TikTok/IG top bar, caption and buttons. The post ends on the "Comment" / "Why Locals Love" slide (no contact slide), so the brokerage, office phone and Equal Housing Opportunity line is in the caption.
+**Video:** `video/snow-day.mp4` (28.5 s, 9:16 1080×1920 reel, hard cuts), made from the edited Canva design. Each 4:5 slide sits at 90% size on a blurred copy of itself, clear of the TikTok/IG top bar, caption and buttons. Seconds per slide follow the amount of text: about 0.8 s to see the photos plus 3.5 words per second. The post ends on the "Why Locals Love" slide (no contact slide), so the brokerage, office phone and Equal Housing Opportunity line is in the caption.
 
 | Slide | Seconds | Why |
 |---|---|---|
-| 1 Cover | 4 | Title only (hook) |
-| 2 Morning | 5 | 2 photos, 4 short lines |
-| 3 Afternoon | 5 | 2 photos, 4 short lines |
-| 4 Night | 5 | 2 photos, 4 short lines |
-| 5 Why Locals Love | 6 | Most text |
+| 1 Cover | 4 | 10 words |
+| 2 Morning | 5.5 | 16 words + 2 photos |
+| 3 Afternoon | 5 | 13 words + 2 photos |
+| 4 Night | 4.5 | 12 words + 2 photos |
+| 5 Why Locals Love | 9.5 | 30 words |
 
 **Sound & motion (built into the video):** sparkle on the first frame, a build-up under the cover, a whoosh + boom on the first cut, whooshes on the other cuts and a soft ding on the last slide. The cover slowly zooms in and each slide settles in with a small zoom. All sounds are made from scratch (no copyright). Add your music in the app and keep the original sound at about 50–70%.
 
