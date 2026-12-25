@@ -275,14 +275,20 @@ export function penPose(pen, t, cam) {
   const S = pen.segs, parkAt = tt => cam.toWorld(pen.park[0], pen.park[1], tt);
   if (!S.length) return null;
   let i = S.findIndex(s => s.t1 >= t);
-  if (i >= 0 && t >= S[i].t0) { const s = S[i].s, p = s.at(s.prog(t) * s.len); return { x: p[0], y: p[1], lift: 0, on: true }; }
+  if (i >= 0 && t >= S[i].t0) { const s = S[i].s, p = s.at(s.prog(t) * s.len); return { x: p[0], y: p[1], lift: 0, on: true, col: s.color }; }
   const a = i < 0 ? S[S.length - 1] : (i > 0 ? S[i - 1] : null), b = i < 0 ? null : S[i];
   const IN = .42, OUT = .38;
   const gap = a && b ? b.t0 - a.t1 : 1e9;
-  if (a && b && gap < .75) {                        // hop between strokes
+  if (a && b && gap < .9) {                         // hop between strokes
     const u = clamp((t - a.t1) / gap), e = u * u * (3 - 2 * u), [ax, ay] = a.s.end, [bx, by] = b.s.start;
     const hop = Math.min(1, Math.hypot(bx - ax, by - ay) / 220 + .25);
-    return { x: lerp(ax, bx, e), y: lerp(ay, by, e), lift: Math.sin(Math.PI * u) * hop, on: false };
+    return { x: lerp(ax, bx, e), y: lerp(ay, by, e), lift: Math.sin(Math.PI * u) * hop, on: false, col: (u < .5 ? a : b).s.color };
+  }
+  if (a && b && pen.rest && gap < (pen.hold ?? 0)) {  // a pause: rest at the side of the frame instead of leaving it
+    const go = Math.min(.5, gap * .35), back = Math.min(.5, gap * .35), [rx, ry] = cam.toWorld(pen.rest[0], pen.rest[1], t), z = cam.at(t).z;
+    if (t - a.t1 < go) { const u = (t - a.t1) / go, e = u * u * (3 - 2 * u), [ax, ay] = a.s.end; return { x: lerp(ax, rx, e), y: lerp(ay, ry, e), lift: Math.min(1, u * 2), on: false, col: a.s.color }; }
+    if (b.t0 - t < back) { const u = 1 - (b.t0 - t) / back, e = u * u * (3 - 2 * u), [bx, by] = b.s.start; return { x: lerp(rx, bx, e), y: lerp(ry, by, e), lift: Math.min(1, (1 - u) * 2), on: false, col: b.s.color }; }
+    return { x: rx, y: ry + Math.sin(t * 2.2) * 3 / z, lift: 1, on: false, col: a.s.color };
   }
   if (a && t - a.t1 < OUT) {                        // leave toward park
     const u = (t - a.t1) / OUT, e = u * u, [ax, ay] = a.s.end, [px, py] = parkAt(t);
@@ -442,7 +448,7 @@ export function drawMarker(ctx, pen, pose, c, t) {
   ctx.beginPath(); ctx.roundRect(4 * z, -L * .06, L, L * .12, L * .05); ctx.fill(); ctx.restore();
   ctx.save(); ctx.translate(sx - up * .15, sy - up); ctx.rotate(ang); const s = L / 430; ctx.scale(s, s);
   // nib (felt bullet), collar, barrel, band, end cap
-  ctx.fillStyle = pen.color; ctx.beginPath(); ctx.moveTo(-2, -5); ctx.quadraticCurveTo(-8, 0, -2, 5); ctx.lineTo(20, 9); ctx.lineTo(20, -9); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = pose.col || pen.color; ctx.beginPath(); ctx.moveTo(-2, -5); ctx.quadraticCurveTo(-8, 0, -2, 5); ctx.lineTo(20, 9); ctx.lineTo(20, -9); ctx.closePath(); ctx.fill();
   const col = ctx.createLinearGradient(0, -22, 0, 22); col.addColorStop(0, '#dfe2e6'); col.addColorStop(.35, '#ffffff'); col.addColorStop(1, '#8b9099');
   ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(20, -10); ctx.lineTo(50, -24); ctx.lineTo(50, 24); ctx.lineTo(20, 10); ctx.closePath(); ctx.fill();
   const bar = ctx.createLinearGradient(0, -26, 0, 26); bar.addColorStop(0, '#e6e8eb'); bar.addColorStop(.3, '#ffffff'); bar.addColorStop(.62, '#e9ebee'); bar.addColorStop(1, '#9ea3ab');

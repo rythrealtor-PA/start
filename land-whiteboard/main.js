@@ -5,4 +5,4 @@ const mod = await import('./film.js');
 await document.fonts.load('46px AD');
 const F = await mod.build();
 const ctx = document.getElementById('c').getContext('2d');
-window.DUR = F.dur; window.render = t => F.render(ctx, t); window.READY = true;
+window.DUR = F.dur; window.STARTS = F.starts; window.render = t => F.render(ctx, t); window.READY = true;
