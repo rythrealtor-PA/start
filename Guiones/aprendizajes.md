@@ -17,3 +17,4 @@
 - 2026-12-14: SIEMPRE en inglés: guiones, visuales/escenas, prompts, notas, sugerencias y la respuesta en el chat. Sin traducción al español.
 - 2026-12-14: Visuales para IA básica: descripciones literales y simples (qué hay, dónde, colores, qué se mueve), nada cinematográfico; repetir la descripción base de la casa/estilo en cada prompt; imágenes sin texto (el texto se agrega en edición).
 - 2026-12-20: Formato favorito talking head: 'Un amigo me preguntó…' → 'don't worry' → 3 preguntas que yo haría → a quién preguntarle → CTA. Natural, cara a cara, contenido de valor. Ideas en Guiones/ideas-amigo-pregunta.md.
+- 2026-12-27: El usuario rechazó ideas genéricas de autopromoción ('mi promesa', 'por qué fundé Ashwood', 'agente vs broker'). Quiere videos que DEMUESTREN su habilidad en casas, listings, contratos y números reales: reacciones a listings, comparaciones, inspecciones, estrategia de oferta, deal breakdowns.
