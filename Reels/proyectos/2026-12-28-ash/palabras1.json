@@ -1,0 +1,609 @@
+{
+ "source": "b1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "en",
+ "duration": 37.521995,
+ "words": [
+  {
+   "w": "Your",
+   "start": 0.0,
+   "end": 0.02
+  },
+  {
+   "w": "appraisal",
+   "start": 0.02,
+   "end": 0.6
+  },
+  {
+   "w": "came",
+   "start": 0.6,
+   "end": 0.82
+  },
+  {
+   "w": "in",
+   "start": 0.82,
+   "end": 1.04
+  },
+  {
+   "w": "low,",
+   "start": 1.04,
+   "end": 1.26
+  },
+  {
+   "w": "don't",
+   "start": 1.42,
+   "end": 1.96
+  },
+  {
+   "w": "panic,",
+   "start": 1.96,
+   "end": 2.22
+  },
+  {
+   "w": "you",
+   "start": 2.42,
+   "end": 2.58
+  },
+  {
+   "w": "have",
+   "start": 2.58,
+   "end": 2.76
+  },
+  {
+   "w": "options.",
+   "start": 2.76,
+   "end": 3.1
+  },
+  {
+   "w": "So",
+   "start": 3.44,
+   "end": 3.84
+  },
+  {
+   "w": "let's",
+   "start": 3.84,
+   "end": 4.08
+  },
+  {
+   "w": "say",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "w": "you",
+   "start": 4.24,
+   "end": 4.42
+  },
+  {
+   "w": "offer",
+   "start": 4.42,
+   "end": 4.76
+  },
+  {
+   "w": "$200",
+   "start": 4.76,
+   "end": 5.2
+  },
+  {
+   "w": ",000",
+   "start": 5.2,
+   "end": 5.76
+  },
+  {
+   "w": "and",
+   "start": 5.76,
+   "end": 5.9
+  },
+  {
+   "w": "the",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "w": "appraisal",
+   "start": 6.04,
+   "end": 6.4
+  },
+  {
+   "w": "says",
+   "start": 6.4,
+   "end": 6.6
+  },
+  {
+   "w": "that",
+   "start": 6.6,
+   "end": 6.82
+  },
+  {
+   "w": "the",
+   "start": 6.82,
+   "end": 6.94
+  },
+  {
+   "w": "house",
+   "start": 6.94,
+   "end": 7.16
+  },
+  {
+   "w": "is",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "w": "worth",
+   "start": 7.32,
+   "end": 7.54
+  },
+  {
+   "w": "$290",
+   "start": 7.54,
+   "end": 8.36
+  },
+  {
+   "w": ",000.",
+   "start": 8.36,
+   "end": 8.96
+  },
+  {
+   "w": "The",
+   "start": 9.08,
+   "end": 9.16
+  },
+  {
+   "w": "bank",
+   "start": 9.16,
+   "end": 9.42
+  },
+  {
+   "w": "will",
+   "start": 9.42,
+   "end": 9.68
+  },
+  {
+   "w": "only",
+   "start": 9.68,
+   "end": 10.02
+  },
+  {
+   "w": "lend",
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "w": "based",
+   "start": 10.32,
+   "end": 10.7
+  },
+  {
+   "w": "on",
+   "start": 10.7,
+   "end": 11.04
+  },
+  {
+   "w": "the",
+   "start": 11.04,
+   "end": 11.26
+  },
+  {
+   "w": "lower",
+   "start": 11.26,
+   "end": 11.56
+  },
+  {
+   "w": "number.",
+   "start": 11.56,
+   "end": 11.9
+  },
+  {
+   "w": "So",
+   "start": 12.12,
+   "end": 12.5
+  },
+  {
+   "w": "now",
+   "start": 12.5,
+   "end": 12.68
+  },
+  {
+   "w": "what?",
+   "start": 12.68,
+   "end": 12.88
+  },
+  {
+   "w": "Option",
+   "start": 13.06,
+   "end": 13.4
+  },
+  {
+   "w": "one,",
+   "start": 13.4,
+   "end": 13.76
+  },
+  {
+   "w": "the",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "w": "seller",
+   "start": 13.98,
+   "end": 14.22
+  },
+  {
+   "w": "lowers",
+   "start": 14.22,
+   "end": 14.68
+  },
+  {
+   "w": "the",
+   "start": 14.68,
+   "end": 14.84
+  },
+  {
+   "w": "price",
+   "start": 14.84,
+   "end": 15.14
+  },
+  {
+   "w": "for",
+   "start": 15.14,
+   "end": 15.8
+  },
+  {
+   "w": "the",
+   "start": 15.8,
+   "end": 16.0
+  },
+  {
+   "w": "appraisal",
+   "start": 16.0,
+   "end": 16.42
+  },
+  {
+   "w": "value,",
+   "start": 16.42,
+   "end": 16.72
+  },
+  {
+   "w": "which",
+   "start": 16.9,
+   "end": 17.28
+  },
+  {
+   "w": "is",
+   "start": 17.28,
+   "end": 17.42
+  },
+  {
+   "w": "very",
+   "start": 17.42,
+   "end": 17.84
+  },
+  {
+   "w": "common.",
+   "start": 17.84,
+   "end": 18.28
+  },
+  {
+   "w": "Option",
+   "start": 18.44,
+   "end": 18.64
+  },
+  {
+   "w": "two,",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "w": "you",
+   "start": 19.0,
+   "end": 19.1
+  },
+  {
+   "w": "pay",
+   "start": 19.1,
+   "end": 19.3
+  },
+  {
+   "w": "the",
+   "start": 19.3,
+   "end": 19.44
+  },
+  {
+   "w": "difference",
+   "start": 19.44,
+   "end": 19.72
+  },
+  {
+   "w": "in",
+   "start": 19.72,
+   "end": 20.16
+  },
+  {
+   "w": "cash.",
+   "start": 20.16,
+   "end": 20.46
+  },
+  {
+   "w": "In",
+   "start": 20.6,
+   "end": 21.04
+  },
+  {
+   "w": "this",
+   "start": 21.04,
+   "end": 21.28
+  },
+  {
+   "w": "case,",
+   "start": 21.28,
+   "end": 21.7
+  },
+  {
+   "w": "it's",
+   "start": 21.7,
+   "end": 22.0
+  },
+  {
+   "w": "$10",
+   "start": 22.0,
+   "end": 22.18
+  },
+  {
+   "w": ",000",
+   "start": 22.18,
+   "end": 22.7
+  },
+  {
+   "w": "in",
+   "start": 22.7,
+   "end": 23.2
+  },
+  {
+   "w": "cash,",
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "w": "apart",
+   "start": 23.66,
+   "end": 23.94
+  },
+  {
+   "w": "from",
+   "start": 23.94,
+   "end": 24.28
+  },
+  {
+   "w": "the",
+   "start": 24.28,
+   "end": 24.46
+  },
+  {
+   "w": "closing",
+   "start": 24.46,
+   "end": 24.7
+  },
+  {
+   "w": "cost",
+   "start": 24.7,
+   "end": 25.02
+  },
+  {
+   "w": "and",
+   "start": 25.02,
+   "end": 25.34
+  },
+  {
+   "w": "the",
+   "start": 25.34,
+   "end": 25.46
+  },
+  {
+   "w": "down",
+   "start": 25.46,
+   "end": 25.62
+  },
+  {
+   "w": "payment",
+   "start": 25.62,
+   "end": 25.9
+  },
+  {
+   "w": "of",
+   "start": 25.9,
+   "end": 26.28
+  },
+  {
+   "w": "the",
+   "start": 26.28,
+   "end": 26.42
+  },
+  {
+   "w": "mortgage.",
+   "start": 26.42,
+   "end": 26.74
+  },
+  {
+   "w": "Option",
+   "start": 27.02,
+   "end": 27.46
+  },
+  {
+   "w": "three,",
+   "start": 27.46,
+   "end": 27.82
+  },
+  {
+   "w": "you",
+   "start": 27.92,
+   "end": 28.1
+  },
+  {
+   "w": "met",
+   "start": 28.1,
+   "end": 28.34
+  },
+  {
+   "w": "in",
+   "start": 28.34,
+   "end": 28.56
+  },
+  {
+   "w": "the",
+   "start": 28.56,
+   "end": 28.68
+  },
+  {
+   "w": "middle.",
+   "start": 28.68,
+   "end": 28.9
+  },
+  {
+   "w": "And",
+   "start": 28.9,
+   "end": 29.12
+  },
+  {
+   "w": "if",
+   "start": 29.12,
+   "end": 29.3
+  },
+  {
+   "w": "your",
+   "start": 29.3,
+   "end": 29.44
+  },
+  {
+   "w": "contract",
+   "start": 29.44,
+   "end": 29.9
+  },
+  {
+   "w": "has",
+   "start": 29.9,
+   "end": 30.18
+  },
+  {
+   "w": "an",
+   "start": 30.18,
+   "end": 30.32
+  },
+  {
+   "w": "appraisal",
+   "start": 30.32,
+   "end": 30.82
+  },
+  {
+   "w": "contingency,",
+   "start": 30.82,
+   "end": 31.52
+  },
+  {
+   "w": "you",
+   "start": 31.62,
+   "end": 32.0
+  },
+  {
+   "w": "can",
+   "start": 32.0,
+   "end": 32.18
+  },
+  {
+   "w": "walk",
+   "start": 32.18,
+   "end": 32.4
+  },
+  {
+   "w": "away",
+   "start": 32.4,
+   "end": 32.7
+  },
+  {
+   "w": "and",
+   "start": 32.7,
+   "end": 32.92
+  },
+  {
+   "w": "keep",
+   "start": 32.92,
+   "end": 33.08
+  },
+  {
+   "w": "your",
+   "start": 33.08,
+   "end": 33.24
+  },
+  {
+   "w": "earnest",
+   "start": 33.24,
+   "end": 33.5
+  },
+  {
+   "w": "money.",
+   "start": 33.5,
+   "end": 33.76
+  },
+  {
+   "w": "And",
+   "start": 33.9,
+   "end": 34.06
+  },
+  {
+   "w": "that's",
+   "start": 34.06,
+   "end": 34.3
+  },
+  {
+   "w": "exactly",
+   "start": 34.3,
+   "end": 34.64
+  },
+  {
+   "w": "why",
+   "start": 34.64,
+   "end": 35.02
+  },
+  {
+   "w": "I",
+   "start": 35.02,
+   "end": 35.16
+  },
+  {
+   "w": "always",
+   "start": 35.16,
+   "end": 35.56
+  },
+  {
+   "w": "look",
+   "start": 35.56,
+   "end": 35.98
+  },
+  {
+   "w": "at",
+   "start": 35.98,
+   "end": 36.14
+  },
+  {
+   "w": "that",
+   "start": 36.14,
+   "end": 36.28
+  },
+  {
+   "w": "before",
+   "start": 36.28,
+   "end": 36.58
+  },
+  {
+   "w": "you",
+   "start": 36.58,
+   "end": 36.92
+  },
+  {
+   "w": "sign.",
+   "start": 36.92,
+   "end": 37.18
+  }
+ ]
+}
