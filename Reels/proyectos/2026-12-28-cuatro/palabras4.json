@@ -1,0 +1,779 @@
+{
+ "source": "b4.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 53.033991,
+ "words": [
+  {
+   "w": "¿Qué",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "pasa",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "w": "si",
+   "start": 0.28,
+   "end": 0.48
+  },
+  {
+   "w": "firmas",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "w": "que",
+   "start": 0.86,
+   "end": 0.96
+  },
+  {
+   "w": "aceptas",
+   "start": 0.96,
+   "end": 1.4
+  },
+  {
+   "w": "el",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "w": "reglamento",
+   "start": 1.52,
+   "end": 1.84
+  },
+  {
+   "w": "interno",
+   "start": 1.84,
+   "end": 2.36
+  },
+  {
+   "w": "de",
+   "start": 2.36,
+   "end": 2.44
+  },
+  {
+   "w": "tu",
+   "start": 2.44,
+   "end": 2.5
+  },
+  {
+   "w": "edificio",
+   "start": 2.5,
+   "end": 3.06
+  },
+  {
+   "w": "y",
+   "start": 3.06,
+   "end": 3.22
+  },
+  {
+   "w": "nadie",
+   "start": 3.22,
+   "end": 3.64
+  },
+  {
+   "w": "te",
+   "start": 3.64,
+   "end": 3.98
+  },
+  {
+   "w": "lo",
+   "start": 3.98,
+   "end": 4.12
+  },
+  {
+   "w": "muestra?",
+   "start": 4.12,
+   "end": 4.44
+  },
+  {
+   "w": "En",
+   "start": 4.62,
+   "end": 4.84
+  },
+  {
+   "w": "muchos",
+   "start": 4.84,
+   "end": 5.02
+  },
+  {
+   "w": "contratos",
+   "start": 5.02,
+   "end": 5.56
+  },
+  {
+   "w": "lo",
+   "start": 5.56,
+   "end": 5.86
+  },
+  {
+   "w": "aceptas",
+   "start": 5.86,
+   "end": 6.4
+  },
+  {
+   "w": "antes",
+   "start": 6.4,
+   "end": 6.8
+  },
+  {
+   "w": "de",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "que",
+   "start": 6.96,
+   "end": 7.06
+  },
+  {
+   "w": "exista.",
+   "start": 7.06,
+   "end": 7.5
+  },
+  {
+   "w": "En",
+   "start": 7.54,
+   "end": 7.64
+  },
+  {
+   "w": "una",
+   "start": 7.64,
+   "end": 7.82
+  },
+  {
+   "w": "compra",
+   "start": 7.82,
+   "end": 8.12
+  },
+  {
+   "w": "-venta",
+   "start": 8.12,
+   "end": 8.38
+  },
+  {
+   "w": "que",
+   "start": 8.38,
+   "end": 8.48
+  },
+  {
+   "w": "leí,",
+   "start": 8.48,
+   "end": 8.74
+  },
+  {
+   "w": "el",
+   "start": 8.78,
+   "end": 9.0
+  },
+  {
+   "w": "comprador",
+   "start": 9.0,
+   "end": 9.52
+  },
+  {
+   "w": "declara",
+   "start": 9.52,
+   "end": 10.18
+  },
+  {
+   "w": "que",
+   "start": 10.18,
+   "end": 10.28
+  },
+  {
+   "w": "aceptará",
+   "start": 10.28,
+   "end": 10.76
+  },
+  {
+   "w": "el",
+   "start": 10.76,
+   "end": 11.02
+  },
+  {
+   "w": "reglamento",
+   "start": 11.02,
+   "end": 11.36
+  },
+  {
+   "w": "interno",
+   "start": 11.36,
+   "end": 11.86
+  },
+  {
+   "w": "del",
+   "start": 11.86,
+   "end": 11.96
+  },
+  {
+   "w": "edificio",
+   "start": 11.96,
+   "end": 12.62
+  },
+  {
+   "w": "que",
+   "start": 12.62,
+   "end": 12.7
+  },
+  {
+   "w": "oportunamente",
+   "start": 12.7,
+   "end": 13.48
+  },
+  {
+   "w": "se",
+   "start": 13.48,
+   "end": 13.76
+  },
+  {
+   "w": "otorgará.",
+   "start": 13.76,
+   "end": 14.28
+  },
+  {
+   "w": "Ahora,",
+   "start": 14.3,
+   "end": 14.66
+  },
+  {
+   "w": "llévalo",
+   "start": 14.8,
+   "end": 15.58
+  },
+  {
+   "w": "a",
+   "start": 15.58,
+   "end": 15.66
+  },
+  {
+   "w": "tu",
+   "start": 15.66,
+   "end": 15.76
+  },
+  {
+   "w": "caso.",
+   "start": 15.76,
+   "end": 16.02
+  },
+  {
+   "w": "Este",
+   "start": 16.18,
+   "end": 16.4
+  },
+  {
+   "w": "reglamento",
+   "start": 16.4,
+   "end": 16.9
+  },
+  {
+   "w": "decide",
+   "start": 16.9,
+   "end": 17.28
+  },
+  {
+   "w": "cuánto",
+   "start": 17.28,
+   "end": 18.0
+  },
+  {
+   "w": "pagas",
+   "start": 18.0,
+   "end": 18.28
+  },
+  {
+   "w": "de",
+   "start": 18.28,
+   "end": 18.32
+  },
+  {
+   "w": "mantenimiento,",
+   "start": 18.32,
+   "end": 19.02
+  },
+  {
+   "w": "qué",
+   "start": 19.16,
+   "end": 19.4
+  },
+  {
+   "w": "son",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "w": "áreas",
+   "start": 19.6,
+   "end": 19.8
+  },
+  {
+   "w": "comunes",
+   "start": 19.8,
+   "end": 20.44
+  },
+  {
+   "w": "y",
+   "start": 20.44,
+   "end": 20.56
+  },
+  {
+   "w": "cuáles",
+   "start": 20.56,
+   "end": 21.02
+  },
+  {
+   "w": "se",
+   "start": 21.02,
+   "end": 21.24
+  },
+  {
+   "w": "quedan",
+   "start": 21.24,
+   "end": 21.56
+  },
+  {
+   "w": "con",
+   "start": 21.56,
+   "end": 21.68
+  },
+  {
+   "w": "inmobiliaria.",
+   "start": 21.68,
+   "end": 22.28
+  },
+  {
+   "w": "Decide",
+   "start": 22.36,
+   "end": 22.84
+  },
+  {
+   "w": "si",
+   "start": 22.84,
+   "end": 23.1
+  },
+  {
+   "w": "la",
+   "start": 23.1,
+   "end": 23.26
+  },
+  {
+   "w": "azotea,",
+   "start": 23.26,
+   "end": 23.74
+  },
+  {
+   "w": "los",
+   "start": 23.74,
+   "end": 23.86
+  },
+  {
+   "w": "aires",
+   "start": 23.86,
+   "end": 24.24
+  },
+  {
+   "w": "o",
+   "start": 24.24,
+   "end": 24.42
+  },
+  {
+   "w": "los",
+   "start": 24.42,
+   "end": 24.58
+  },
+  {
+   "w": "depósitos",
+   "start": 24.58,
+   "end": 25.18
+  },
+  {
+   "w": "sobrantes",
+   "start": 25.18,
+   "end": 25.68
+  },
+  {
+   "w": "siguen",
+   "start": 25.68,
+   "end": 26.48
+  },
+  {
+   "w": "siendo",
+   "start": 26.48,
+   "end": 26.74
+  },
+  {
+   "w": "de",
+   "start": 26.74,
+   "end": 26.9
+  },
+  {
+   "w": "la",
+   "start": 26.9,
+   "end": 26.96
+  },
+  {
+   "w": "empresa",
+   "start": 26.96,
+   "end": 27.26
+  },
+  {
+   "w": "para",
+   "start": 27.26,
+   "end": 27.7
+  },
+  {
+   "w": "vender",
+   "start": 27.7,
+   "end": 27.98
+  },
+  {
+   "w": "después.",
+   "start": 27.98,
+   "end": 28.28
+  },
+  {
+   "w": "Después,",
+   "start": 28.28,
+   "end": 28.42
+  },
+  {
+   "w": "decide",
+   "start": 28.48,
+   "end": 28.9
+  },
+  {
+   "w": "si",
+   "start": 28.9,
+   "end": 29.3
+  },
+  {
+   "w": "las",
+   "start": 29.3,
+   "end": 29.48
+  },
+  {
+   "w": "mascotas",
+   "start": 29.48,
+   "end": 30.02
+  },
+  {
+   "w": "o",
+   "start": 30.02,
+   "end": 30.1
+  },
+  {
+   "w": "el",
+   "start": 30.1,
+   "end": 30.22
+  },
+  {
+   "w": "alquiler",
+   "start": 30.22,
+   "end": 30.58
+  },
+  {
+   "w": "por",
+   "start": 30.58,
+   "end": 30.72
+  },
+  {
+   "w": "días",
+   "start": 30.72,
+   "end": 31.0
+  },
+  {
+   "w": "estarán",
+   "start": 31.0,
+   "end": 31.42
+  },
+  {
+   "w": "permitidos",
+   "start": 31.42,
+   "end": 31.96
+  },
+  {
+   "w": "y",
+   "start": 31.96,
+   "end": 32.12
+  },
+  {
+   "w": "lo",
+   "start": 32.12,
+   "end": 32.26
+  },
+  {
+   "w": "redacta",
+   "start": 32.26,
+   "end": 32.78
+  },
+  {
+   "w": "la",
+   "start": 32.78,
+   "end": 32.96
+  },
+  {
+   "w": "inmobiliaria,",
+   "start": 32.96,
+   "end": 33.62
+  },
+  {
+   "w": "cuando",
+   "start": 33.62,
+   "end": 34.04
+  },
+  {
+   "w": "todavía",
+   "start": 34.04,
+   "end": 34.44
+  },
+  {
+   "w": "es",
+   "start": 34.44,
+   "end": 34.84
+  },
+  {
+   "w": "dueña",
+   "start": 34.84,
+   "end": 35.22
+  },
+  {
+   "w": "de",
+   "start": 35.22,
+   "end": 35.44
+  },
+  {
+   "w": "todo.",
+   "start": 35.44,
+   "end": 35.66
+  },
+  {
+   "w": "Cambiarlo",
+   "start": 35.82,
+   "end": 36.32
+  },
+  {
+   "w": "después",
+   "start": 36.32,
+   "end": 36.62
+  },
+  {
+   "w": "exige",
+   "start": 36.62,
+   "end": 37.38
+  },
+  {
+   "w": "juntar",
+   "start": 37.38,
+   "end": 37.96
+  },
+  {
+   "w": "a",
+   "start": 37.96,
+   "end": 38.2
+  },
+  {
+   "w": "los",
+   "start": 38.2,
+   "end": 38.34
+  },
+  {
+   "w": "propietarios",
+   "start": 38.34,
+   "end": 39.0
+  },
+  {
+   "w": "y",
+   "start": 39.0,
+   "end": 39.16
+  },
+  {
+   "w": "alcanzar",
+   "start": 39.16,
+   "end": 39.72
+  },
+  {
+   "w": "la",
+   "start": 39.72,
+   "end": 39.78
+  },
+  {
+   "w": "mayoría",
+   "start": 39.78,
+   "end": 40.0
+  },
+  {
+   "w": "que",
+   "start": 40.0,
+   "end": 40.28
+  },
+  {
+   "w": "fija",
+   "start": 40.28,
+   "end": 40.66
+  },
+  {
+   "w": "la",
+   "start": 40.66,
+   "end": 40.76
+  },
+  {
+   "w": "ley",
+   "start": 40.76,
+   "end": 40.98
+  },
+  {
+   "w": "o",
+   "start": 40.98,
+   "end": 41.42
+  },
+  {
+   "w": "el",
+   "start": 41.42,
+   "end": 41.6
+  },
+  {
+   "w": "propio",
+   "start": 41.6,
+   "end": 41.76
+  },
+  {
+   "w": "reglamento.",
+   "start": 41.76,
+   "end": 42.32
+  },
+  {
+   "w": "La",
+   "start": 42.44,
+   "end": 42.7
+  },
+  {
+   "w": "firma",
+   "start": 42.7,
+   "end": 43.1
+  },
+  {
+   "w": "de",
+   "start": 43.1,
+   "end": 43.14
+  },
+  {
+   "w": "la",
+   "start": 43.14,
+   "end": 43.2
+  },
+  {
+   "w": "compra",
+   "start": 43.2,
+   "end": 43.48
+  },
+  {
+   "w": "-venta",
+   "start": 43.48,
+   "end": 43.9
+  },
+  {
+   "w": "ya",
+   "start": 43.9,
+   "end": 44.14
+  },
+  {
+   "w": "es",
+   "start": 44.14,
+   "end": 44.38
+  },
+  {
+   "w": "tu",
+   "start": 44.38,
+   "end": 44.52
+  },
+  {
+   "w": "aceptación.",
+   "start": 44.52,
+   "end": 45.04
+  },
+  {
+   "w": "Ese",
+   "start": 45.1,
+   "end": 45.46
+  },
+  {
+   "w": "reglamento",
+   "start": 45.46,
+   "end": 45.94
+  },
+  {
+   "w": "entra",
+   "start": 45.94,
+   "end": 46.5
+  },
+  {
+   "w": "inscrito",
+   "start": 46.5,
+   "end": 47.12
+  },
+  {
+   "w": "con",
+   "start": 47.12,
+   "end": 47.38
+  },
+  {
+   "w": "el",
+   "start": 47.38,
+   "end": 47.52
+  },
+  {
+   "w": "edificio",
+   "start": 47.52,
+   "end": 48.1
+  },
+  {
+   "w": "y",
+   "start": 48.1,
+   "end": 48.32
+  },
+  {
+   "w": "desde",
+   "start": 48.32,
+   "end": 48.52
+  },
+  {
+   "w": "el",
+   "start": 48.52,
+   "end": 48.68
+  },
+  {
+   "w": "primer",
+   "start": 48.68,
+   "end": 48.96
+  },
+  {
+   "w": "día",
+   "start": 48.96,
+   "end": 49.2
+  },
+  {
+   "w": "manda",
+   "start": 49.2,
+   "end": 50.2
+  },
+  {
+   "w": "sobre",
+   "start": 50.2,
+   "end": 50.48
+  },
+  {
+   "w": "tu",
+   "start": 50.48,
+   "end": 50.72
+  },
+  {
+   "w": "departamento.",
+   "start": 50.72,
+   "end": 51.3
+  }
+ ]
+}

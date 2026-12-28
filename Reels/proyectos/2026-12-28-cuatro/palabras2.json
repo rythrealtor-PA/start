@@ -1,0 +1,804 @@
+{
+ "source": "b2.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 47.81,
+ "words": [
+  {
+   "w": "¿Qué",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "pasa",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "w": "si",
+   "start": 0.18,
+   "end": 0.36
+  },
+  {
+   "w": "compras",
+   "start": 0.36,
+   "end": 0.72
+  },
+  {
+   "w": "un",
+   "start": 0.72,
+   "end": 0.86
+  },
+  {
+   "w": "lote",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "w": "y",
+   "start": 1.26,
+   "end": 1.34
+  },
+  {
+   "w": "la",
+   "start": 1.34,
+   "end": 1.48
+  },
+  {
+   "w": "vendedora",
+   "start": 1.48,
+   "end": 1.94
+  },
+  {
+   "w": "te",
+   "start": 1.94,
+   "end": 2.04
+  },
+  {
+   "w": "dice",
+   "start": 2.04,
+   "end": 2.32
+  },
+  {
+   "w": "que",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "w": "la",
+   "start": 2.48,
+   "end": 2.6
+  },
+  {
+   "w": "servidumbre",
+   "start": 2.6,
+   "end": 3.1
+  },
+  {
+   "w": "eléctrica",
+   "start": 3.1,
+   "end": 3.5
+  },
+  {
+   "w": "ya",
+   "start": 3.5,
+   "end": 3.94
+  },
+  {
+   "w": "se",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "w": "levantó?",
+   "start": 4.06,
+   "end": 4.52
+  },
+  {
+   "w": "En",
+   "start": 4.56,
+   "end": 4.82
+  },
+  {
+   "w": "un",
+   "start": 4.82,
+   "end": 4.92
+  },
+  {
+   "w": "caso,",
+   "start": 4.92,
+   "end": 5.28
+  },
+  {
+   "w": "la",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "w": "prueba",
+   "start": 5.52,
+   "end": 5.78
+  },
+  {
+   "w": "era",
+   "start": 5.78,
+   "end": 6.12
+  },
+  {
+   "w": "una",
+   "start": 6.12,
+   "end": 6.5
+  },
+  {
+   "w": "copia",
+   "start": 6.5,
+   "end": 6.98
+  },
+  {
+   "w": "sin",
+   "start": 6.98,
+   "end": 7.26
+  },
+  {
+   "w": "firmas.",
+   "start": 7.26,
+   "end": 7.72
+  },
+  {
+   "w": "Revisé",
+   "start": 7.76,
+   "end": 8.22
+  },
+  {
+   "w": "la",
+   "start": 8.22,
+   "end": 8.48
+  },
+  {
+   "w": "compra",
+   "start": 8.48,
+   "end": 8.78
+  },
+  {
+   "w": "de",
+   "start": 8.78,
+   "end": 8.86
+  },
+  {
+   "w": "un",
+   "start": 8.86,
+   "end": 8.94
+  },
+  {
+   "w": "lote,",
+   "start": 8.94,
+   "end": 9.32
+  },
+  {
+   "w": "una",
+   "start": 9.32,
+   "end": 9.52
+  },
+  {
+   "w": "habilitación",
+   "start": 9.52,
+   "end": 10.0
+  },
+  {
+   "w": "urbana",
+   "start": 10.0,
+   "end": 10.76
+  },
+  {
+   "w": "fuera",
+   "start": 10.76,
+   "end": 11.16
+  },
+  {
+   "w": "de",
+   "start": 11.16,
+   "end": 11.34
+  },
+  {
+   "w": "Lima.",
+   "start": 11.34,
+   "end": 11.54
+  },
+  {
+   "w": "Sobre",
+   "start": 11.74,
+   "end": 11.92
+  },
+  {
+   "w": "el",
+   "start": 11.92,
+   "end": 12.04
+  },
+  {
+   "w": "terreno",
+   "start": 12.04,
+   "end": 12.38
+  },
+  {
+   "w": "había",
+   "start": 12.38,
+   "end": 12.6
+  },
+  {
+   "w": "una",
+   "start": 12.6,
+   "end": 12.82
+  },
+  {
+   "w": "servidumbre",
+   "start": 12.82,
+   "end": 13.4
+  },
+  {
+   "w": "a",
+   "start": 13.4,
+   "end": 13.58
+  },
+  {
+   "w": "favor",
+   "start": 13.58,
+   "end": 13.86
+  },
+  {
+   "w": "de",
+   "start": 13.86,
+   "end": 14.02
+  },
+  {
+   "w": "la",
+   "start": 14.02,
+   "end": 14.1
+  },
+  {
+   "w": "empresa",
+   "start": 14.1,
+   "end": 14.3
+  },
+  {
+   "w": "eléctrica.",
+   "start": 14.3,
+   "end": 14.78
+  },
+  {
+   "w": "La",
+   "start": 14.94,
+   "end": 15.04
+  },
+  {
+   "w": "vendedora",
+   "start": 15.04,
+   "end": 15.38
+  },
+  {
+   "w": "presentó",
+   "start": 15.38,
+   "end": 15.82
+  },
+  {
+   "w": "una",
+   "start": 15.82,
+   "end": 16.12
+  },
+  {
+   "w": "aclaratoria",
+   "start": 16.12,
+   "end": 16.94
+  },
+  {
+   "w": "de",
+   "start": 16.94,
+   "end": 17.04
+  },
+  {
+   "w": "esa",
+   "start": 17.04,
+   "end": 17.2
+  },
+  {
+   "w": "empresa",
+   "start": 17.2,
+   "end": 17.5
+  },
+  {
+   "w": "que",
+   "start": 17.5,
+   "end": 17.9
+  },
+  {
+   "w": "levantaba",
+   "start": 17.9,
+   "end": 18.34
+  },
+  {
+   "w": "la",
+   "start": 18.34,
+   "end": 18.46
+  },
+  {
+   "w": "servidumbre",
+   "start": 18.46,
+   "end": 18.88
+  },
+  {
+   "w": "sobre",
+   "start": 18.88,
+   "end": 19.12
+  },
+  {
+   "w": "63",
+   "start": 19.12,
+   "end": 19.44
+  },
+  {
+   "w": "partidas.",
+   "start": 19.44,
+   "end": 20.38
+  },
+  {
+   "w": "Era",
+   "start": 20.42,
+   "end": 20.58
+  },
+  {
+   "w": "una",
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "w": "copia",
+   "start": 20.76,
+   "end": 21.2
+  },
+  {
+   "w": "sin",
+   "start": 21.2,
+   "end": 21.42
+  },
+  {
+   "w": "firmas.",
+   "start": 21.42,
+   "end": 21.86
+  },
+  {
+   "w": "Y",
+   "start": 21.9,
+   "end": 22.04
+  },
+  {
+   "w": "la",
+   "start": 22.04,
+   "end": 22.14
+  },
+  {
+   "w": "lista",
+   "start": 22.14,
+   "end": 22.52
+  },
+  {
+   "w": "de",
+   "start": 22.52,
+   "end": 22.62
+  },
+  {
+   "w": "las",
+   "start": 22.62,
+   "end": 22.76
+  },
+  {
+   "w": "63",
+   "start": 22.76,
+   "end": 23.08
+  },
+  {
+   "w": "partidas",
+   "start": 23.08,
+   "end": 23.84
+  },
+  {
+   "w": "estaba",
+   "start": 23.84,
+   "end": 24.22
+  },
+  {
+   "w": "en",
+   "start": 24.22,
+   "end": 24.62
+  },
+  {
+   "w": "una",
+   "start": 24.62,
+   "end": 24.82
+  },
+  {
+   "w": "escritura",
+   "start": 24.82,
+   "end": 25.38
+  },
+  {
+   "w": "del",
+   "start": 25.38,
+   "end": 25.72
+  },
+  {
+   "w": "2024",
+   "start": 25.72,
+   "end": 26.04
+  },
+  {
+   "w": "que",
+   "start": 26.04,
+   "end": 26.74
+  },
+  {
+   "w": "no",
+   "start": 26.74,
+   "end": 26.88
+  },
+  {
+   "w": "se",
+   "start": 26.88,
+   "end": 27.0
+  },
+  {
+   "w": "entregó.",
+   "start": 27.0,
+   "end": 27.36
+  },
+  {
+   "w": "Ahora,",
+   "start": 27.44,
+   "end": 27.86
+  },
+  {
+   "w": "llévalo",
+   "start": 27.92,
+   "end": 28.28
+  },
+  {
+   "w": "a",
+   "start": 28.28,
+   "end": 28.32
+  },
+  {
+   "w": "tu",
+   "start": 28.32,
+   "end": 28.36
+  },
+  {
+   "w": "caso.",
+   "start": 28.36,
+   "end": 28.56
+  },
+  {
+   "w": "No",
+   "start": 28.56,
+   "end": 28.94
+  },
+  {
+   "w": "sabes",
+   "start": 28.94,
+   "end": 29.3
+  },
+  {
+   "w": "si",
+   "start": 29.3,
+   "end": 29.68
+  },
+  {
+   "w": "tu",
+   "start": 29.68,
+   "end": 29.82
+  },
+  {
+   "w": "lote",
+   "start": 29.82,
+   "end": 30.18
+  },
+  {
+   "w": "está",
+   "start": 30.18,
+   "end": 30.46
+  },
+  {
+   "w": "en",
+   "start": 30.46,
+   "end": 30.6
+  },
+  {
+   "w": "esa",
+   "start": 30.6,
+   "end": 30.78
+  },
+  {
+   "w": "lista.",
+   "start": 30.78,
+   "end": 31.04
+  },
+  {
+   "w": "Una",
+   "start": 31.24,
+   "end": 31.44
+  },
+  {
+   "w": "servidumbre",
+   "start": 31.44,
+   "end": 32.1
+  },
+  {
+   "w": "es",
+   "start": 32.1,
+   "end": 32.26
+  },
+  {
+   "w": "un",
+   "start": 32.26,
+   "end": 32.42
+  },
+  {
+   "w": "gravamen",
+   "start": 32.42,
+   "end": 32.84
+  },
+  {
+   "w": "sobre",
+   "start": 32.84,
+   "end": 33.14
+  },
+  {
+   "w": "tu",
+   "start": 33.14,
+   "end": 33.36
+  },
+  {
+   "w": "terreno.",
+   "start": 33.36,
+   "end": 33.84
+  },
+  {
+   "w": "El",
+   "start": 33.92,
+   "end": 34.16
+  },
+  {
+   "w": "préstamo",
+   "start": 34.16,
+   "end": 34.44
+  },
+  {
+   "w": "hipotecario",
+   "start": 34.44,
+   "end": 34.9
+  },
+  {
+   "w": "que",
+   "start": 34.9,
+   "end": 35.08
+  },
+  {
+   "w": "leí",
+   "start": 35.08,
+   "end": 35.36
+  },
+  {
+   "w": "la",
+   "start": 35.36,
+   "end": 35.52
+  },
+  {
+   "w": "pone",
+   "start": 35.52,
+   "end": 35.8
+  },
+  {
+   "w": "en",
+   "start": 35.8,
+   "end": 36.04
+  },
+  {
+   "w": "la",
+   "start": 36.04,
+   "end": 36.16
+  },
+  {
+   "w": "misma",
+   "start": 36.16,
+   "end": 36.42
+  },
+  {
+   "w": "lista",
+   "start": 36.42,
+   "end": 36.72
+  },
+  {
+   "w": "que",
+   "start": 36.72,
+   "end": 37.0
+  },
+  {
+   "w": "las",
+   "start": 37.0,
+   "end": 37.12
+  },
+  {
+   "w": "hipotecas",
+   "start": 37.12,
+   "end": 37.74
+  },
+  {
+   "w": "y",
+   "start": 37.74,
+   "end": 37.92
+  },
+  {
+   "w": "los",
+   "start": 37.92,
+   "end": 38.04
+  },
+  {
+   "w": "usufructos.",
+   "start": 38.04,
+   "end": 38.76
+  },
+  {
+   "w": "Se",
+   "start": 38.76,
+   "end": 38.88
+  },
+  {
+   "w": "pidió",
+   "start": 38.88,
+   "end": 39.24
+  },
+  {
+   "w": "que",
+   "start": 39.24,
+   "end": 39.34
+  },
+  {
+   "w": "la",
+   "start": 39.34,
+   "end": 39.46
+  },
+  {
+   "w": "escritura",
+   "start": 39.46,
+   "end": 39.88
+  },
+  {
+   "w": "aclaratoria",
+   "start": 39.88,
+   "end": 40.5
+  },
+  {
+   "w": "se",
+   "start": 40.5,
+   "end": 40.66
+  },
+  {
+   "w": "otorgara",
+   "start": 40.66,
+   "end": 41.12
+  },
+  {
+   "w": "antes",
+   "start": 41.12,
+   "end": 41.6
+  },
+  {
+   "w": "de",
+   "start": 41.6,
+   "end": 41.72
+  },
+  {
+   "w": "la",
+   "start": 41.72,
+   "end": 41.8
+  },
+  {
+   "w": "compra",
+   "start": 41.8,
+   "end": 42.04
+  },
+  {
+   "w": "-venta",
+   "start": 42.04,
+   "end": 42.48
+  },
+  {
+   "w": "y",
+   "start": 42.48,
+   "end": 42.6
+  },
+  {
+   "w": "que",
+   "start": 42.6,
+   "end": 42.7
+  },
+  {
+   "w": "la",
+   "start": 42.7,
+   "end": 42.82
+  },
+  {
+   "w": "vendedora",
+   "start": 42.82,
+   "end": 43.3
+  },
+  {
+   "w": "declarara",
+   "start": 43.3,
+   "end": 43.9
+  },
+  {
+   "w": "que",
+   "start": 43.9,
+   "end": 44.02
+  },
+  {
+   "w": "por",
+   "start": 44.02,
+   "end": 44.18
+  },
+  {
+   "w": "el",
+   "start": 44.18,
+   "end": 44.32
+  },
+  {
+   "w": "lote",
+   "start": 44.32,
+   "end": 44.64
+  },
+  {
+   "w": "no",
+   "start": 44.64,
+   "end": 44.74
+  },
+  {
+   "w": "pasan",
+   "start": 44.74,
+   "end": 45.12
+  },
+  {
+   "w": "redes",
+   "start": 45.12,
+   "end": 45.3
+  },
+  {
+   "w": "de",
+   "start": 45.3,
+   "end": 45.56
+  },
+  {
+   "w": "media",
+   "start": 45.56,
+   "end": 45.86
+  },
+  {
+   "w": "ni",
+   "start": 45.86,
+   "end": 46.18
+  },
+  {
+   "w": "de",
+   "start": 46.18,
+   "end": 46.36
+  },
+  {
+   "w": "alta",
+   "start": 46.36,
+   "end": 46.6
+  },
+  {
+   "w": "tensión.",
+   "start": 46.6,
+   "end": 47.1
+  }
+ ]
+}

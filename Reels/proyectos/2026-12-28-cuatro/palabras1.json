@@ -1,0 +1,759 @@
+{
+ "source": "b1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 47.856009,
+ "words": [
+  {
+   "w": "¿Qué",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "pasa",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "w": "si",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "w": "pagas",
+   "start": 0.42,
+   "end": 0.86
+  },
+  {
+   "w": "dos",
+   "start": 0.86,
+   "end": 1.08
+  },
+  {
+   "w": "cuotas",
+   "start": 1.08,
+   "end": 1.54
+  },
+  {
+   "w": "juntas",
+   "start": 1.54,
+   "end": 1.96
+  },
+  {
+   "w": "de",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "w": "tu",
+   "start": 2.0,
+   "end": 2.1
+  },
+  {
+   "w": "hipotecario",
+   "start": 2.1,
+   "end": 2.64
+  },
+  {
+   "w": "pensando",
+   "start": 2.64,
+   "end": 3.06
+  },
+  {
+   "w": "que",
+   "start": 3.06,
+   "end": 3.48
+  },
+  {
+   "w": "ahorras",
+   "start": 3.48,
+   "end": 3.78
+  },
+  {
+   "w": "interés?",
+   "start": 3.78,
+   "end": 4.2
+  },
+  {
+   "w": "En",
+   "start": 4.26,
+   "end": 4.42
+  },
+  {
+   "w": "el",
+   "start": 4.42,
+   "end": 4.54
+  },
+  {
+   "w": "contrato",
+   "start": 4.54,
+   "end": 4.92
+  },
+  {
+   "w": "que",
+   "start": 4.92,
+   "end": 5.04
+  },
+  {
+   "w": "leí,",
+   "start": 5.04,
+   "end": 5.3
+  },
+  {
+   "w": "no",
+   "start": 5.36,
+   "end": 5.5
+  },
+  {
+   "w": "ahorras",
+   "start": 5.5,
+   "end": 5.88
+  },
+  {
+   "w": "nada.",
+   "start": 5.88,
+   "end": 6.2
+  },
+  {
+   "w": "El",
+   "start": 6.44,
+   "end": 6.58
+  },
+  {
+   "w": "préstamo",
+   "start": 6.58,
+   "end": 6.9
+  },
+  {
+   "w": "hipotecario",
+   "start": 6.9,
+   "end": 7.46
+  },
+  {
+   "w": "reconoce",
+   "start": 7.46,
+   "end": 8.16
+  },
+  {
+   "w": "tu",
+   "start": 8.16,
+   "end": 8.28
+  },
+  {
+   "w": "derecho",
+   "start": 8.28,
+   "end": 8.48
+  },
+  {
+   "w": "a",
+   "start": 8.48,
+   "end": 8.66
+  },
+  {
+   "w": "pagar",
+   "start": 8.66,
+   "end": 8.82
+  },
+  {
+   "w": "por",
+   "start": 8.82,
+   "end": 9.1
+  },
+  {
+   "w": "adelantado,",
+   "start": 9.1,
+   "end": 9.74
+  },
+  {
+   "w": "total",
+   "start": 9.76,
+   "end": 10.02
+  },
+  {
+   "w": "o",
+   "start": 10.02,
+   "end": 10.3
+  },
+  {
+   "w": "parcialmente,",
+   "start": 10.3,
+   "end": 10.8
+  },
+  {
+   "w": "pero",
+   "start": 10.94,
+   "end": 11.06
+  },
+  {
+   "w": "define",
+   "start": 11.06,
+   "end": 11.38
+  },
+  {
+   "w": "qué",
+   "start": 11.38,
+   "end": 11.68
+  },
+  {
+   "w": "es",
+   "start": 11.68,
+   "end": 11.94
+  },
+  {
+   "w": "un",
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "w": "pago",
+   "start": 12.12,
+   "end": 12.52
+  },
+  {
+   "w": "anticipado,",
+   "start": 12.52,
+   "end": 13.24
+  },
+  {
+   "w": "aquel",
+   "start": 13.28,
+   "end": 13.6
+  },
+  {
+   "w": "pago",
+   "start": 13.6,
+   "end": 14.06
+  },
+  {
+   "w": "mayor",
+   "start": 14.06,
+   "end": 14.4
+  },
+  {
+   "w": "a",
+   "start": 14.4,
+   "end": 14.78
+  },
+  {
+   "w": "dos",
+   "start": 14.78,
+   "end": 14.98
+  },
+  {
+   "w": "cuotas.",
+   "start": 14.98,
+   "end": 15.58
+  },
+  {
+   "w": "Si",
+   "start": 15.64,
+   "end": 15.82
+  },
+  {
+   "w": "pagas",
+   "start": 15.82,
+   "end": 16.18
+  },
+  {
+   "w": "eso",
+   "start": 16.18,
+   "end": 16.4
+  },
+  {
+   "w": "o",
+   "start": 16.4,
+   "end": 16.64
+  },
+  {
+   "w": "menos,",
+   "start": 16.64,
+   "end": 17.0
+  },
+  {
+   "w": "es",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "w": "un",
+   "start": 17.3,
+   "end": 17.44
+  },
+  {
+   "w": "adelanto",
+   "start": 17.44,
+   "end": 17.92
+  },
+  {
+   "w": "de",
+   "start": 17.92,
+   "end": 18.04
+  },
+  {
+   "w": "cuota.",
+   "start": 18.04,
+   "end": 18.42
+  },
+  {
+   "w": "Y",
+   "start": 18.46,
+   "end": 18.64
+  },
+  {
+   "w": "se",
+   "start": 18.64,
+   "end": 18.72
+  },
+  {
+   "w": "aplica",
+   "start": 18.72,
+   "end": 19.26
+  },
+  {
+   "w": "a",
+   "start": 19.26,
+   "end": 19.58
+  },
+  {
+   "w": "la",
+   "start": 19.58,
+   "end": 19.66
+  },
+  {
+   "w": "siguiente",
+   "start": 19.66,
+   "end": 19.96
+  },
+  {
+   "w": "sin",
+   "start": 19.96,
+   "end": 20.6
+  },
+  {
+   "w": "que",
+   "start": 20.6,
+   "end": 20.88
+  },
+  {
+   "w": "se",
+   "start": 20.88,
+   "end": 21.06
+  },
+  {
+   "w": "deduzcan",
+   "start": 21.06,
+   "end": 21.54
+  },
+  {
+   "w": "los",
+   "start": 21.54,
+   "end": 21.74
+  },
+  {
+   "w": "intereses,",
+   "start": 21.74,
+   "end": 22.5
+  },
+  {
+   "w": "comisiones",
+   "start": 22.5,
+   "end": 23.5
+  },
+  {
+   "w": "ni",
+   "start": 23.5,
+   "end": 23.68
+  },
+  {
+   "w": "gastos.",
+   "start": 23.68,
+   "end": 24.1
+  },
+  {
+   "w": "Ahora",
+   "start": 24.24,
+   "end": 24.5
+  },
+  {
+   "w": "llévalo",
+   "start": 24.5,
+   "end": 25.02
+  },
+  {
+   "w": "a",
+   "start": 25.02,
+   "end": 25.02
+  },
+  {
+   "w": "tu",
+   "start": 25.02,
+   "end": 25.1
+  },
+  {
+   "w": "caso.",
+   "start": 25.1,
+   "end": 25.32
+  },
+  {
+   "w": "Recibes",
+   "start": 25.46,
+   "end": 25.84
+  },
+  {
+   "w": "una",
+   "start": 25.84,
+   "end": 26.1
+  },
+  {
+   "w": "gratificación",
+   "start": 26.1,
+   "end": 26.62
+  },
+  {
+   "w": "y",
+   "start": 26.62,
+   "end": 27.08
+  },
+  {
+   "w": "pagas",
+   "start": 27.08,
+   "end": 27.44
+  },
+  {
+   "w": "dos",
+   "start": 27.44,
+   "end": 27.56
+  },
+  {
+   "w": "cuotas.",
+   "start": 27.56,
+   "end": 27.98
+  },
+  {
+   "w": "Crees",
+   "start": 27.98,
+   "end": 28.3
+  },
+  {
+   "w": "que",
+   "start": 28.3,
+   "end": 28.42
+  },
+  {
+   "w": "bajaste",
+   "start": 28.42,
+   "end": 28.78
+  },
+  {
+   "w": "tu",
+   "start": 28.78,
+   "end": 28.96
+  },
+  {
+   "w": "deuda",
+   "start": 28.96,
+   "end": 29.36
+  },
+  {
+   "w": "y",
+   "start": 29.36,
+   "end": 29.48
+  },
+  {
+   "w": "tus",
+   "start": 29.48,
+   "end": 29.62
+  },
+  {
+   "w": "intereses,",
+   "start": 29.62,
+   "end": 30.2
+  },
+  {
+   "w": "pero",
+   "start": 30.2,
+   "end": 30.34
+  },
+  {
+   "w": "solo",
+   "start": 30.34,
+   "end": 30.54
+  },
+  {
+   "w": "adelantaste",
+   "start": 30.54,
+   "end": 31.2
+  },
+  {
+   "w": "el",
+   "start": 31.2,
+   "end": 31.52
+  },
+  {
+   "w": "calendario.",
+   "start": 31.52,
+   "end": 32.08
+  },
+  {
+   "w": "Pagas",
+   "start": 32.1,
+   "end": 32.58
+  },
+  {
+   "w": "más",
+   "start": 32.58,
+   "end": 32.84
+  },
+  {
+   "w": "de",
+   "start": 32.84,
+   "end": 33.1
+  },
+  {
+   "w": "dos",
+   "start": 33.1,
+   "end": 33.26
+  },
+  {
+   "w": "meses",
+   "start": 33.26,
+   "end": 33.62
+  },
+  {
+   "w": "si",
+   "start": 33.62,
+   "end": 34.02
+  },
+  {
+   "w": "es",
+   "start": 34.02,
+   "end": 34.18
+  },
+  {
+   "w": "prepago",
+   "start": 34.18,
+   "end": 34.66
+  },
+  {
+   "w": "y",
+   "start": 34.66,
+   "end": 34.8
+  },
+  {
+   "w": "baja",
+   "start": 34.8,
+   "end": 35.06
+  },
+  {
+   "w": "el",
+   "start": 35.06,
+   "end": 35.24
+  },
+  {
+   "w": "capital.",
+   "start": 35.24,
+   "end": 35.5
+  },
+  {
+   "w": "Y",
+   "start": 35.7,
+   "end": 35.8
+  },
+  {
+   "w": "ahí",
+   "start": 35.8,
+   "end": 36.04
+  },
+  {
+   "w": "hay",
+   "start": 36.04,
+   "end": 36.36
+  },
+  {
+   "w": "otra",
+   "start": 36.36,
+   "end": 36.68
+  },
+  {
+   "w": "trama.",
+   "start": 36.68,
+   "end": 36.98
+  },
+  {
+   "w": "Si",
+   "start": 37.0,
+   "end": 37.1
+  },
+  {
+   "w": "no",
+   "start": 37.1,
+   "end": 37.22
+  },
+  {
+   "w": "eliges",
+   "start": 37.22,
+   "end": 37.58
+  },
+  {
+   "w": "entre",
+   "start": 37.58,
+   "end": 37.78
+  },
+  {
+   "w": "reducir",
+   "start": 37.78,
+   "end": 38.36
+  },
+  {
+   "w": "la",
+   "start": 38.36,
+   "end": 38.48
+  },
+  {
+   "w": "cuota",
+   "start": 38.48,
+   "end": 38.88
+  },
+  {
+   "w": "o",
+   "start": 38.88,
+   "end": 39.02
+  },
+  {
+   "w": "el",
+   "start": 39.02,
+   "end": 39.14
+  },
+  {
+   "w": "plazo",
+   "start": 39.14,
+   "end": 39.56
+  },
+  {
+   "w": "dentro",
+   "start": 39.56,
+   "end": 39.7
+  },
+  {
+   "w": "de",
+   "start": 39.7,
+   "end": 39.86
+  },
+  {
+   "w": "15",
+   "start": 39.86,
+   "end": 40.04
+  },
+  {
+   "w": "días,",
+   "start": 40.04,
+   "end": 40.38
+  },
+  {
+   "w": "el",
+   "start": 40.52,
+   "end": 40.7
+  },
+  {
+   "w": "banco",
+   "start": 40.7,
+   "end": 40.98
+  },
+  {
+   "w": "reduce",
+   "start": 40.98,
+   "end": 41.56
+  },
+  {
+   "w": "el",
+   "start": 41.56,
+   "end": 41.76
+  },
+  {
+   "w": "número",
+   "start": 41.76,
+   "end": 41.94
+  },
+  {
+   "w": "de",
+   "start": 41.94,
+   "end": 42.08
+  },
+  {
+   "w": "cuotas.",
+   "start": 42.08,
+   "end": 42.5
+  },
+  {
+   "w": "La",
+   "start": 42.54,
+   "end": 42.72
+  },
+  {
+   "w": "elección",
+   "start": 42.72,
+   "end": 43.2
+  },
+  {
+   "w": "se",
+   "start": 43.2,
+   "end": 43.4
+  },
+  {
+   "w": "hace",
+   "start": 43.4,
+   "end": 43.64
+  },
+  {
+   "w": "por",
+   "start": 43.64,
+   "end": 43.92
+  },
+  {
+   "w": "escrito",
+   "start": 43.92,
+   "end": 44.26
+  },
+  {
+   "w": "y",
+   "start": 44.26,
+   "end": 44.74
+  },
+  {
+   "w": "se",
+   "start": 44.74,
+   "end": 44.88
+  },
+  {
+   "w": "tramita",
+   "start": 44.88,
+   "end": 45.4
+  },
+  {
+   "w": "en",
+   "start": 45.4,
+   "end": 45.58
+  },
+  {
+   "w": "el",
+   "start": 45.58,
+   "end": 45.7
+  },
+  {
+   "w": "momento",
+   "start": 45.7,
+   "end": 45.96
+  },
+  {
+   "w": "del",
+   "start": 45.96,
+   "end": 46.24
+  },
+  {
+   "w": "pago.",
+   "start": 46.24,
+   "end": 46.5
+  }
+ ]
+}
