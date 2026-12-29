@@ -1,0 +1,789 @@
+{
+ "source": "b4.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 47.949002,
+ "words": [
+  {
+   "w": "¿Qué",
+   "start": 0.0,
+   "end": 0.02
+  },
+  {
+   "w": "pasa",
+   "start": 0.02,
+   "end": 0.16
+  },
+  {
+   "w": "si",
+   "start": 0.16,
+   "end": 0.38
+  },
+  {
+   "w": "la",
+   "start": 0.38,
+   "end": 0.5
+  },
+  {
+   "w": "entrega",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "w": "de",
+   "start": 0.9,
+   "end": 0.94
+  },
+  {
+   "w": "tu",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "w": "departamento",
+   "start": 1.06,
+   "end": 1.62
+  },
+  {
+   "w": "en",
+   "start": 1.62,
+   "end": 1.74
+  },
+  {
+   "w": "planos",
+   "start": 1.74,
+   "end": 2.18
+  },
+  {
+   "w": "se",
+   "start": 2.18,
+   "end": 2.42
+  },
+  {
+   "w": "atrasa?",
+   "start": 2.42,
+   "end": 2.92
+  },
+  {
+   "w": "Hay",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "w": "un",
+   "start": 3.2,
+   "end": 3.3
+  },
+  {
+   "w": "seguro",
+   "start": 3.3,
+   "end": 3.54
+  },
+  {
+   "w": "que",
+   "start": 3.54,
+   "end": 3.78
+  },
+  {
+   "w": "igual",
+   "start": 3.78,
+   "end": 3.94
+  },
+  {
+   "w": "empieza",
+   "start": 3.94,
+   "end": 4.22
+  },
+  {
+   "w": "en",
+   "start": 4.22,
+   "end": 4.68
+  },
+  {
+   "w": "la",
+   "start": 4.68,
+   "end": 4.78
+  },
+  {
+   "w": "fecha",
+   "start": 4.78,
+   "end": 5.04
+  },
+  {
+   "w": "del",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "w": "contrato.",
+   "start": 5.16,
+   "end": 5.62
+  },
+  {
+   "w": "El",
+   "start": 5.7,
+   "end": 5.98
+  },
+  {
+   "w": "préstamo",
+   "start": 5.98,
+   "end": 6.26
+  },
+  {
+   "w": "hipotecario",
+   "start": 6.26,
+   "end": 6.72
+  },
+  {
+   "w": "exige",
+   "start": 6.72,
+   "end": 7.28
+  },
+  {
+   "w": "un",
+   "start": 7.28,
+   "end": 7.42
+  },
+  {
+   "w": "seguro",
+   "start": 7.42,
+   "end": 7.74
+  },
+  {
+   "w": "contra",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "w": "todo",
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "w": "riesgo",
+   "start": 8.2,
+   "end": 8.64
+  },
+  {
+   "w": "del",
+   "start": 8.64,
+   "end": 8.7
+  },
+  {
+   "w": "inmueble,",
+   "start": 8.7,
+   "end": 9.16
+  },
+  {
+   "w": "incendio,",
+   "start": 9.2,
+   "end": 9.82
+  },
+  {
+   "w": "terremoto,",
+   "start": 9.84,
+   "end": 10.36
+  },
+  {
+   "w": "inundación.",
+   "start": 10.36,
+   "end": 10.86
+  },
+  {
+   "w": "Si",
+   "start": 10.86,
+   "end": 11.0
+  },
+  {
+   "w": "compras",
+   "start": 11.0,
+   "end": 11.22
+  },
+  {
+   "w": "en",
+   "start": 11.22,
+   "end": 11.36
+  },
+  {
+   "w": "planos,",
+   "start": 11.36,
+   "end": 11.82
+  },
+  {
+   "w": "el",
+   "start": 11.82,
+   "end": 11.96
+  },
+  {
+   "w": "contrato",
+   "start": 11.96,
+   "end": 12.58
+  },
+  {
+   "w": "que",
+   "start": 12.58,
+   "end": 12.72
+  },
+  {
+   "w": "leí",
+   "start": 12.72,
+   "end": 13.04
+  },
+  {
+   "w": "dice",
+   "start": 13.04,
+   "end": 13.44
+  },
+  {
+   "w": "desde",
+   "start": 13.44,
+   "end": 13.7
+  },
+  {
+   "w": "cuándo.",
+   "start": 13.7,
+   "end": 14.16
+  },
+  {
+   "w": "La",
+   "start": 14.16,
+   "end": 14.3
+  },
+  {
+   "w": "contratación",
+   "start": 14.3,
+   "end": 14.88
+  },
+  {
+   "w": "de",
+   "start": 14.88,
+   "end": 14.94
+  },
+  {
+   "w": "ese",
+   "start": 14.94,
+   "end": 15.04
+  },
+  {
+   "w": "seguro",
+   "start": 15.04,
+   "end": 15.34
+  },
+  {
+   "w": "se",
+   "start": 15.34,
+   "end": 15.6
+  },
+  {
+   "w": "efectuará",
+   "start": 15.6,
+   "end": 16.16
+  },
+  {
+   "w": "a",
+   "start": 16.16,
+   "end": 16.24
+  },
+  {
+   "w": "partir",
+   "start": 16.24,
+   "end": 16.6
+  },
+  {
+   "w": "de",
+   "start": 16.6,
+   "end": 16.78
+  },
+  {
+   "w": "la",
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "w": "fecha",
+   "start": 16.88,
+   "end": 17.38
+  },
+  {
+   "w": "de",
+   "start": 17.38,
+   "end": 17.66
+  },
+  {
+   "w": "la",
+   "start": 17.66,
+   "end": 17.74
+  },
+  {
+   "w": "entrega",
+   "start": 17.74,
+   "end": 18.14
+  },
+  {
+   "w": "del",
+   "start": 18.14,
+   "end": 18.2
+  },
+  {
+   "w": "inmueble",
+   "start": 18.2,
+   "end": 18.62
+  },
+  {
+   "w": "acordada",
+   "start": 18.62,
+   "end": 19.32
+  },
+  {
+   "w": "en",
+   "start": 19.32,
+   "end": 19.52
+  },
+  {
+   "w": "el",
+   "start": 19.52,
+   "end": 19.64
+  },
+  {
+   "w": "contrato",
+   "start": 19.64,
+   "end": 20.1
+  },
+  {
+   "w": "de",
+   "start": 20.1,
+   "end": 20.16
+  },
+  {
+   "w": "compraventa.",
+   "start": 20.16,
+   "end": 20.68
+  },
+  {
+   "w": "La",
+   "start": 20.76,
+   "end": 20.9
+  },
+  {
+   "w": "fecha",
+   "start": 20.9,
+   "end": 21.12
+  },
+  {
+   "w": "acordada,",
+   "start": 21.12,
+   "end": 21.6
+  },
+  {
+   "w": "no",
+   "start": 21.6,
+   "end": 21.9
+  },
+  {
+   "w": "la",
+   "start": 21.9,
+   "end": 22.06
+  },
+  {
+   "w": "fecha",
+   "start": 22.06,
+   "end": 22.5
+  },
+  {
+   "w": "en",
+   "start": 22.5,
+   "end": 22.68
+  },
+  {
+   "w": "la",
+   "start": 22.68,
+   "end": 22.82
+  },
+  {
+   "w": "que",
+   "start": 22.82,
+   "end": 22.9
+  },
+  {
+   "w": "recibes",
+   "start": 22.9,
+   "end": 23.32
+  },
+  {
+   "w": "las",
+   "start": 23.32,
+   "end": 23.44
+  },
+  {
+   "w": "llaves.",
+   "start": 23.44,
+   "end": 23.72
+  },
+  {
+   "w": "Ahora,",
+   "start": 23.88,
+   "end": 24.2
+  },
+  {
+   "w": "llévalo",
+   "start": 24.34,
+   "end": 25.14
+  },
+  {
+   "w": "a",
+   "start": 25.14,
+   "end": 25.14
+  },
+  {
+   "w": "tu",
+   "start": 25.14,
+   "end": 25.22
+  },
+  {
+   "w": "casa.",
+   "start": 25.22,
+   "end": 25.4
+  },
+  {
+   "w": "La",
+   "start": 25.56,
+   "end": 25.7
+  },
+  {
+   "w": "minuta",
+   "start": 25.7,
+   "end": 25.94
+  },
+  {
+   "w": "que",
+   "start": 25.94,
+   "end": 26.06
+  },
+  {
+   "w": "firmaste",
+   "start": 26.06,
+   "end": 26.46
+  },
+  {
+   "w": "dice",
+   "start": 26.46,
+   "end": 26.74
+  },
+  {
+   "w": "que",
+   "start": 26.74,
+   "end": 27.02
+  },
+  {
+   "w": "te",
+   "start": 27.02,
+   "end": 27.16
+  },
+  {
+   "w": "entregan",
+   "start": 27.16,
+   "end": 27.5
+  },
+  {
+   "w": "el",
+   "start": 27.5,
+   "end": 27.66
+  },
+  {
+   "w": "departamento",
+   "start": 27.66,
+   "end": 28.16
+  },
+  {
+   "w": "en",
+   "start": 28.16,
+   "end": 28.3
+  },
+  {
+   "w": "marzo.",
+   "start": 28.3,
+   "end": 28.6
+  },
+  {
+   "w": "La",
+   "start": 28.6,
+   "end": 28.8
+  },
+  {
+   "w": "inmobiliaria",
+   "start": 28.8,
+   "end": 29.32
+  },
+  {
+   "w": "se",
+   "start": 29.32,
+   "end": 29.42
+  },
+  {
+   "w": "atrasa",
+   "start": 29.42,
+   "end": 29.78
+  },
+  {
+   "w": "hasta",
+   "start": 29.78,
+   "end": 29.86
+  },
+  {
+   "w": "diciembre.",
+   "start": 29.86,
+   "end": 30.36
+  },
+  {
+   "w": "Desde",
+   "start": 30.42,
+   "end": 30.64
+  },
+  {
+   "w": "marzo,",
+   "start": 30.64,
+   "end": 31.14
+  },
+  {
+   "w": "pagas",
+   "start": 31.14,
+   "end": 31.58
+  },
+  {
+   "w": "prima",
+   "start": 31.58,
+   "end": 31.78
+  },
+  {
+   "w": "de",
+   "start": 31.78,
+   "end": 32.12
+  },
+  {
+   "w": "un",
+   "start": 32.12,
+   "end": 32.2
+  },
+  {
+   "w": "seguro",
+   "start": 32.2,
+   "end": 32.44
+  },
+  {
+   "w": "sobre",
+   "start": 32.44,
+   "end": 32.72
+  },
+  {
+   "w": "un",
+   "start": 32.72,
+   "end": 32.86
+  },
+  {
+   "w": "departamento",
+   "start": 32.86,
+   "end": 33.38
+  },
+  {
+   "w": "que",
+   "start": 33.38,
+   "end": 33.58
+  },
+  {
+   "w": "sigue",
+   "start": 33.58,
+   "end": 33.84
+  },
+  {
+   "w": "siendo",
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "w": "una",
+   "start": 34.12,
+   "end": 34.5
+  },
+  {
+   "w": "obra.",
+   "start": 34.5,
+   "end": 34.78
+  },
+  {
+   "w": "Y",
+   "start": 34.9,
+   "end": 35.14
+  },
+  {
+   "w": "el",
+   "start": 35.14,
+   "end": 35.24
+  },
+  {
+   "w": "beneficiario",
+   "start": 35.24,
+   "end": 35.82
+  },
+  {
+   "w": "exclusivo",
+   "start": 35.82,
+   "end": 36.64
+  },
+  {
+   "w": "de",
+   "start": 36.64,
+   "end": 36.74
+  },
+  {
+   "w": "ese",
+   "start": 36.74,
+   "end": 36.84
+  },
+  {
+   "w": "seguro",
+   "start": 36.84,
+   "end": 37.16
+  },
+  {
+   "w": "es",
+   "start": 37.16,
+   "end": 37.52
+  },
+  {
+   "w": "el",
+   "start": 37.52,
+   "end": 37.82
+  },
+  {
+   "w": "banco,",
+   "start": 37.82,
+   "end": 38.08
+  },
+  {
+   "w": "que",
+   "start": 38.22,
+   "end": 38.36
+  },
+  {
+   "w": "decide",
+   "start": 38.36,
+   "end": 38.74
+  },
+  {
+   "w": "si",
+   "start": 38.74,
+   "end": 39.02
+  },
+  {
+   "w": "la",
+   "start": 39.02,
+   "end": 39.2
+  },
+  {
+   "w": "indemnización",
+   "start": 39.2,
+   "end": 39.58
+  },
+  {
+   "w": "va",
+   "start": 39.58,
+   "end": 39.9
+  },
+  {
+   "w": "al",
+   "start": 39.9,
+   "end": 40.04
+  },
+  {
+   "w": "préstamo",
+   "start": 40.04,
+   "end": 40.58
+  },
+  {
+   "w": "o",
+   "start": 40.58,
+   "end": 40.94
+  },
+  {
+   "w": "a",
+   "start": 40.94,
+   "end": 41.22
+  },
+  {
+   "w": "la",
+   "start": 41.22,
+   "end": 41.34
+  },
+  {
+   "w": "reparación.",
+   "start": 41.34,
+   "end": 41.92
+  },
+  {
+   "w": "Esos",
+   "start": 42.08,
+   "end": 42.64
+  },
+  {
+   "w": "nueve",
+   "start": 42.64,
+   "end": 42.98
+  },
+  {
+   "w": "meses",
+   "start": 42.98,
+   "end": 43.18
+  },
+  {
+   "w": "de",
+   "start": 43.18,
+   "end": 43.44
+  },
+  {
+   "w": "prima",
+   "start": 43.44,
+   "end": 43.68
+  },
+  {
+   "w": "los",
+   "start": 43.68,
+   "end": 44.04
+  },
+  {
+   "w": "pagas",
+   "start": 44.04,
+   "end": 44.58
+  },
+  {
+   "w": "por",
+   "start": 44.58,
+   "end": 44.76
+  },
+  {
+   "w": "el",
+   "start": 44.76,
+   "end": 44.92
+  },
+  {
+   "w": "retraso",
+   "start": 44.92,
+   "end": 45.56
+  },
+  {
+   "w": "de",
+   "start": 45.56,
+   "end": 45.84
+  },
+  {
+   "w": "la",
+   "start": 45.84,
+   "end": 45.96
+  },
+  {
+   "w": "inmobiliaria.",
+   "start": 45.96,
+   "end": 46.54
+  }
+ ]
+}

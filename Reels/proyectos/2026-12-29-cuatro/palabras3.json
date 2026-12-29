@@ -1,0 +1,894 @@
+{
+ "source": "b3.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 61.183991,
+ "words": [
+  {
+   "w": "¿Qué",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "pasa",
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "w": "si",
+   "start": 0.28,
+   "end": 0.58
+  },
+  {
+   "w": "el",
+   "start": 0.58,
+   "end": 0.7
+  },
+  {
+   "w": "departamento",
+   "start": 0.7,
+   "end": 1.2
+  },
+  {
+   "w": "que",
+   "start": 1.2,
+   "end": 1.34
+  },
+  {
+   "w": "te",
+   "start": 1.34,
+   "end": 1.44
+  },
+  {
+   "w": "entregan",
+   "start": 1.44,
+   "end": 1.8
+  },
+  {
+   "w": "no",
+   "start": 1.8,
+   "end": 2.14
+  },
+  {
+   "w": "se",
+   "start": 2.14,
+   "end": 2.3
+  },
+  {
+   "w": "parece",
+   "start": 2.3,
+   "end": 2.6
+  },
+  {
+   "w": "al",
+   "start": 2.6,
+   "end": 3.02
+  },
+  {
+   "w": "de",
+   "start": 3.02,
+   "end": 3.12
+  },
+  {
+   "w": "la",
+   "start": 3.12,
+   "end": 3.26
+  },
+  {
+   "w": "publicidad?",
+   "start": 3.26,
+   "end": 3.76
+  },
+  {
+   "w": "En",
+   "start": 3.9,
+   "end": 4.08
+  },
+  {
+   "w": "muchos",
+   "start": 4.08,
+   "end": 4.28
+  },
+  {
+   "w": "contratos,",
+   "start": 4.28,
+   "end": 4.88
+  },
+  {
+   "w": "lo",
+   "start": 4.88,
+   "end": 5.18
+  },
+  {
+   "w": "que",
+   "start": 5.18,
+   "end": 5.38
+  },
+  {
+   "w": "viste",
+   "start": 5.38,
+   "end": 5.62
+  },
+  {
+   "w": "en",
+   "start": 5.62,
+   "end": 5.76
+  },
+  {
+   "w": "el",
+   "start": 5.76,
+   "end": 5.88
+  },
+  {
+   "w": "video",
+   "start": 5.88,
+   "end": 6.08
+  },
+  {
+   "w": "era",
+   "start": 6.08,
+   "end": 6.5
+  },
+  {
+   "w": "pura",
+   "start": 6.5,
+   "end": 7.02
+  },
+  {
+   "w": "decoración.",
+   "start": 7.02,
+   "end": 7.52
+  },
+  {
+   "w": "En",
+   "start": 7.56,
+   "end": 7.9
+  },
+  {
+   "w": "un",
+   "start": 7.9,
+   "end": 8.06
+  },
+  {
+   "w": "contrato",
+   "start": 8.06,
+   "end": 8.46
+  },
+  {
+   "w": "que",
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "w": "leí,",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "w": "las",
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "w": "partes",
+   "start": 9.16,
+   "end": 9.62
+  },
+  {
+   "w": "declaran",
+   "start": 9.62,
+   "end": 10.14
+  },
+  {
+   "w": "estar",
+   "start": 10.14,
+   "end": 10.36
+  },
+  {
+   "w": "perfectamente",
+   "start": 10.36,
+   "end": 11.32
+  },
+  {
+   "w": "informadas",
+   "start": 11.32,
+   "end": 12.02
+  },
+  {
+   "w": "de",
+   "start": 12.02,
+   "end": 12.2
+  },
+  {
+   "w": "algo.",
+   "start": 12.2,
+   "end": 12.4
+  },
+  {
+   "w": "Que",
+   "start": 12.48,
+   "end": 12.66
+  },
+  {
+   "w": "todas",
+   "start": 12.66,
+   "end": 12.78
+  },
+  {
+   "w": "las",
+   "start": 12.78,
+   "end": 12.96
+  },
+  {
+   "w": "imágenes,",
+   "start": 12.96,
+   "end": 13.54
+  },
+  {
+   "w": "videos",
+   "start": 13.66,
+   "end": 13.96
+  },
+  {
+   "w": "y",
+   "start": 13.96,
+   "end": 14.22
+  },
+  {
+   "w": "proyecciones",
+   "start": 14.22,
+   "end": 14.74
+  },
+  {
+   "w": "de",
+   "start": 14.74,
+   "end": 15.04
+  },
+  {
+   "w": "publicidad",
+   "start": 15.04,
+   "end": 15.68
+  },
+  {
+   "w": "de",
+   "start": 15.68,
+   "end": 15.9
+  },
+  {
+   "w": "tu",
+   "start": 15.9,
+   "end": 16.04
+  },
+  {
+   "w": "departamento",
+   "start": 16.04,
+   "end": 16.8
+  },
+  {
+   "w": "y",
+   "start": 16.8,
+   "end": 16.98
+  },
+  {
+   "w": "de",
+   "start": 16.98,
+   "end": 17.02
+  },
+  {
+   "w": "las",
+   "start": 17.02,
+   "end": 17.16
+  },
+  {
+   "w": "áreas",
+   "start": 17.16,
+   "end": 17.38
+  },
+  {
+   "w": "comunes",
+   "start": 17.38,
+   "end": 17.9
+  },
+  {
+   "w": "son",
+   "start": 17.9,
+   "end": 18.42
+  },
+  {
+   "w": "meramente",
+   "start": 18.42,
+   "end": 19.06
+  },
+  {
+   "w": "referenciales.",
+   "start": 19.06,
+   "end": 19.96
+  },
+  {
+   "w": "Y",
+   "start": 19.96,
+   "end": 20.08
+  },
+  {
+   "w": "que",
+   "start": 20.08,
+   "end": 20.16
+  },
+  {
+   "w": "todo",
+   "start": 20.16,
+   "end": 20.4
+  },
+  {
+   "w": "lo",
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "w": "que",
+   "start": 20.56,
+   "end": 20.74
+  },
+  {
+   "w": "no",
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "w": "esté",
+   "start": 20.86,
+   "end": 21.14
+  },
+  {
+   "w": "en",
+   "start": 21.14,
+   "end": 21.3
+  },
+  {
+   "w": "el",
+   "start": 21.3,
+   "end": 21.44
+  },
+  {
+   "w": "cuadro",
+   "start": 21.44,
+   "end": 21.8
+  },
+  {
+   "w": "de",
+   "start": 21.8,
+   "end": 21.84
+  },
+  {
+   "w": "acabados",
+   "start": 21.84,
+   "end": 22.24
+  },
+  {
+   "w": "del",
+   "start": 22.24,
+   "end": 22.34
+  },
+  {
+   "w": "anexo",
+   "start": 22.34,
+   "end": 22.82
+  },
+  {
+   "w": "constituye",
+   "start": 22.82,
+   "end": 23.78
+  },
+  {
+   "w": "una",
+   "start": 23.78,
+   "end": 24.08
+  },
+  {
+   "w": "propuesta",
+   "start": 24.08,
+   "end": 24.86
+  },
+  {
+   "w": "decorativa.",
+   "start": 24.86,
+   "end": 25.88
+  },
+  {
+   "w": "Que",
+   "start": 26.1,
+   "end": 26.56
+  },
+  {
+   "w": "la",
+   "start": 26.56,
+   "end": 26.7
+  },
+  {
+   "w": "vendedora",
+   "start": 26.7,
+   "end": 27.22
+  },
+  {
+   "w": "mantiene",
+   "start": 27.22,
+   "end": 27.92
+  },
+  {
+   "w": "solamente",
+   "start": 27.92,
+   "end": 28.42
+  },
+  {
+   "w": "si",
+   "start": 28.42,
+   "end": 28.8
+  },
+  {
+   "w": "quiere.",
+   "start": 28.8,
+   "end": 29.04
+  },
+  {
+   "w": "Otra",
+   "start": 29.04,
+   "end": 29.76
+  },
+  {
+   "w": "cláusula",
+   "start": 29.76,
+   "end": 30.22
+  },
+  {
+   "w": "va",
+   "start": 30.22,
+   "end": 30.38
+  },
+  {
+   "w": "más",
+   "start": 30.38,
+   "end": 30.56
+  },
+  {
+   "w": "lejos.",
+   "start": 30.56,
+   "end": 30.96
+  },
+  {
+   "w": "Si",
+   "start": 31.02,
+   "end": 31.24
+  },
+  {
+   "w": "no",
+   "start": 31.24,
+   "end": 31.44
+  },
+  {
+   "w": "firmas",
+   "start": 31.44,
+   "end": 31.8
+  },
+  {
+   "w": "un",
+   "start": 31.8,
+   "end": 31.92
+  },
+  {
+   "w": "acuerdo",
+   "start": 31.92,
+   "end": 32.2
+  },
+  {
+   "w": "de",
+   "start": 32.2,
+   "end": 32.44
+  },
+  {
+   "w": "adicionales,",
+   "start": 32.44,
+   "end": 33.16
+  },
+  {
+   "w": "aceptas",
+   "start": 33.16,
+   "end": 33.7
+  },
+  {
+   "w": "los",
+   "start": 33.7,
+   "end": 33.8
+  },
+  {
+   "w": "acabados",
+   "start": 33.8,
+   "end": 34.24
+  },
+  {
+   "w": "del",
+   "start": 34.24,
+   "end": 34.34
+  },
+  {
+   "w": "anexo.",
+   "start": 34.34,
+   "end": 34.72
+  },
+  {
+   "w": "En",
+   "start": 34.76,
+   "end": 34.96
+  },
+  {
+   "w": "oposición",
+   "start": 34.96,
+   "end": 35.54
+  },
+  {
+   "w": "a",
+   "start": 35.54,
+   "end": 35.78
+  },
+  {
+   "w": "cualquier",
+   "start": 35.78,
+   "end": 36.08
+  },
+  {
+   "w": "modo",
+   "start": 36.08,
+   "end": 36.58
+  },
+  {
+   "w": "de",
+   "start": 36.58,
+   "end": 36.78
+  },
+  {
+   "w": "oferta,",
+   "start": 36.78,
+   "end": 37.04
+  },
+  {
+   "w": "incluida",
+   "start": 37.18,
+   "end": 37.74
+  },
+  {
+   "w": "la",
+   "start": 37.74,
+   "end": 37.86
+  },
+  {
+   "w": "publicidad.",
+   "start": 37.86,
+   "end": 38.32
+  },
+  {
+   "w": "Ahora",
+   "start": 38.44,
+   "end": 38.8
+  },
+  {
+   "w": "ponlo",
+   "start": 38.8,
+   "end": 39.28
+  },
+  {
+   "w": "en",
+   "start": 39.28,
+   "end": 39.36
+  },
+  {
+   "w": "tu",
+   "start": 39.36,
+   "end": 39.4
+  },
+  {
+   "w": "caso.",
+   "start": 39.4,
+   "end": 39.62
+  },
+  {
+   "w": "Compraste",
+   "start": 39.94,
+   "end": 40.42
+  },
+  {
+   "w": "por",
+   "start": 40.42,
+   "end": 40.58
+  },
+  {
+   "w": "la",
+   "start": 40.58,
+   "end": 40.72
+  },
+  {
+   "w": "piscina",
+   "start": 40.72,
+   "end": 41.1
+  },
+  {
+   "w": "temperada",
+   "start": 41.1,
+   "end": 41.58
+  },
+  {
+   "w": "del",
+   "start": 41.58,
+   "end": 41.74
+  },
+  {
+   "w": "video",
+   "start": 41.74,
+   "end": 41.98
+  },
+  {
+   "w": "y",
+   "start": 41.98,
+   "end": 42.34
+  },
+  {
+   "w": "el",
+   "start": 42.34,
+   "end": 42.48
+  },
+  {
+   "w": "gimnasio",
+   "start": 42.48,
+   "end": 43.02
+  },
+  {
+   "w": "equipado",
+   "start": 43.02,
+   "end": 43.4
+  },
+  {
+   "w": "del",
+   "start": 43.4,
+   "end": 43.52
+  },
+  {
+   "w": "folleto.",
+   "start": 43.52,
+   "end": 43.84
+  },
+  {
+   "w": "Nada",
+   "start": 44.04,
+   "end": 44.52
+  },
+  {
+   "w": "de",
+   "start": 44.52,
+   "end": 44.68
+  },
+  {
+   "w": "esto",
+   "start": 44.68,
+   "end": 44.8
+  },
+  {
+   "w": "estaba",
+   "start": 44.8,
+   "end": 45.02
+  },
+  {
+   "w": "en",
+   "start": 45.02,
+   "end": 45.14
+  },
+  {
+   "w": "el",
+   "start": 45.14,
+   "end": 45.2
+  },
+  {
+   "w": "anexo.",
+   "start": 45.2,
+   "end": 45.52
+  },
+  {
+   "w": "El",
+   "start": 45.58,
+   "end": 45.94
+  },
+  {
+   "w": "código",
+   "start": 45.94,
+   "end": 46.26
+  },
+  {
+   "w": "de",
+   "start": 46.26,
+   "end": 46.42
+  },
+  {
+   "w": "protección",
+   "start": 46.42,
+   "end": 46.74
+  },
+  {
+   "w": "al",
+   "start": 46.74,
+   "end": 46.86
+  },
+  {
+   "w": "consumidor",
+   "start": 46.86,
+   "end": 47.36
+  },
+  {
+   "w": "dice",
+   "start": 47.36,
+   "end": 47.82
+  },
+  {
+   "w": "que",
+   "start": 47.82,
+   "end": 48.12
+  },
+  {
+   "w": "la",
+   "start": 48.12,
+   "end": 48.24
+  },
+  {
+   "w": "publicidad",
+   "start": 48.24,
+   "end": 48.8
+  },
+  {
+   "w": "obliga",
+   "start": 48.8,
+   "end": 49.46
+  },
+  {
+   "w": "al",
+   "start": 49.46,
+   "end": 49.5
+  },
+  {
+   "w": "proveedor,",
+   "start": 49.5,
+   "end": 49.96
+  },
+  {
+   "w": "aunque",
+   "start": 49.98,
+   "end": 50.42
+  },
+  {
+   "w": "no",
+   "start": 50.42,
+   "end": 50.62
+  },
+  {
+   "w": "figure",
+   "start": 50.62,
+   "end": 50.9
+  },
+  {
+   "w": "en",
+   "start": 50.9,
+   "end": 51.02
+  },
+  {
+   "w": "el",
+   "start": 51.02,
+   "end": 51.16
+  },
+  {
+   "w": "contrato.",
+   "start": 51.16,
+   "end": 51.56
+  },
+  {
+   "w": "Guarda",
+   "start": 52.1,
+   "end": 52.58
+  },
+  {
+   "w": "los",
+   "start": 52.58,
+   "end": 52.78
+  },
+  {
+   "w": "folletos,",
+   "start": 52.78,
+   "end": 53.42
+  },
+  {
+   "w": "los",
+   "start": 53.56,
+   "end": 53.9
+  },
+  {
+   "w": "volantes,",
+   "start": 53.9,
+   "end": 54.54
+  },
+  {
+   "w": "los",
+   "start": 54.7,
+   "end": 54.96
+  },
+  {
+   "w": "correos",
+   "start": 54.96,
+   "end": 55.64
+  },
+  {
+   "w": "y",
+   "start": 55.64,
+   "end": 55.9
+  },
+  {
+   "w": "las",
+   "start": 55.9,
+   "end": 56.06
+  },
+  {
+   "w": "capturas",
+   "start": 56.06,
+   "end": 56.58
+  },
+  {
+   "w": "que",
+   "start": 56.58,
+   "end": 56.76
+  },
+  {
+   "w": "tienen",
+   "start": 56.76,
+   "end": 57.0
+  },
+  {
+   "w": "fecha.",
+   "start": 57.0,
+   "end": 57.42
+  },
+  {
+   "w": "Ahí",
+   "start": 57.48,
+   "end": 57.92
+  },
+  {
+   "w": "está",
+   "start": 57.92,
+   "end": 58.3
+  },
+  {
+   "w": "lo",
+   "start": 58.3,
+   "end": 58.72
+  },
+  {
+   "w": "que",
+   "start": 58.72,
+   "end": 58.86
+  },
+  {
+   "w": "requiere.",
+   "start": 58.86,
+   "end": 59.02
+  },
+  {
+   "w": "Realmente",
+   "start": 59.04,
+   "end": 59.42
+  },
+  {
+   "w": "te",
+   "start": 59.42,
+   "end": 59.56
+  },
+  {
+   "w": "vendieron.",
+   "start": 59.56,
+   "end": 59.96
+  }
+ ]
+}
