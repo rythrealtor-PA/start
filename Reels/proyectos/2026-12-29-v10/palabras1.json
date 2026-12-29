@@ -1,0 +1,1454 @@
+{
+ "source": "b1.mp4",
+ "engine": "faster-whisper",
+ "model": "large-v3",
+ "language": "es",
+ "duration": 85.750998,
+ "words": [
+  {
+   "w": "Hay",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "un",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "w": "supermercado",
+   "start": 0.18,
+   "end": 0.86
+  },
+  {
+   "w": "dentro",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "w": "de",
+   "start": 1.26,
+   "end": 1.46
+  },
+  {
+   "w": "tu",
+   "start": 1.46,
+   "end": 1.54
+  },
+  {
+   "w": "condominio",
+   "start": 1.54,
+   "end": 2.18
+  },
+  {
+   "w": "en",
+   "start": 2.18,
+   "end": 2.36
+  },
+  {
+   "w": "el",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "w": "mismo",
+   "start": 2.48,
+   "end": 2.74
+  },
+  {
+   "w": "terreno",
+   "start": 2.74,
+   "end": 3.14
+  },
+  {
+   "w": "y",
+   "start": 3.14,
+   "end": 3.4
+  },
+  {
+   "w": "sus",
+   "start": 3.4,
+   "end": 3.56
+  },
+  {
+   "w": "motores",
+   "start": 3.56,
+   "end": 4.12
+  },
+  {
+   "w": "no",
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "w": "te",
+   "start": 4.34,
+   "end": 4.42
+  },
+  {
+   "w": "dejan",
+   "start": 4.42,
+   "end": 4.7
+  },
+  {
+   "w": "dormir.",
+   "start": 4.7,
+   "end": 4.92
+  },
+  {
+   "w": "Muchos",
+   "start": 5.26,
+   "end": 5.7
+  },
+  {
+   "w": "condominios",
+   "start": 5.7,
+   "end": 6.18
+  },
+  {
+   "w": "tienen",
+   "start": 6.18,
+   "end": 6.5
+  },
+  {
+   "w": "un",
+   "start": 6.5,
+   "end": 6.86
+  },
+  {
+   "w": "local",
+   "start": 6.86,
+   "end": 7.12
+  },
+  {
+   "w": "comercial",
+   "start": 7.12,
+   "end": 7.44
+  },
+  {
+   "w": "en",
+   "start": 7.44,
+   "end": 8.0
+  },
+  {
+   "w": "el",
+   "start": 8.0,
+   "end": 8.1
+  },
+  {
+   "w": "mismo",
+   "start": 8.1,
+   "end": 8.38
+  },
+  {
+   "w": "terreno",
+   "start": 8.38,
+   "end": 8.9
+  },
+  {
+   "w": "que",
+   "start": 8.9,
+   "end": 9.14
+  },
+  {
+   "w": "el",
+   "start": 9.14,
+   "end": 9.18
+  },
+  {
+   "w": "de",
+   "start": 9.18,
+   "end": 9.28
+  },
+  {
+   "w": "las",
+   "start": 9.28,
+   "end": 9.4
+  },
+  {
+   "w": "torres.",
+   "start": 9.4,
+   "end": 9.78
+  },
+  {
+   "w": "Ese",
+   "start": 11.64,
+   "end": 12.08
+  },
+  {
+   "w": "local",
+   "start": 12.08,
+   "end": 12.26
+  },
+  {
+   "w": "no",
+   "start": 12.26,
+   "end": 12.64
+  },
+  {
+   "w": "es",
+   "start": 12.64,
+   "end": 12.8
+  },
+  {
+   "w": "un",
+   "start": 12.8,
+   "end": 12.94
+  },
+  {
+   "w": "vecino",
+   "start": 12.94,
+   "end": 13.44
+  },
+  {
+   "w": "externo,",
+   "start": 13.44,
+   "end": 14.16
+  },
+  {
+   "w": "es",
+   "start": 14.16,
+   "end": 14.28
+  },
+  {
+   "w": "un",
+   "start": 14.28,
+   "end": 14.4
+  },
+  {
+   "w": "propietario",
+   "start": 14.4,
+   "end": 14.78
+  },
+  {
+   "w": "más",
+   "start": 14.78,
+   "end": 15.06
+  },
+  {
+   "w": "sometido",
+   "start": 15.06,
+   "end": 15.86
+  },
+  {
+   "w": "al",
+   "start": 15.86,
+   "end": 16.04
+  },
+  {
+   "w": "mismo",
+   "start": 16.04,
+   "end": 16.28
+  },
+  {
+   "w": "reglamento",
+   "start": 16.28,
+   "end": 16.8
+  },
+  {
+   "w": "interno",
+   "start": 16.8,
+   "end": 17.36
+  },
+  {
+   "w": "que",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "w": "tú.",
+   "start": 17.6,
+   "end": 17.78
+  },
+  {
+   "w": "Esto",
+   "start": 17.9,
+   "end": 18.26
+  },
+  {
+   "w": "es",
+   "start": 18.26,
+   "end": 18.42
+  },
+  {
+   "w": "lo",
+   "start": 18.42,
+   "end": 18.58
+  },
+  {
+   "w": "que",
+   "start": 18.58,
+   "end": 18.7
+  },
+  {
+   "w": "tienes",
+   "start": 18.7,
+   "end": 18.88
+  },
+  {
+   "w": "que",
+   "start": 18.88,
+   "end": 19.0
+  },
+  {
+   "w": "saber.",
+   "start": 19.0,
+   "end": 19.26
+  },
+  {
+   "w": "Primero,",
+   "start": 19.38,
+   "end": 19.68
+  },
+  {
+   "w": "el",
+   "start": 19.7,
+   "end": 19.88
+  },
+  {
+   "w": "Código",
+   "start": 19.88,
+   "end": 20.14
+  },
+  {
+   "w": "Civil",
+   "start": 20.14,
+   "end": 20.4
+  },
+  {
+   "w": "prohíbe",
+   "start": 20.4,
+   "end": 20.88
+  },
+  {
+   "w": "los",
+   "start": 20.88,
+   "end": 20.98
+  },
+  {
+   "w": "ruidos,",
+   "start": 20.98,
+   "end": 21.38
+  },
+  {
+   "w": "los",
+   "start": 21.42,
+   "end": 21.56
+  },
+  {
+   "w": "humos",
+   "start": 21.56,
+   "end": 22.02
+  },
+  {
+   "w": "y",
+   "start": 22.02,
+   "end": 22.1
+  },
+  {
+   "w": "las",
+   "start": 22.1,
+   "end": 22.24
+  },
+  {
+   "w": "trepidaciones",
+   "start": 22.24,
+   "end": 22.76
+  },
+  {
+   "w": "que",
+   "start": 22.76,
+   "end": 23.16
+  },
+  {
+   "w": "excedan",
+   "start": 23.16,
+   "end": 23.52
+  },
+  {
+   "w": "la",
+   "start": 23.52,
+   "end": 23.62
+  },
+  {
+   "w": "tolerancia",
+   "start": 23.62,
+   "end": 24.24
+  },
+  {
+   "w": "que",
+   "start": 24.24,
+   "end": 24.44
+  },
+  {
+   "w": "se",
+   "start": 24.44,
+   "end": 24.54
+  },
+  {
+   "w": "deben",
+   "start": 24.54,
+   "end": 24.78
+  },
+  {
+   "w": "los",
+   "start": 24.78,
+   "end": 24.92
+  },
+  {
+   "w": "vecinos.",
+   "start": 24.92,
+   "end": 25.26
+  },
+  {
+   "w": "No",
+   "start": 25.26,
+   "end": 25.42
+  },
+  {
+   "w": "hace",
+   "start": 25.42,
+   "end": 25.52
+  },
+  {
+   "w": "falta",
+   "start": 25.52,
+   "end": 25.78
+  },
+  {
+   "w": "que",
+   "start": 25.78,
+   "end": 25.9
+  },
+  {
+   "w": "sea",
+   "start": 25.9,
+   "end": 26.02
+  },
+  {
+   "w": "un",
+   "start": 26.02,
+   "end": 26.12
+  },
+  {
+   "w": "delito",
+   "start": 26.12,
+   "end": 26.48
+  },
+  {
+   "w": "para",
+   "start": 26.48,
+   "end": 26.68
+  },
+  {
+   "w": "que",
+   "start": 26.68,
+   "end": 26.8
+  },
+  {
+   "w": "se",
+   "start": 26.8,
+   "end": 26.94
+  },
+  {
+   "w": "pueda",
+   "start": 26.94,
+   "end": 27.14
+  },
+  {
+   "w": "impedir.",
+   "start": 27.14,
+   "end": 27.6
+  },
+  {
+   "w": "Basta",
+   "start": 27.6,
+   "end": 28.02
+  },
+  {
+   "w": "con",
+   "start": 28.02,
+   "end": 28.24
+  },
+  {
+   "w": "que",
+   "start": 28.24,
+   "end": 28.36
+  },
+  {
+   "w": "sea",
+   "start": 28.36,
+   "end": 28.56
+  },
+  {
+   "w": "intolerable.",
+   "start": 28.56,
+   "end": 29.08
+  },
+  {
+   "w": "En",
+   "start": 29.08,
+   "end": 29.3
+  },
+  {
+   "w": "segundo",
+   "start": 29.3,
+   "end": 29.48
+  },
+  {
+   "w": "lugar,",
+   "start": 29.48,
+   "end": 29.8
+  },
+  {
+   "w": "el",
+   "start": 29.9,
+   "end": 30.04
+  },
+  {
+   "w": "límite",
+   "start": 30.04,
+   "end": 30.32
+  },
+  {
+   "w": "técnico.",
+   "start": 30.32,
+   "end": 30.78
+  },
+  {
+   "w": "En",
+   "start": 30.9,
+   "end": 31.2
+  },
+  {
+   "w": "una",
+   "start": 31.2,
+   "end": 31.36
+  },
+  {
+   "w": "zona",
+   "start": 31.36,
+   "end": 31.54
+  },
+  {
+   "w": "residencial",
+   "start": 31.54,
+   "end": 32.24
+  },
+  {
+   "w": "y",
+   "start": 32.24,
+   "end": 32.5
+  },
+  {
+   "w": "también",
+   "start": 32.5,
+   "end": 32.7
+  },
+  {
+   "w": "en",
+   "start": 32.7,
+   "end": 32.94
+  },
+  {
+   "w": "una",
+   "start": 32.94,
+   "end": 33.06
+  },
+  {
+   "w": "zona",
+   "start": 33.06,
+   "end": 33.28
+  },
+  {
+   "w": "mixta",
+   "start": 33.28,
+   "end": 33.78
+  },
+  {
+   "w": "con",
+   "start": 33.78,
+   "end": 33.88
+  },
+  {
+   "w": "comercio,",
+   "start": 33.88,
+   "end": 34.48
+  },
+  {
+   "w": "de",
+   "start": 34.5,
+   "end": 34.68
+  },
+  {
+   "w": "noche",
+   "start": 34.68,
+   "end": 35.02
+  },
+  {
+   "w": "no",
+   "start": 35.02,
+   "end": 35.36
+  },
+  {
+   "w": "se",
+   "start": 35.36,
+   "end": 35.48
+  },
+  {
+   "w": "pueden",
+   "start": 35.48,
+   "end": 35.72
+  },
+  {
+   "w": "superar",
+   "start": 35.72,
+   "end": 36.3
+  },
+  {
+   "w": "los",
+   "start": 36.3,
+   "end": 36.52
+  },
+  {
+   "w": "50",
+   "start": 36.52,
+   "end": 36.86
+  },
+  {
+   "w": "decibeles.",
+   "start": 36.86,
+   "end": 37.46
+  },
+  {
+   "w": "Y",
+   "start": 37.62,
+   "end": 37.78
+  },
+  {
+   "w": "en",
+   "start": 37.78,
+   "end": 37.8
+  },
+  {
+   "w": "tercer",
+   "start": 37.8,
+   "end": 38.02
+  },
+  {
+   "w": "lugar,",
+   "start": 38.02,
+   "end": 38.3
+  },
+  {
+   "w": "si",
+   "start": 38.46,
+   "end": 38.62
+  },
+  {
+   "w": "el",
+   "start": 38.62,
+   "end": 38.74
+  },
+  {
+   "w": "reglamento",
+   "start": 38.74,
+   "end": 39.08
+  },
+  {
+   "w": "interno",
+   "start": 39.08,
+   "end": 39.58
+  },
+  {
+   "w": "exige",
+   "start": 39.58,
+   "end": 40.08
+  },
+  {
+   "w": "la",
+   "start": 40.08,
+   "end": 40.26
+  },
+  {
+   "w": "aprobación",
+   "start": 40.26,
+   "end": 40.72
+  },
+  {
+   "w": "previa",
+   "start": 40.72,
+   "end": 41.18
+  },
+  {
+   "w": "de",
+   "start": 41.18,
+   "end": 41.26
+  },
+  {
+   "w": "la",
+   "start": 41.26,
+   "end": 41.34
+  },
+  {
+   "w": "Junta",
+   "start": 41.34,
+   "end": 41.68
+  },
+  {
+   "w": "General",
+   "start": 41.68,
+   "end": 41.94
+  },
+  {
+   "w": "para",
+   "start": 41.94,
+   "end": 42.3
+  },
+  {
+   "w": "cualquier",
+   "start": 42.3,
+   "end": 42.82
+  },
+  {
+   "w": "obra",
+   "start": 42.82,
+   "end": 43.22
+  },
+  {
+   "w": "que",
+   "start": 43.22,
+   "end": 43.48
+  },
+  {
+   "w": "afecte",
+   "start": 43.48,
+   "end": 43.8
+  },
+  {
+   "w": "los",
+   "start": 43.8,
+   "end": 43.88
+  },
+  {
+   "w": "bienes",
+   "start": 43.88,
+   "end": 44.16
+  },
+  {
+   "w": "comunes",
+   "start": 44.16,
+   "end": 44.74
+  },
+  {
+   "w": "o",
+   "start": 44.74,
+   "end": 44.8
+  },
+  {
+   "w": "el",
+   "start": 44.8,
+   "end": 44.88
+  },
+  {
+   "w": "aspecto",
+   "start": 44.88,
+   "end": 45.38
+  },
+  {
+   "w": "exterior,",
+   "start": 45.38,
+   "end": 45.58
+  },
+  {
+   "w": "una",
+   "start": 45.86,
+   "end": 46.16
+  },
+  {
+   "w": "obra",
+   "start": 46.16,
+   "end": 46.5
+  },
+  {
+   "w": "sin",
+   "start": 46.5,
+   "end": 46.76
+  },
+  {
+   "w": "ese",
+   "start": 46.76,
+   "end": 46.98
+  },
+  {
+   "w": "acuerdo",
+   "start": 46.98,
+   "end": 47.28
+  },
+  {
+   "w": "no",
+   "start": 47.28,
+   "end": 47.76
+  },
+  {
+   "w": "tiene",
+   "start": 47.76,
+   "end": 47.98
+  },
+  {
+   "w": "permiso",
+   "start": 47.98,
+   "end": 48.38
+  },
+  {
+   "w": "de",
+   "start": 48.38,
+   "end": 48.46
+  },
+  {
+   "w": "la",
+   "start": 48.46,
+   "end": 48.54
+  },
+  {
+   "w": "Junta.",
+   "start": 48.54,
+   "end": 48.88
+  },
+  {
+   "w": "En",
+   "start": 49.02,
+   "end": 49.18
+  },
+  {
+   "w": "cuarto",
+   "start": 49.18,
+   "end": 49.34
+  },
+  {
+   "w": "lugar,",
+   "start": 49.34,
+   "end": 49.62
+  },
+  {
+   "w": "la",
+   "start": 49.8,
+   "end": 49.98
+  },
+  {
+   "w": "municipalidad.",
+   "start": 49.98,
+   "end": 50.68
+  },
+  {
+   "w": "Si",
+   "start": 50.72,
+   "end": 50.9
+  },
+  {
+   "w": "ya",
+   "start": 50.9,
+   "end": 51.1
+  },
+  {
+   "w": "constató",
+   "start": 51.1,
+   "end": 51.64
+  },
+  {
+   "w": "el",
+   "start": 51.64,
+   "end": 51.72
+  },
+  {
+   "w": "ruido",
+   "start": 51.72,
+   "end": 52.06
+  },
+  {
+   "w": "y",
+   "start": 52.06,
+   "end": 52.2
+  },
+  {
+   "w": "la",
+   "start": 52.2,
+   "end": 52.34
+  },
+  {
+   "w": "empresa",
+   "start": 52.34,
+   "end": 52.62
+  },
+  {
+   "w": "se",
+   "start": 52.62,
+   "end": 52.84
+  },
+  {
+   "w": "comprometió",
+   "start": 52.84,
+   "end": 53.54
+  },
+  {
+   "w": "a",
+   "start": 53.54,
+   "end": 53.62
+  },
+  {
+   "w": "corregirlo,",
+   "start": 53.62,
+   "end": 54.16
+  },
+  {
+   "w": "ese",
+   "start": 54.28,
+   "end": 54.54
+  },
+  {
+   "w": "incumplimiento",
+   "start": 54.54,
+   "end": 55.14
+  },
+  {
+   "w": "consta",
+   "start": 55.14,
+   "end": 55.82
+  },
+  {
+   "w": "en",
+   "start": 55.82,
+   "end": 55.86
+  },
+  {
+   "w": "un",
+   "start": 55.86,
+   "end": 55.94
+  },
+  {
+   "w": "acta.",
+   "start": 55.94,
+   "end": 56.32
+  },
+  {
+   "w": "Y",
+   "start": 56.34,
+   "end": 56.46
+  },
+  {
+   "w": "la",
+   "start": 56.46,
+   "end": 56.54
+  },
+  {
+   "w": "municipalidad",
+   "start": 56.54,
+   "end": 57.22
+  },
+  {
+   "w": "tiene",
+   "start": 57.22,
+   "end": 57.52
+  },
+  {
+   "w": "el",
+   "start": 57.52,
+   "end": 57.7
+  },
+  {
+   "w": "deber",
+   "start": 57.7,
+   "end": 57.88
+  },
+  {
+   "w": "de",
+   "start": 57.88,
+   "end": 58.04
+  },
+  {
+   "w": "fiscalizar.",
+   "start": 58.04,
+   "end": 58.64
+  },
+  {
+   "w": "Y",
+   "start": 58.64,
+   "end": 58.9
+  },
+  {
+   "w": "puede",
+   "start": 58.9,
+   "end": 59.1
+  },
+  {
+   "w": "dictar",
+   "start": 59.1,
+   "end": 59.52
+  },
+  {
+   "w": "una",
+   "start": 59.52,
+   "end": 59.62
+  },
+  {
+   "w": "medida",
+   "start": 59.62,
+   "end": 59.86
+  },
+  {
+   "w": "previsional",
+   "start": 59.86,
+   "end": 60.4
+  },
+  {
+   "w": "para",
+   "start": 60.4,
+   "end": 60.72
+  },
+  {
+   "w": "paralizar",
+   "start": 60.72,
+   "end": 61.22
+  },
+  {
+   "w": "la",
+   "start": 61.22,
+   "end": 61.44
+  },
+  {
+   "w": "obra",
+   "start": 61.44,
+   "end": 61.66
+  },
+  {
+   "w": "mientras",
+   "start": 61.66,
+   "end": 62.18
+  },
+  {
+   "w": "se",
+   "start": 62.18,
+   "end": 62.42
+  },
+  {
+   "w": "investiga.",
+   "start": 62.42,
+   "end": 62.94
+  },
+  {
+   "w": "E",
+   "start": 62.94,
+   "end": 63.02
+  },
+  {
+   "w": "incluso",
+   "start": 63.02,
+   "end": 63.28
+  },
+  {
+   "w": "puede",
+   "start": 63.28,
+   "end": 63.78
+  },
+  {
+   "w": "determinar",
+   "start": 63.78,
+   "end": 64.26
+  },
+  {
+   "w": "la",
+   "start": 64.26,
+   "end": 64.38
+  },
+  {
+   "w": "clausura",
+   "start": 64.38,
+   "end": 64.78
+  },
+  {
+   "w": "temporal",
+   "start": 64.78,
+   "end": 65.04
+  },
+  {
+   "w": "por",
+   "start": 65.04,
+   "end": 65.34
+  },
+  {
+   "w": "ruidos.",
+   "start": 65.34,
+   "end": 65.64
+  },
+  {
+   "w": "Y",
+   "start": 65.68,
+   "end": 65.82
+  },
+  {
+   "w": "la",
+   "start": 65.82,
+   "end": 65.88
+  },
+  {
+   "w": "paralización",
+   "start": 65.88,
+   "end": 66.38
+  },
+  {
+   "w": "también",
+   "start": 66.38,
+   "end": 66.8
+  },
+  {
+   "w": "la",
+   "start": 66.8,
+   "end": 66.96
+  },
+  {
+   "w": "puede",
+   "start": 66.96,
+   "end": 67.1
+  },
+  {
+   "w": "ordenar",
+   "start": 67.1,
+   "end": 67.34
+  },
+  {
+   "w": "un",
+   "start": 67.34,
+   "end": 67.46
+  },
+  {
+   "w": "juez",
+   "start": 67.46,
+   "end": 67.78
+  },
+  {
+   "w": "o",
+   "start": 67.78,
+   "end": 67.84
+  },
+  {
+   "w": "una",
+   "start": 67.84,
+   "end": 68.06
+  },
+  {
+   "w": "medida",
+   "start": 68.06,
+   "end": 68.28
+  },
+  {
+   "w": "cautelar.",
+   "start": 68.28,
+   "end": 68.68
+  },
+  {
+   "w": "Un",
+   "start": 68.7,
+   "end": 68.84
+  },
+  {
+   "w": "negocio",
+   "start": 68.84,
+   "end": 69.3
+  },
+  {
+   "w": "puede",
+   "start": 69.3,
+   "end": 69.5
+  },
+  {
+   "w": "operar",
+   "start": 69.5,
+   "end": 69.96
+  },
+  {
+   "w": "dentro",
+   "start": 69.96,
+   "end": 70.28
+  },
+  {
+   "w": "de",
+   "start": 70.28,
+   "end": 70.44
+  },
+  {
+   "w": "un",
+   "start": 70.44,
+   "end": 70.52
+  },
+  {
+   "w": "condominio,",
+   "start": 70.52,
+   "end": 71.02
+  },
+  {
+   "w": "pero",
+   "start": 71.04,
+   "end": 71.28
+  },
+  {
+   "w": "no",
+   "start": 71.28,
+   "end": 71.56
+  },
+  {
+   "w": "por",
+   "start": 71.56,
+   "end": 71.84
+  },
+  {
+   "w": "encima",
+   "start": 71.84,
+   "end": 72.18
+  },
+  {
+   "w": "de",
+   "start": 72.18,
+   "end": 72.38
+  },
+  {
+   "w": "quienes",
+   "start": 72.38,
+   "end": 72.62
+  },
+  {
+   "w": "viven",
+   "start": 72.62,
+   "end": 73.06
+  },
+  {
+   "w": "en",
+   "start": 73.06,
+   "end": 73.22
+  },
+  {
+   "w": "él.",
+   "start": 73.22,
+   "end": 73.4
+  },
+  {
+   "w": "La",
+   "start": 73.42,
+   "end": 73.52
+  },
+  {
+   "w": "licencia",
+   "start": 73.52,
+   "end": 73.92
+  },
+  {
+   "w": "de",
+   "start": 73.92,
+   "end": 73.96
+  },
+  {
+   "w": "funcionamiento",
+   "start": 73.96,
+   "end": 74.5
+  },
+  {
+   "w": "le",
+   "start": 74.5,
+   "end": 74.66
+  },
+  {
+   "w": "permite",
+   "start": 74.66,
+   "end": 74.9
+  },
+  {
+   "w": "vender,",
+   "start": 74.9,
+   "end": 75.3
+  },
+  {
+   "w": "no",
+   "start": 75.44,
+   "end": 75.64
+  },
+  {
+   "w": "le",
+   "start": 75.64,
+   "end": 75.74
+  },
+  {
+   "w": "permite",
+   "start": 75.74,
+   "end": 76.08
+  },
+  {
+   "w": "hacer",
+   "start": 76.08,
+   "end": 76.28
+  },
+  {
+   "w": "ruido",
+   "start": 76.28,
+   "end": 76.6
+  },
+  {
+   "w": "de",
+   "start": 76.6,
+   "end": 76.64
+  },
+  {
+   "w": "noche,",
+   "start": 76.64,
+   "end": 76.86
+  },
+  {
+   "w": "ni",
+   "start": 77.0,
+   "end": 77.16
+  },
+  {
+   "w": "hacer",
+   "start": 77.16,
+   "end": 77.34
+  },
+  {
+   "w": "obra",
+   "start": 77.34,
+   "end": 77.8
+  },
+  {
+   "w": "sin",
+   "start": 77.8,
+   "end": 78.0
+  },
+  {
+   "w": "la",
+   "start": 78.0,
+   "end": 78.12
+  },
+  {
+   "w": "Junta.",
+   "start": 78.12,
+   "end": 78.46
+  },
+  {
+   "w": "El",
+   "start": 78.54,
+   "end": 78.72
+  },
+  {
+   "w": "derecho",
+   "start": 78.72,
+   "end": 79.0
+  },
+  {
+   "w": "de",
+   "start": 79.0,
+   "end": 79.14
+  },
+  {
+   "w": "los",
+   "start": 79.14,
+   "end": 79.2
+  },
+  {
+   "w": "propietarios",
+   "start": 79.2,
+   "end": 79.66
+  },
+  {
+   "w": "a",
+   "start": 79.66,
+   "end": 79.78
+  },
+  {
+   "w": "su",
+   "start": 79.78,
+   "end": 79.86
+  },
+  {
+   "w": "descanso",
+   "start": 79.86,
+   "end": 80.4
+  },
+  {
+   "w": "y",
+   "start": 80.4,
+   "end": 80.48
+  },
+  {
+   "w": "a",
+   "start": 80.48,
+   "end": 80.56
+  },
+  {
+   "w": "decidir",
+   "start": 80.56,
+   "end": 81.02
+  },
+  {
+   "w": "sobre",
+   "start": 81.02,
+   "end": 81.16
+  },
+  {
+   "w": "bienes",
+   "start": 81.16,
+   "end": 81.54
+  },
+  {
+   "w": "comunes",
+   "start": 81.54,
+   "end": 82.06
+  },
+  {
+   "w": "no",
+   "start": 82.06,
+   "end": 82.28
+  },
+  {
+   "w": "se",
+   "start": 82.28,
+   "end": 82.44
+  },
+  {
+   "w": "negocia",
+   "start": 82.44,
+   "end": 82.82
+  },
+  {
+   "w": "por",
+   "start": 82.82,
+   "end": 83.02
+  },
+  {
+   "w": "la",
+   "start": 83.02,
+   "end": 83.2
+  },
+  {
+   "w": "venta",
+   "start": 83.2,
+   "end": 83.58
+  },
+  {
+   "w": "que",
+   "start": 83.58,
+   "end": 83.66
+  },
+  {
+   "w": "pierde",
+   "start": 83.66,
+   "end": 84.16
+  },
+  {
+   "w": "un",
+   "start": 84.16,
+   "end": 84.36
+  },
+  {
+   "w": "supermercado.",
+   "start": 84.36,
+   "end": 85.02
+  }
+ ]
+}
