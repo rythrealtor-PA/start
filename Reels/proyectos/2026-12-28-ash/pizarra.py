@@ -1,6 +1,6 @@
 """Pizarra explicativa del V1 (3.40–12.05 s): oferta $300,000 vs. tasación $290,000 (barra casi llena) → diferencia $10,000.
 Va centrada de la cara hacia abajo (y 650–1290); esos segundos los subtítulos van arriba de la cabeza (cab.py SUBA).
-Uso: python3 pizarra.py f1.mp4 g1.mp4  (cuadros PNG en fr/ y overlay)."""
+Uso: python3 pizarra.py f1.mp4 g1.mp4 [crf]  (cuadros PNG en fr/ y overlay)."""
 import os, sys, shutil, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 P = os.path.dirname(os.path.abspath(__file__))
@@ -61,4 +61,4 @@ if __name__ == "__main__":
     if len(sys.argv) > 2:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", sys.argv[1], "-framerate", str(FPS), "-i", f"{fr}/%04d.png", "-filter_complex",
                         f"[1:v]setpts=PTS-STARTPTS+{T0}/TB[o];[0:v][o]overlay={BX - M}:{BY - M}:eof_action=pass:format=auto,format=yuv420p",
-                        "-c:v", "libx264", "-crf", "14", "-c:a", "copy", sys.argv[2]], check=True)
+                        "-c:v", "libx264", "-crf", sys.argv[3] if len(sys.argv) > 3 else "14", "-c:a", "copy", sys.argv[2]], check=True)
