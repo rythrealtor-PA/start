@@ -38,7 +38,11 @@ Little text, fast pace, made to be viral.
   myth/fact slides): cover 3.5 s, other slides 3 s (5 slides = 15.5 s). Never more than 16 s in total.
 - Images stay still (no zoom).
 - Transition between slides: a quick, simple swipe with a light whoosh sound.
-- Built with `scripts/reel_c1.py slidesdir out.mp4` (0.28 s push-left swipe, whoosh centred on it).
+- Seconds per slide follow the words on it: about 0.8 s to see the image plus 3.5 words per second
+  (cover at least 3.5 s, other slides at least 3 s, last slide at least 3.5 s).
+- Background music: one royalty-free track per reel (see `MUSIC.md`), faded in/out, whooshes on top, -14 LUFS.
+- Built with `scripts/reel_c1.py slidesdir out.mp4 --durs ... --music track.mp3 --music-start S`
+  (0.28 s push-left swipe, whoosh centred on it; whooshes from `scripts/make_sfx.py`).
   A longer legal/disclaimer last slide can get more time with `--last 4`.
 
 ## Carrusel 2 Framed Photo
