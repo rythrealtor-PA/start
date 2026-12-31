@@ -7,21 +7,21 @@ Message: simple, realistic, positive. Real data anchor: AirDNA puts the average 
 
 ## Texto para grabar
 [ESCENA 1]
-Can a $250,000 cabin in the Poconos pay for itself as an Airbnb? Let's do simple math.
+Can a $250,000 Poconos cabin pay for itself as an Airbnb? Let's do the math.
 [ESCENA 2]
-The average Airbnb in the Poconos made about $55,000 last year. But let's be careful, and use smaller numbers.
+The average Poconos Airbnb made about $55,000 last year. We'll use smaller numbers, to be safe.
 [ESCENA 3]
 $250 a night, 14 nights a month. That's $3,500 a month. $42,000 a year.
 [ESCENA 4]
 Now the costs. Taxes, about $5,000. Insurance, $2,000. Heat, power and internet, $4,000.
 [ESCENA 5]
-Repairs and supplies, $3,000. And Airbnb's fee, about $1,300. The cleaning? The guest's cleaning fee usually covers it.
+Repairs and supplies, $3,000. Airbnb's fee, about $1,300. Cleaning? The guest's cleaning fee covers it.
 [ESCENA 6]
 That's about $15,300 a year in costs.
 [ESCENA 7]
 So you keep about $26,700 a year. That's about $2,200 a month, before your mortgage.
 [ESCENA 8]
-Now the only question is: is your mortgage less than $2,200 a month? If it is, your guests pay the mortgage, the bills, and you keep the rest.
+So the only question is: is your mortgage less than $2,200 a month? If it is, your guests pay it.
 [ESCENA 9]
 And you own a cabin in the Poconos you can enjoy too.
 [ESCENA 10]
