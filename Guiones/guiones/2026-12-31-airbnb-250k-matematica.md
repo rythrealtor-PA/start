@@ -1,63 +1,51 @@
-# Is a $250,000 Airbnb really a good investment? (AI animated, made with Claude Code)
+# Can a $250,000 Poconos cabin pay for itself as an Airbnb? (AI animated, made with Claude Code) — v2
 | Format | Length | Style | Voice | Music / SFX |
 |---|---|---|---|---|
-| 9:16 Reels/TikTok/Shorts | ~70 s | Clean whiteboard / flat drawing; a house in the center, numbers animate in a running tally on the right | ElevenLabs **Chris** (friendly, clear), stability ~45% | Optional soft background; "cha-ching" only if wanted |
+| 9:16 Reels/TikTok/Shorts | ~60 s | Clean drawing: cabin on the left, a simple "money board" on the right; yearly numbers, big and round | ElevenLabs **Chris** (friendly, clear), stability ~45% | Soft, upbeat background (optional) |
 
-All numbers are a teaching EXAMPLE, not a promise. No mortgage rate or payment is shown (ad rules): the video shows what's left BEFORE the mortgage.
+Message: simple, realistic, positive. Real data anchor: AirDNA puts the average Poconos rental at about $55,200/yr, 43% occupancy, $397 average nightly rate (Aug 2026, via PoconoVacationHomeSales). Our example is BELOW average on purpose (a smaller cabin). No mortgage rate, payment or down payment is stated (ad rules); the video asks "is your mortgage less than $2,200?".
 
 ## Texto para grabar
 [ESCENA 1]
-Is a $250,000 Airbnb in the Poconos a good investment? Let's do the math.
+Can a $250,000 cabin in the Poconos pay for itself as an Airbnb? Let's do simple math.
 [ESCENA 2]
-$200 a night, 15 nights a month.
+The average Airbnb in the Poconos made about $55,000 last year. But let's be careful, and use smaller numbers.
 [ESCENA 3]
-That's $3,000 a month. Sounds great, right?
+$250 a night, 14 nights a month. That's $3,500 a month. $42,000 a year.
 [ESCENA 4]
-But that's not what you keep.
+Now the costs. Taxes, about $5,000. Insurance, $2,000. Heat, power and internet, $4,000.
 [ESCENA 5]
-Cleaning: $600.
+Repairs and supplies, $3,000. And Airbnb's fee, about $1,300. The cleaning? The guest's cleaning fee usually covers it.
 [ESCENA 6]
-A manager, about 20%: another $600.
+That's about $15,300 a year in costs.
 [ESCENA 7]
-Heat, power and internet in a Poconos winter: $400.
+So you keep about $26,700 a year. That's about $2,200 a month, before your mortgage.
 [ESCENA 8]
-Taxes, insurance, Airbnb's fee and repairs: about $840.
+Now the only question is: is your mortgage less than $2,200 a month? If it is, your guests pay the mortgage, the bills, and you keep the rest.
 [ESCENA 9]
-That's $2,440 in costs. You have $560 left.
+And you own a cabin in the Poconos you can enjoy too.
 [ESCENA 10]
-And that $560 still has to pay your mortgage.
-[ESCENA 11]
-If your mortgage is more than that, you lose money every month.
-[ESCENA 12]
-But book 20 nights instead of 15, and you make $4,000. That changes everything.
-[ESCENA 13]
-So run the real numbers before you buy.
-[ESCENA 14]
-Want me to run them on a house you're looking at? Comment AIRBNB.
+Want me to run the numbers on a real cabin? Comment AIRBNB.
 
 ## Scenes: what we see
-STYLE = clean white background, simple flat drawing with thin black lines and a few green and red touches. A cute 2-story Poconos cabin with a triangle roof in the left half of the screen. A "money board" (a simple list) on the right half where numbers appear one by one. Big, bold numbers. Vertical 9:16.
+STYLE = clean white background, simple flat drawing, thin black lines, green for money in, red for money out. A cute small Poconos cabin with a triangle roof, a deck and trees on the left half. On the right half a "money board" where ONE number appears at a time, big and bold. Vertical 9:16.
 
 | # | What we see | On-screen numbers / text |
 |---|---|---|
-| 1 | The cabin draws itself. A price tag hangs from the roof. | $250,000 · "GOOD INVESTMENT?" |
-| 2 | A calendar appears next to the house; 15 days get a green check, one by one. A moon icon with "$200". | $200 / night · 15 nights |
-| 3 | The 15 checks fly into a green money stack. | 15 × $200 = **$3,000 / month** |
-| 4 | A pair of scissors appears over the $3,000. | "WHAT YOU KEEP?" |
-| 5 | A mop and bucket icon. A red line appears on the money board. | Cleaning − $600 |
-| 6 | A person with a phone and keys (manager). | Manager (20%) − $600 |
-| 7 | A snowflake, a light bulb and a Wi-Fi icon. Snow falls on the cabin. | Heat, power, internet − $400 |
-| 8 | 4 small icons pop in fast: a government building, a shield, a phone app, a toolbox. | Taxes − $450 · Insurance − $150 · Airbnb fee − $90 · Repairs − $150 (= − $840) |
-| 9 | All the red lines add up; the $3,000 stack shrinks to a small pile. | Costs = $2,440 · **Left: $560** |
-| 10 | A bank building appears and points at the small pile. | "BEFORE YOUR MORTGAGE" |
-| 11 | The pile goes to the bank; a red arrow points down. | Mortgage > $560 = ❌ losing money |
-| 12 | The calendar fills to 20 green checks; the money stack grows to $4,000. | 20 × $200 = $4,000 |
-| 13 | A calculator and a magnifying glass over the cabin. A small map pin "Poconos". | "RUN THE NUMBERS FIRST" |
-| 14 | The cabin with lights on, Ashwood logo. | Comment "AIRBNB" · *Example numbers only. Results vary.* |
+| 1 | The cabin draws itself with a price tag on the roof. A question mark pops above it. | $250,000 CABIN · PAYS FOR ITSELF? |
+| 2 | A small map of the Poconos with a green bar chart. | Poconos average: ~$55,000/yr |
+| 3 | A calendar with 14 green checks; the checks turn into a green money stack. | $250 × 14 nights = $3,500/mo → **$42,000/yr** |
+| 4 | 3 red icons slide in one by one: a government building, a shield, a snowflake with a light bulb. | Taxes − $5,000 · Insurance − $2,000 · Utilities − $4,000 |
+| 5 | A toolbox and a phone app icon slide in. A broom with a green check (guest pays). | Repairs − $3,000 · Airbnb fee − $1,300 · Cleaning = guest fee ✅ |
+| 6 | The red icons stack together. | Costs: **$15,300/yr** |
+| 7 | The green stack gets smaller but stays BIG; a happy face on the cabin. | You keep: **$26,700/yr ≈ $2,200/mo** (before mortgage) |
+| 8 | A simple scale: on one side "$2,200", on the other "Mortgage". The $2,200 side is heavier; the leftover coins drop into a wallet. | Mortgage < $2,200 = ✅ Guests pay it |
+| 9 | A couple on the deck with coffee, snow on the trees, smoke from the chimney. | + a Poconos cabin you can use |
+| 10 | The cabin with lights on, Ashwood logo. | Comment "AIRBNB" · *Example numbers. Results vary.* |
 
 ## Notes
-- Fact check before posting: real Monroe County taxes, insurance and nightly rates vary a lot by house and township. Replace the example numbers with real comps if you want a "real house" version.
-- Mention in caption: check the township short-term rental rules first (link to the Airbnb whiteboard video).
-- Caption: $3,000 a month sounds great… until you do the math 👀 Save this before you buy an Airbnb. Comment AIRBNB and I'll run the numbers on a real house. *Example only. Not financial advice.*
-- Title: "Is a $250K Airbnb a good investment?"
+- Fact check before posting: taxes and insurance change by township and house; check the township STR permit rules first (see the Airbnb whiteboard video).
+- If you hire a manager, plan on about 20% of revenue (mention in comments or a follow-up video).
+- Caption: Can a $250K Poconos cabin pay for itself? 🏡 Here's the simple math (with numbers BELOW the Poconos average, to be safe). Comment AIRBNB and I'll run the numbers on a real cabin. *Example only. Not financial advice. Average data: AirDNA, Aug 2026.*
+- Title: "Can a $250K Poconos cabin pay for itself?"
 - Legal end card: Ashwood Real Estate · Licensed in PA.
