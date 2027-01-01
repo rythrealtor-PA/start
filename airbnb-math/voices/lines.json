@@ -1,0 +1,72 @@
+[
+ {
+  "id": "a01",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "Did you know the average Airbnb in the Poconos made about $55,000 last year?"
+ },
+ {
+  "id": "a02",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "Let's take a $250,000 cabin, and use smaller numbers, to be safe."
+ },
+ {
+  "id": "a03",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "$250 a night, 14 nights a month. That's $3,500 a month. $42,000 a year."
+ },
+ {
+  "id": "a04",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "Now the costs. Taxes, about $5,000. Insurance, $2,000. Heat, power and internet, $4,000."
+ },
+ {
+  "id": "a05",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "Repairs and supplies, $3,000. Airbnb's fee, about $1,300. Cleaning? The guest's cleaning fee covers it."
+ },
+ {
+  "id": "a06",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "That's about $15,300 a year in costs."
+ },
+ {
+  "id": "a07",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "So you keep about $26,700 a year. That's about $2,200 a month, before your mortgage."
+ },
+ {
+  "id": "a08",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "So the only question is: is your mortgage less than $2,200 a month? If it is, your guests pay it."
+ },
+ {
+  "id": "a09",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "And you own a cabin in the Poconos you can enjoy too."
+ },
+ {
+  "id": "a10",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "Want me to run the numbers on a real cabin? Comment AIRBNB."
+ }
+]
