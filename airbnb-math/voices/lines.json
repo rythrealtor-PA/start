@@ -68,5 +68,26 @@
   "model": "eleven_v4",
   "stability": 0.45,
   "text": "Want me to run the numbers on a real cabin? Comment AIRBNB."
+ },
+ {
+  "id": "b01",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "You could have a vacation home\u2026 a place to retire one day\u2026 and a money-making machine."
+ },
+ {
+  "id": "b02",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "In the Poconos, the average Airbnb makes about $55,000 a year. Let's take a $250,000 cabin, and use smaller numbers, to be safe."
+ },
+ {
+  "id": "b09",
+  "voice": "Chris (iP95p4xoKVk53GoZ742B)",
+  "model": "eleven_v4",
+  "stability": 0.45,
+  "text": "A vacation home, a place to retire, and a money-making machine. All in one cabin."
  }
 ]

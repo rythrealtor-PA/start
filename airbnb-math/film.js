@@ -38,24 +38,48 @@ export async function build(V) {
   const shots = [];
   const shot = o => { shots.push({ focus: [540, 800], zoom: [1, 1.05], bumps: [], shakes: [], ...o }); };
 
-  if (V === 'A') buildA(); else buildB();
+  buildMain();
 
-  // ═════════════════════════ VERSION A
-  function buildA() {
-    const a1 = S.a01, tMap = wS('a01', 'average') - .04, tZ0 = wS('a01', 'about') - .34, tCab = wS('a01', 'about'), t55 = wS('a01', '$55,000');
+  // ═════════════════════════ both versions (A: "Did you know…" hook; B: "3 things" hook + 3-strip recap)
+  function buildMain() {
+    // shared: the map's cabins, the bill bursts, the deck couple, the three hook worlds
+    const PIN = [-70, -10], ICONS = [];
+    for (let i = 0; ICONS.length < 30 && i < 400; i++) { const x = (hash(i * 1.37 + .2) - .5) * 600, y = (hash(i * 2.91 + .7) - .5) * 560; if (Math.hypot(x, y * 1.02) > 330 || Math.hypot(x - 150, (y - 170) * 1.7) < 175 || y > 200 && x < 120) continue; if (ICONS.some(q => Math.hypot(q.x - x, q.y - y) < 58)) continue; ICONS.push({ x, y, d: Math.hypot(x - PIN[0], y - PIN[1]) }); }
+    const mapWorld = (c, t, tPin, tRip) => { c.fillStyle = '#E4EFF7'; c.fillRect(0, 0, SW, SH); at(c, 540, 740, 1.02, 0, () => { A.pocoMap(c, t);
+      for (const q of ICONS) { const k = pop(t, tRip + q.d / 420 * .7, .22, 2.6); if (k > 0) at(c, q.x, q.y + 10, k * 1.15, 0, () => A.miniCabin(c)); }
+      const u = inv(tPin, tPin + .5, t); if (t >= tPin) at(c, PIN[0], PIN[1] - (1 - bounce(u)) * 700, 1, 0, () => { c.globalAlpha = .25; ell(c, 0, 4, 34 * bounce(u), 9); fs(c, '#000', 0); c.globalAlpha = 1; A.pin(c); }); }); };
+    const mkBurst = (n, spd) => Array.from({ length: n }, (_, i) => { const w = [[-90, -223], [0, -223], [90, -223], [-98, -102], [98, -102], [0, -372], [98, -470]][i % 7]; return { x: w[0], y: w[1], vx: (hash(i * 3.7) - .5) * 900 * spd, vy: (-500 - hash(i * 1.9) * 700) * spd, r: (hash(i) - .5) * 6, s: .9 + hash(i * 6.1) * .5 }; });
+    const burstOf = B => (c, t, t0, cx, cy, s) => { if (t < t0) return; const u = t - t0; for (const b of B) { const drag = 1 - Math.exp(-u * 2.2), vx = b.vx / 2.2 * drag, fall = b.vy / 2.2 * drag + 160 * u;
+      at(c, cx + (b.x + vx) * s, cy + (b.y + fall) * s, b.s, b.r * u * .5 + b.r * .2 + Math.sin(u * 3 + b.r) * .4, () => A.bill(c)); } };
+    const deckCouple = (c, t) => { at(c, -110, -26, .62, 0, () => A.person(c, { coat: C.red, long: true, beanie: '#3F7FD6', mug: '#fff', t })); at(c, 20, -26, .64, 0, () => A.person(c, { coat: '#2E7D5B', scarf: '#F2C14E', mug: '#F2C14E', t: t + .4 })); };
+    const rockers = (c, t) => { c.save(); c.beginPath(); c.rect(-400, -700, 800, 674); c.clip();
+      [[-112, 0, '#8E6CCF', true], [42, 1.3, '#3F7FD6', false]].forEach(([x, ph, coat, long]) => { const r = Math.sin(t * 2.2 + ph) * .06;
+        at(c, x, -26, .62, r, () => { A.rocker(c, 0); at(c, -6, 96, 1, 0, () => A.person(c, { coat, grey: true, long, t })); }); }); c.restore(); };
+    const coffeeWorld = (c, t) => { winterBG(c, 1130); foreground(c, 1130); at(c, 540, 1130, 1.32, 0, () => A.cabinScene(c, { t: t + 3, onDeck: () => deckCouple(c, t) })); snow(c, t + 5, 90); };
+    const sunsetBG = (c, gy) => { const g = c.createLinearGradient(0, 0, 0, gy); g.addColorStop(0, '#5E4F93'); g.addColorStop(.45, '#E9788A'); g.addColorStop(.8, '#FFB56B'); g.addColorStop(1, '#FFD89A'); c.fillStyle = g; c.fillRect(0, 0, SW, SH);
+      const sg = c.createRadialGradient(780, gy - 260, 40, 780, gy - 260, 300); sg.addColorStop(0, 'rgba(255,240,170,.95)'); sg.addColorStop(.35, 'rgba(255,220,130,.6)'); sg.addColorStop(1, 'rgba(255,200,120,0)'); c.fillStyle = sg; c.fillRect(0, 0, SW, gy);
+      circ(c, 780, gy - 260, 95); fs(c, '#FFE9A6', 0);
+      c.fillStyle = '#C9708A'; poly(c, [[-50, gy - 40], [160, gy - 250], [330, gy - 120], [560, gy - 330], [760, gy - 140], [930, gy - 280], [1130, gy - 60], [1130, gy + 10], [-50, gy + 10]]); c.fill();
+      c.fillStyle = '#FBE3D2'; c.fillRect(0, gy - 10, SW, SH); };
+    const sunsetWorld = (c, t) => { sunsetBG(c, 1130); at(c, 540, 1130, 1.32, 0, () => A.cabinScene(c, { t: t + 3, onDeck: () => rockers(c, t) }));
+      c.fillStyle = 'rgba(255,120,60,.14)'; c.fillRect(0, 0, SW, SH); };
+    const mBurst = burstOf(mkBurst(46, 1.35));
+    const machineWorld = (tPull, stops, tFlash) => (c, t) => { winterBG(c, 1100); foreground(c, 1100);
+      const lev = t < tPull ? 0 : t < tPull + .16 ? eo((t - tPull) / .16) : 1 - eo((t - tPull - .16) / .35);
+      at(c, 540, 1100, 1.2, 0, () => A.cabinScene(c, { t: t + 3, lever: lev, reels: t > tPull + .08 ? { t, stop: stops } : null }));
+      mBurst(c, t, tFlash, 540, 1100, 1.2); snow(c, t + 5); };
+
+    if (V === 'A') {
+    const tMap = wS('a01', 'average') - .04, tZ0 = wS('a01', 'about') - .34, tCab = wS('a01', 'about'), t55 = wS('a01', '$55,000');
     // 1 · the cabin, already drawn: DID YOU KNOW? (frame 1 = thumbnail)
     shot({ t0: 0, t1: tMap, focus: [540, 760], zoom: [1, 1.15], zoomE: eo,
       world: (c, t) => { winterBG(c, 1080); foreground(c, 1080); at(c, 540, 1080, 1.3, 0, () => A.cabinScene(c, { t: t + 3 })); floaters(c, t + 2, 540, 780); snow(c, t + 5); },
       ui: (c, t) => title(c, 'DID YOU KNOW? 🤔', 250, 104, 0, t, { from0: true }) });
     // 2 · the Poconos map: pin drops, ~30 cabins ripple in, then a zoom punch into one of them
-    const PIN = [-70, -10], ICONS = [];
-    for (let i = 0; ICONS.length < 30 && i < 400; i++) { const x = (hash(i * 1.37 + .2) - .5) * 600, y = (hash(i * 2.91 + .7) - .5) * 560; if (Math.hypot(x, y * 1.02) > 330 || Math.hypot(x - 150, (y - 170) * 1.7) < 175 || y > 200 && x < 120) continue; if (ICONS.some(q => Math.hypot(q.x - x, q.y - y) < 58)) continue; ICONS.push({ x, y, d: Math.hypot(x - PIN[0], y - PIN[1]) }); }
     const tPin = tMap + .06, tLand = tPin + .5, tRip = tLand + .12, hero = ICONS.reduce((b, q) => (q.d > 60 && q.d < b.d ? q : b), { d: 1e9 });
     shot({ t0: tMap, t1: tCab, focus: [540, 800], zoom: [1.02, 1.06],
       cam: t => { const u = ei(inv(tZ0, tCab, t)); return { fx: lerp(540, 540 + hero.x * 1.02, eo(inv(tZ0, tCab, t) * 1.6)), fy: lerp(800, 740 + hero.y * 1.02 - 20, eo(inv(tZ0, tCab, t) * 1.6)), s: 1 + u * 7 }; },
-      world: (c, t) => { c.fillStyle = '#E4EFF7'; c.fillRect(0, 0, SW, SH); at(c, 540, 740, 1.02, 0, () => { A.pocoMap(c, t);
-        for (const q of ICONS) { const k = pop(t, tRip + q.d / 420 * .7, .22, 2.6); if (k > 0) at(c, q.x, q.y + 10, k * 1.15, 0, () => A.miniCabin(c)); }
-        const u = inv(tPin, tLand, t); if (t >= tPin) at(c, PIN[0], PIN[1] - (1 - bounce(u)) * 700, 1, 0, () => { c.globalAlpha = .25; ell(c, 0, 4, 34 * bounce(u), 9); fs(c, '#000', 0); c.globalAlpha = 1; A.pin(c); }); }); },
+      world: (c, t) => mapWorld(c, t, tPin, tRip),
       ui: (c, t) => title(c, 'POCONOS AIRBNB', 250, 96, tMap + .05, t, { color: '#fff' }) });
     // 3 · the hero cabin: $0 → $55,000 counter, lands with a shake, bills burst; then "?" + magnifier + BUT HOW MUCH DO YOU KEEP?
     const tC0 = tCab + .1, tC1 = tC0 + 1.2, tQ = wS('a01', 'last') + .05, tKeep = tQ + .32, tMag = tQ + .65;
@@ -71,9 +95,12 @@ export async function build(V) {
         title(c, '/ YEAR 💰', 385, 84, tC1, t, { color: C.green });
         title(c, 'BUT HOW MUCH', 500, 80, tKeep, t); title(c, 'DO YOU KEEP? 👀', 596, 80, tKeep + .08, t); } });
 
+    } else hookB();
+
     // 4 · the board scene: cabin + stack on the left, the money board on the right (a02 … a06)
     const BX = 560, BY = 370, BW = 342, BH = 730, CAB = [232, 1090, .7], STK = [458, 1090];
-    const tTag = wS('a02', '$250,000'), tSmall = wS('a02', 'smaller'), tDial = tSmall - .25;
+    const ID2 = V === 'A' ? 'a02' : 'b02', tBoard = V === 'A' ? S.a02 : wS('b02', "let's") - .06;
+    const tTag = wS(ID2, '$250,000'), tSmall = wS(ID2, 'smaller'), tDial = tSmall - .25;
     const t14 = wS('a03', '14'), t3500 = wS('a03', '$3,500'), t42 = wS('a03', '$42,000');
     const CHK = [4, 5, 6, 11, 12, 13, 18, 19, 20, 25, 26, 27, 2, 23].sort((a, b) => a - b).map((i, k) => ({ i, t0: t14 + .05 + k * .058 }));
     const fly0 = wS('a03', "that's") - .05;
@@ -132,7 +159,7 @@ export async function build(V) {
       title(c, 'GUEST PAYS ✅', 240, 100, wS('a05', "guest's"), t, { t1: S.a06, color: C.green });
       title(c, 'COSTS: $15,300', 240, 110, tPile, t, { t1: S.a07, color: C.red, shake: true });
     };
-    const sec = [S.a02, S.a03, S.a04, S.a05, S.a06, S.a07];
+    const sec = [tBoard, S.a03, S.a04, S.a05, S.a06, S.a07];
     for (let i = 0; i < 5; i++) shot({ t0: sec[i], t1: sec[i + 1], focus: [540, 760], zoom: [1, 1.04], bumps: [[sec[i], i ? .07 : .12]], shakes: i >= 2 ? Object.values(amtT).filter(x => x > sec[i] && x < sec[i + 1] && i < 4).map(x => [x, 7]).concat(i === 4 ? [[tPile, 9]] : []) : [],
       world: boardWorld, ui: boardUI });
 
@@ -151,7 +178,7 @@ export async function build(V) {
     // 6 · the scale: $2,200 vs MORTGAGE; guests with suitcases pay the bank
     const tLess = wS('a08', 'less'), tBag = wS('a08', '$2,200'), tIf = wS('a08', 'if'), tG = wS('a08', 'guests');
     const SC = [470, 1110, 1.15];
-    shot({ t0: S.a08, t1: S.a09, focus: [540, 800], zoom: [1, 1.05], bumps: [[S.a08, .12]],
+    shot({ t0: S.a08, t1: V === 'A' ? S.a09 : S.b09, focus: [540, 800], zoom: [1, 1.05], bumps: [[S.a08, .12]],
       world: (c, t) => { paperBG(c); c.fillStyle = '#fff'; ell(c, 480, 1120, 470, 40); c.fill(); c.lineWidth = 4; c.strokeStyle = INK; c.stroke();
         const tilt = .2 * eo(inv(tBag + .25, tBag + .85, t)) + (t > tBag + .25 ? .03 * Math.sin((t - tBag) * 9) * Math.exp(-(t - tBag - .25) * 3) : 0);
         at(c, SC[0], SC[1], SC[2], 0, () => A.scale(c, tilt, () => { if (t > tBag - .2) at(c, 0, -(1 - bounce(inv(tBag - .2, tBag + .25, t))) * 600, .82, 0, () => A.bag(c, '$2,200')); },
@@ -165,14 +192,55 @@ export async function build(V) {
       ui: (c, t) => { title(c, 'MORTGAGE < $2,200?', 220, 84, tLess, t, { t1: tIf }); title(c, 'MORTGAGE < $2,200? ✅', 220, 84, tIf, t, { d: .2, b: 1.2 });
         title(c, 'YOUR GUESTS PAY IT', 330, 76, tG, t, { color: C.green }); } });
 
+    if (V === 'A') {
     // 7 · + YOU OWN IT: the couple on the deck with coffee, snow, chimney smoke
     const tOwn = wS('a09', 'own');
     shot({ t0: S.a09, t1: S.a10, focus: [540, 860], zoom: [1, 1.06], bumps: [[S.a09, .1]],
-      world: (c, t) => { winterBG(c, 1130); foreground(c, 1130); at(c, 540, 1130, 1.32, 0, () => A.cabinScene(c, { t: t + 3, onDeck: () => { at(c, -110, -26, .62, 0, () => A.person(c, { coat: C.red, long: true, beanie: '#3F7FD6', mug: '#fff', t })); at(c, 20, -26, .64, 0, () => A.person(c, { coat: '#2E7D5B', scarf: '#F2C14E', mug: '#F2C14E', t: t + .4 })); } })); snow(c, t + 5, 90); },
+      world: coffeeWorld,
       ui: (c, t) => title(c, '+ YOU OWN IT 🏡', 250, 100, tOwn, t) });
+    } else stripsB();
+    // ═════ B hook (0–5.5 s): a checklist builds at the top; vacation home → (whip pan) → place to retire → money machine; then the map + $55,000
+    function hookB() {
+      const tW = wS('b01', 'a', 1) - .04, tAnd = wS('b01', 'and') - .04, tMoney = wS('b01', 'money'), tPull = tMoney + .08, tMach = wS('b01', 'machine');
+      const stops = [tMach + .02, tMach + .17, tMach + .32], tFlash = tMach + .5;
+      const check3 = (c, t, n, t3) => { title(c, '✅ VACATION HOME 🏔️', 170, 76, 0, t, { from0: true });
+        if (n > 1) title(c, '✅ PLACE TO RETIRE 🌅', 262, 76, tW + .06, t);
+        if (n > 2 && t > t3) title(c, '✅ MONEY MACHINE 💵', 380, 106, t3, t, { color: C.gold, shake: true, b: 2.6 }); };
+      shot({ t0: 0, t1: tW, focus: [540, 1000], zoom: [1.3, 1.46], zoomE: eo, world: coffeeWorld, ui: (c, t) => check3(c, t, 1) });
+      shot({ t0: tW, t1: tAnd, whip: true, focus: [540, 1000], zoom: [1.32, 1.4], world: sunsetWorld, ui: (c, t) => check3(c, t, 2) });
+      shot({ t0: tAnd, t1: S.b02, focus: [540, 880], zoom: [1.25, 1.3], bumps: [[tAnd, .1], [tMoney, .15]], shakes: [[tFlash, 18]], flash: [tFlash, 2 / 30],
+        world: machineWorld(tPull, stops, tFlash), ui: (c, t) => check3(c, t, 3, tFlash) });
+      // the map: pin on "Poconos", cabins ripple on "average Airbnb", the counter rolls on "$55,000"
+      const tPin = S.b02 + .05, tRip = wS('b02', 'average') - .05, tC0 = wS('b02', '$55,000'), tC1 = tC0 + 1.2, tB = wS('b02', "let's") - .06;
+      shot({ t0: S.b02, t1: tB, focus: [540, 760], zoom: [1, 1.06], bumps: [[S.b02, .12]], shakes: [[tC1, 14]],
+        world: (c, t) => mapWorld(c, t, tPin, tRip),
+        ui: (c, t) => { title(c, 'POCONOS AIRBNB', 250, 96, S.b02 + .05, t, { t1: tC0 });
+          if (t >= tC0) { const v = Math.round(55000 * eo(inv(tC0, tC1, t))), land = t >= tC1;
+            sayS(c, '$' + v.toLocaleString('en-US'), TX + (land ? Math.sin(t * 60) * 12 * Math.exp(-(t - tC1) * 8) : 0), 230, 164, land ? 1 + .25 * Math.exp(-(t - tC1) * 7) : .9 + .1 * eo(inv(tC0, tC1, t)), { color: C.green, outline: 26 });
+            title(c, '/ YEAR 💰', 362, 80, tC1, t, { color: C.green }); title(c, '(Poconos average)', 1290, 46, tC1 + .1, t); } } });
+    }
+    // ═════ B recap: 3 vertical strips pop in (coffee, sunset, money machine), then slide together into ONE cabin
+    function stripsB() {
+      const t1 = wS('b09', 'vacation') - .05, t2 = wS('b09', 'place') - .05, t3 = wS('b09', 'money-making') - .05, tAll = wS('b09', 'all') - .04, tOne = tAll + .34;
+      const worlds = [coffeeWorld, sunsetWorld, machineWorld(-10, [-5, -5, -5], 1e9)], T0 = [t1, t2, t3], tops = ['#CFE3F4', '#5E4F93', '#CFE3F4'], bots = ['#fff', '#FBE3D2', '#fff'];
+      shot({ t0: S.b09, t1: tOne, focus: [540, 960], zoom: [1, 1.03], bumps: [[t1, .04], [t2, .04], [t3, .04]],
+        world: (c, t) => { paperBG(c); const u = eio(inv(tAll, tOne, t));
+          for (let i = 0; i < 3; i++) { if (t < T0[i]) continue; const k = back(inv(T0[i], T0[i] + .3, t), 1.4);
+            const x0 = i * 360 + (1 - i) * 360 * u, yo = (1 - k) * -1920;
+            c.save(); c.beginPath(); c.rect(x0, 0, 360, SH); c.clip(); c.translate(0, yo);
+            const g = c.createLinearGradient(0, 0, 0, SH); g.addColorStop(0, tops[i]); g.addColorStop(.5, tops[i]); g.addColorStop(.62, bots[i]); g.addColorStop(1, bots[i]); c.fillStyle = g; c.fillRect(x0, 0, 360, SH);
+            c.translate(x0 + 180, 980); c.scale(.74, .74); c.translate(-540, -980); worlds[i](c, t); c.restore();
+            c.save(); c.translate(0, yo); rr(c, x0 - 7, -10, 14, SH + 20, 6); fs(c, '#fff', 4); c.restore(); } },
+        ui: (c, t) => { if (t < tAll) { title(c, '✅ VACATION HOME', 170, 74, t1, t); title(c, '✅ PLACE TO RETIRE', 262, 74, t2, t); title(c, '✅ MONEY MACHINE 💵', 372, 96, t3, t, { color: C.gold }); }
+          else title(c, '✅ ✅ ✅', 230, 100, tAll, t); } });
+      shot({ t0: tOne, t1: S.a10, focus: [540, 780], zoom: [1, 1.05], bumps: [[tOne, .14]],
+        world: (c, t) => { winterBG(c, 1080); foreground(c, 1080); at(c, 540, 1080, 1.3, 0, () => A.cabinScene(c, { t: t + 3, onDeck: () => deckCouple(c, t) })); floaters(c, t + 2, 540, 780); snow(c, t + 5); },
+        ui: (c, t) => { title(c, '✅ ✅ ✅', 190, 80, tOne - 10, t); title(c, 'ALL IN ONE CABIN', 310, 104, tOne, t, { color: C.gold, shake: true }); } });
+    }
+
     // 8 · CTA: the cabin with the money floating (like frame 1), logo, COMMENT "AIRBNB"
     const tCom = wS('a10', 'comment'), tEnd = lineEnd('a10') + .25;
-    const ctaWorld = (c, t) => { winterBG(c, 1080); foreground(c, 1080); at(c, 540, 1080, 1.3, 0, () => A.cabinScene(c, { t: t + 3 })); floaters(c, t + 2, 540, 780); snow(c, t + 5); };
+    const ctaWorld = (c, t) => { winterBG(c, 1080); foreground(c, 1080); at(c, 540, 1080, 1.3, 0, () => A.cabinScene(c, { t: t + 3, onDeck: V === 'B' ? () => deckCouple(c, t) : null })); floaters(c, t + 2, 540, 780); snow(c, t + 5); };
     shot({ t0: S.a10, t1: tEnd, focus: [540, 760], zoom: [1.04, 1.08], bumps: [[S.a10, .1], [tCom, .05]], world: ctaWorld,
       ui: (c, t) => { card(c, 56, 80, 96); title(c, 'RUN THE NUMBERS?', 340, 80, S.a10 + .05, t, { t1: tCom }); title(c, 'COMMENT "AIRBNB" 👇', 340, 92, tCom, t, { color: C.green }); disclaimer(c, t, tCom); } });
     // 9 · end card (the last frame matches the first: cabin + money)
@@ -186,7 +254,6 @@ export async function build(V) {
     say(c, 'Example numbers. Results vary.', TX, 1354, 32, { color: C.grey, outline: 0, weight: 700, shadow: false }); c.restore();
     title(c, 'COMMENT "AIRBNB" 👇', 340, 92, t0 - 10, t, { color: C.green });
   }
-  function buildB() { throw new Error('version B not built yet'); }
 
   // ───────── captions: word by word, 1–3 words a chunk, money in green, costs in red
   const GREEN = new Set(['$55,000', '$250', '$3,500', '$42,000', '$26,700', '$2,200']), RED = new Set(['$5,000', '$2,000', '$4,000', '$3,000', '$1,300', '$15,300']);
@@ -207,9 +274,7 @@ export async function build(V) {
   }
 
   // ───────── render
-  function render(c, t) {
-    t = clamp(t, 0, END - 1e-4);
-    const sh = shots.find(q => t >= q.t0 && t < q.t1) || shots[shots.length - 1];
+  function drawShot(c, sh, t) {
     let fx = sh.focus[0], fy = sh.focus[1], s = lerp(sh.zoom[0], sh.zoom[1], (sh.zoomE ?? (u => u))(inv(sh.t0, sh.t1, t)));
     if (sh.cam) { const q = sh.cam(t); fx = q.fx; fy = q.fy; s *= q.s; }
     for (const [tb, amp] of sh.bumps) if (t >= tb) { const u = t - tb; s *= 1 + amp * (u < 4 / 30 ? eo(u / (4 / 30)) : Math.exp(-(u - 4 / 30) * 2.2)); }
@@ -217,6 +282,20 @@ export async function build(V) {
     c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, SW, SH);
     c.translate(fx + ox, fy + oy); c.scale(s, s); c.translate(-fx, -fy); sh.world(c, t); c.restore();
     c.save(); c.translate(ox * .5, oy * .5); sh.ui?.(c, t); c.restore();
+    if (sh.flash && t >= sh.flash[0] && t < sh.flash[0] + sh.flash[1]) { c.fillStyle = '#fff'; c.fillRect(0, 0, SW, SH); }
+  }
+  const OFF = [0, 1].map(() => { const e = document.createElement('canvas'); e.width = SW; e.height = SH; return e; });
+  const WH = 2 / 30;
+  function render(c, t) {
+    t = clamp(t, 0, END - 1e-4);
+    const wi = shots.findIndex(q => q.whip && t >= q.t0 - WH && t < q.t0 + WH);
+    if (wi > 0) {                                  // whip pan (camera pans left): 4 frames of horizontal motion blur between two shots
+      const u = (t - (shots[wi].t0 - WH)) / (2 * WH), A0 = OFF[0].getContext('2d'), B0 = OFF[1].getContext('2d');
+      drawShot(A0, shots[wi - 1], Math.min(t, shots[wi].t0 - 1e-3)); drawShot(B0, shots[wi], Math.max(t, shots[wi].t0));
+      c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, SW, SH);
+      const N = 14; for (const [cv, base] of [[OFF[0], eio(u) * SW], [OFF[1], -(1 - eio(u)) * SW]]) for (let k = 0; k < N; k++) { c.globalAlpha = 1 / (k + 1); c.drawImage(cv, base + (k / (N - 1) - .5) * 340, 0); }
+      c.restore();
+    } else drawShot(c, shots.find(q => t >= q.t0 && t < q.t1) || shots[shots.length - 1], t);
     c.save(); captions(c, t); c.restore();
   }
   return { dur: END, render, shots };
