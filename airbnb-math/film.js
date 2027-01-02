@@ -99,8 +99,7 @@ export async function build(V) {
 
     // 4 · the board scene: cabin + stack on the left, the money board on the right (a02 … a06)
     const BX = 560, BY = 370, BW = 342, BH = 730, CAB = [232, 1090, .7], STK = [458, 1090];
-    const ID2 = V === 'A' ? 'a02' : 'b02', tBoard = V === 'A' ? S.a02 : wS('b02', "let's") - .06;
-    const tTag = wS(ID2, '$250,000'), tSmall = wS(ID2, 'smaller'), tDial = tSmall - .25;
+    const tBoard = S.a02, tSmall = wS('a02', 'smaller'), tDial = tSmall - .25;
     const t14 = wS('a03', '14'), t3500 = wS('a03', '$3,500'), t42 = wS('a03', '$42,000');
     const CHK = [4, 5, 6, 11, 12, 13, 18, 19, 20, 25, 26, 27, 2, 23].sort((a, b) => a - b).map((i, k) => ({ i, t0: t14 + .05 + k * .058 }));
     const fly0 = wS('a03', "that's") - .05;
@@ -127,9 +126,6 @@ export async function build(V) {
       c.fillStyle = '#fff'; ell(c, 290, 1112, 300, 44); c.fill(); c.lineWidth = 4; c.strokeStyle = INK; c.stroke();
       at(c, CAB[0], CAB[1], CAB[2], 0, () => { at(c, -300, 14, 1, 0, () => A.pine(c, 280)); A.cabin(c, { t: t + 3 }); });
       at(c, STK[0], STK[1], 1, 0, () => A.stack(c, stackN(t)));
-      // the swinging price tag (a02)
-      if (t < S.a03 && t > tTag - .1) { const sw = .22 * Math.exp(-(t - tTag) * 1.2) * Math.sin((t - tTag) * 5) + .04 * Math.sin(t * 2.1);
-        const dy = (1 - eo(inv(tTag - .1, tTag + .2, t))) * -300; at(c, 96, 400 + dy, 1, 0, () => { c.rotate(sw); line(c, 0, 0, 0, 62, 4); c.translate(46, 62); A.priceTag(c, '$250,000'); }); at(c, 96, 400 + dy, 1, 0, () => { circ(c, 0, 0, 13); fs(c, C.red, 4); circ(c, -4, -4, 4); fs(c, '#FF9EA2', 0); }); }
       // the calendar: 14 nights get a green check, then the checks fly into the stack as bills (a03)
       if (t > S.a03 - .05 && t < S.a04 - .05) { const k = back(inv(S.a03, S.a03 + .3, t)); at(c, 60 + 200 * (1 - k), 390, k, 0, () => A.calendar(c, 30, CHK.filter((_, j) => t < fly0 + j * .05), t));
         CHK.forEach((q, j) => { const f0 = fly0 + j * .05, u = inv(f0, f0 + .4, t); if (u <= 0 || u >= 1) return; const x0 = 60 + 34 + (q.i % 7) * 55.3, y0 = 390 + 100 + Math.floor(q.i / 7) * 54;
@@ -148,8 +144,7 @@ export async function build(V) {
         at(c, BX + BW / 2 - 10, 720, .9 * k, 0, () => { A.dial(c, a, [['55K', 1.0, C.green], ['42K', -.95, C.green]]); at(c, Math.sin(a) * 60 + 30, -Math.cos(a) * 60 + 40, 1, a * .6, () => A.hand(c)); }); }
     };
     const boardUI = (c, t) => {
-      title(c, '$250,000 CABIN', 200, 92, tTag, t, { t1: S.a03 });
-      title(c, 'SMALLER NUMBERS ✅', 300, 66, tSmall, t, { t1: S.a03, color: C.green });
+      title(c, 'SMALLER NUMBERS ✅', 240, 84, tSmall, t, { t1: S.a03, color: C.green });
       title(c, '$3,500 / MONTH', 230, 92, t3500, t, { t1: t42, color: C.green });
       title(c, '$42,000 / YEAR', 230, 100, t42, t, { t1: S.a04 - .05, color: C.green });
       title(c, 'NOW THE COSTS 👇', 230, 86, S.a04 + .05, t, { t1: amtT.tax, color: C.red });
@@ -211,7 +206,7 @@ export async function build(V) {
       shot({ t0: tAnd, t1: S.b02, focus: [540, 880], zoom: [1.25, 1.3], bumps: [[tAnd, .1], [tMoney, .15]], shakes: [[tFlash, 18]], flash: [tFlash, 2 / 30],
         world: machineWorld(tPull, stops, tFlash), ui: (c, t) => check3(c, t, 3, tFlash) });
       // the map: pin on "Poconos", cabins ripple on "average Airbnb", the counter rolls on "$55,000"
-      const tPin = S.b02 + .05, tRip = wS('b02', 'average') - .05, tC0 = wS('b02', '$55,000'), tC1 = tC0 + 1.2, tB = wS('b02', "let's") - .06;
+      const tPin = S.b02 + .05, tRip = wS('b02', 'average') - .05, tC0 = wS('b02', '$55,000'), tC1 = tC0 + 1.2, tB = S.a02;
       shot({ t0: S.b02, t1: tB, focus: [540, 760], zoom: [1, 1.06], bumps: [[S.b02, .12]], shakes: [[tC1, 14]],
         world: (c, t) => mapWorld(c, t, tPin, tRip),
         ui: (c, t) => { title(c, 'POCONOS AIRBNB', 250, 96, S.b02 + .05, t, { t1: tC0 });
@@ -235,7 +230,7 @@ export async function build(V) {
           else title(c, '✅ ✅ ✅', 230, 100, tAll, t); } });
       shot({ t0: tOne, t1: S.a10, focus: [540, 780], zoom: [1, 1.05], bumps: [[tOne, .14]],
         world: (c, t) => { winterBG(c, 1080); foreground(c, 1080); at(c, 540, 1080, 1.3, 0, () => A.cabinScene(c, { t: t + 3, onDeck: () => deckCouple(c, t) })); floaters(c, t + 2, 540, 780); snow(c, t + 5); },
-        ui: (c, t) => { title(c, '✅ ✅ ✅', 190, 80, tOne - 10, t); title(c, 'ALL IN ONE CABIN', 310, 104, tOne, t, { color: C.gold, shake: true }); } });
+        ui: (c, t) => { title(c, '✅ ✅ ✅', 190, 80, tOne - 10, t); title(c, 'ALL IN ONE HOME', 310, 104, tOne, t, { color: C.gold, shake: true }); } });
     }
 
     // 8 · CTA: the cabin with the money floating (like frame 1), logo, COMMENT "AIRBNB"
